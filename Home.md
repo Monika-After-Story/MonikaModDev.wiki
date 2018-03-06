@@ -1,15 +1,14 @@
-Welcome to the MonikaModDev wiki!
+### Welcome to the MonikaModDev wiki!
 
 The wiki contains the following:
-
-* Code of Conduct
-* Contributing Guidelines (Making Dialogue Section is currently outdated)
-* Credits
-* FAQ
-* License and Team Salvato IP Guidelines
-* Installation Readme
-* Coding Style
-* Testing flow/Bug Testing
+* [Code of Conduct](https://github.com/Monika-After-Story/MonikaModDev/wiki/Code-of-Conduct)
+* [Contributing Guidelines - Dialog section being reworked because it's out-of-date)](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidlines)
+* [Credits](https://github.com/Monika-After-Story/MonikaModDev/wiki/Credits)
+* [FAQ](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ)
+* [License and Team Salvato IP Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/License-and-Team-Salvato-Guidelines)
+* [Installation Readme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-Readme)
+* [Coding Style](https://github.com/Monika-After-Story/MonikaModDev/wiki/Coding-Style)
+* [Testing Flow/Bug Testing](https://github.com/Monika-After-Story/MonikaModDev/wiki/Testing-Flow-and-Bug-Testing)
 * [Troubleshooting](https://github.com/Monika-After-Story/MonikaModDev/wiki/Troubleshooting)
 
 This wiki and its pages can be edited by anyone, provided the information is kept relevant and not tampered with.
