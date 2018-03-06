@@ -10,7 +10,7 @@ The wiki contains the following:
 * Installation Readme
 * Coding Style
 * Testing flow/Bug Testing
-* Troubleshooting
+* [Troubleshooting](https://github.com/Monika-After-Story/MonikaModDev/wiki/Troubleshooting)
 
 This wiki and its pages can be edited by anyone, provided the information is kept relevant and not tampered with.
 
