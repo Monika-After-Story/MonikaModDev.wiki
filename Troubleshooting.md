@@ -7,3 +7,6 @@
 
 **Resolved Issues - issues that have been resolved and are still relevant:**
 * 
+
+
+[Home](https://github.com/Monika-After-Story/MonikaModDev/wiki/Home)
