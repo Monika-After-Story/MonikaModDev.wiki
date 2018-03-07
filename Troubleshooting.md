@@ -5,6 +5,8 @@
 
 * [Persistent File Corruption?](https://github.com/Monika-After-Story/MonikaModDev/issues/1196)
 
+* [Valentine's Day Coming Up Dialog Bug?](https://github.com/Monika-After-Story/MonikaModDev/issues/1165)
+
 **Resolved Issues - issues that have been resolved and are still relevant:**
 * Receive numerous error text lines saying that labels were defined twice. Solution: Hit the **Reload** button or close the game and open it back up again. It should open without issues.
 
