@@ -110,34 +110,20 @@ If you're planning to write multiple topics, please submit a pull request with a
 
 Once the branch is set to **content**, click the pencil button to start editing.
 
-![Guide 2](https://github.com/Backdash/MonikaModDev/blob/master/docs/writing-guide2.png?raw=True)
+![Guide 2](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Making-Dialogue-Guide1.png)
 
-Keywords act as triggers to your topic. (Use synonyms if applicable to your topic: If your topic is about money, use words such as money, dollars, cash etc.)
+List of categories:
+Psychology, Society, School, Life, Media,Literature,Games Literature Club, Romance, Club Members,You,Monika, DDLC, Mod, Technology, Philosophy, Misc, and Trivia.
 
 **IMPORTANT:** Do NOT use capital letters on keywords. The input lowercases all strings, hence making capitalized letters in keywords unreachable.
 
-Identifiers differentiate topics from one another, so use the title of your topic as the identifier.
-
-It's optional to have your topic brought up by Monika at random. If you don't want her to bring it up randomly, don't use the line.
-
-Use the title of your topic as a label. (**IMPORTANT:** Please make sure that the label you choose has not already been used.)
-
 When writing dialogue always start with m **#X** " and end with".
 
-For **#X** refer to the [cheat sheet](https://github.com/Backdash/MonikaModDev/blob/master/docs/MonikaCheatsheet.jpg) for the numbers and letters.
+For **#X** refer to the [cheat sheet](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/MonikaCheatsheetupdate.jpg) for the numbers and letters.
 
 Place return at the last line, after the last sentence of your dialogue.
 
-![Guide 3](https://github.com/Backdash/MonikaModDev/blob/master/docs/writing-guide3.png?raw=True)
-
-If you're writing dialogue with choices, simply write "menu":". All lines in a menu must be indented. 
-Dialogue in a particular choice must have an addtional indent. (**IMPORTANT**: Do NOT place an expression on the line that will serve as the question, it will make the game crash.)
-
-The line below the menu will act as the question. Choices are on the same line, but end with a colon (:).
-
-You don't necesasarily have to write as yes or no, it can be written in any way as long as it makes sense as a choice.
-
-After making your edits refer to the Pull Request Guide below so you can submit it.
+Once you're done, refer to the guide below to submit your topic as a pull request.
 
 ## Submitting a Pull Request
 
