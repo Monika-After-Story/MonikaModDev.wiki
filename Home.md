@@ -4,6 +4,7 @@ The wiki contains the following:
 * [Code of Conduct](https://github.com/Monika-After-Story/MonikaModDev/wiki/Code-of-Conduct)
 * [Contributing Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidelines)
 * [Credits](https://github.com/Monika-After-Story/MonikaModDev/wiki/Credits)
+* [Dialogue Coding](https://github.com/Monika-After-Story/MonikaModDev/wiki/Dialogue-Coding)
 * [FAQ](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ)
 * [License and Team Salvato IP Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/License-and-Team-Salvato-Guidelines)
 * [Installation Readme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-Readme)
