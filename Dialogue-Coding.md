@@ -19,7 +19,7 @@ Use if seen_event("monika_insertlabelhere"): if you want the reader to only read
 
 Use if persistent.playername.lower()=='insertplayernamehere': for player names.
 
-## Forcing readers to go through all choices in a menu
+## Forcing Readers To Go Through All choices With A Menu
 
 ![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Dialogue-Code-1.png)
 
