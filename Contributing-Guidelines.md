@@ -100,7 +100,7 @@ At this point, you're ready to make your changes! Feel free to ask for help; eve
 
 >If a maintainer asks you to "rebase" your PR, they're saying that a lot of code has changed, and that you need to update your branch so it's easier to merge.
 
-## Making dialogue
+## Making Dialogue
 
 ![Guide 1](https://github.com/Backdash/MonikaModDev/blob/master/docs/writing-guide1.png?raw=True)
 
@@ -119,7 +119,9 @@ Psychology, Society, School, Life, Media,Literature,Games Literature Club, Roman
 
 When writing dialogue always start with m **#X** " and end with".
 
-For **#X** refer to the [cheat sheet](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/MonikaCheatsheetupdate.jpg) for the numbers and letters.
+For **#X** refer to the [cheat sheet](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/MonikaCheatsheetupdate2.jpg) for the numbers and letters.
+
+If you want to write more complicated dialogue, visit [Dialogue Coding](https://github.com/Monika-After-Story/MonikaModDev/wiki/Dialogue-Coding) 
 
 Place return at the last line, after the last sentence of your dialogue.
 
