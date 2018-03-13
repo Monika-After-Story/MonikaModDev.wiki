@@ -7,7 +7,7 @@ The wiki contains the following:
 * [Dialogue Coding](https://github.com/Monika-After-Story/MonikaModDev/wiki/Dialogue-Coding)
 * [FAQ](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ)
 * [License and Team Salvato IP Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/License-and-Team-Salvato-Guidelines)
-* [Installation Readme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-Readme)
+* [Installation and Readme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-and-Readme)
 * [Coding Style](https://github.com/Monika-After-Story/MonikaModDev/wiki/Coding-Style)
 * [Testing Flow/Bug Testing](https://github.com/Monika-After-Story/MonikaModDev/wiki/Testing-Flow-and-Bug-Testing)
 * [Troubleshooting](https://github.com/Monika-After-Story/MonikaModDev/wiki/Troubleshooting)
