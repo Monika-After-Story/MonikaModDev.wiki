@@ -29,6 +29,10 @@ You will need to label your choices accordingly.
 
 To go back to the choice menu use jump.
 
+## Locking Topics and Having Different Responses When Revisiting a Topic
+
+![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Coding-Dialogue-Guide3.png)
+
 
 
 
