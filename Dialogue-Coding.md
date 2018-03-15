@@ -33,6 +33,10 @@ To go back to the choice menu use jump.
 
 ![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Coding-Dialogue-Guide3.png)
 
+## Using Conditionals
 
+![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Coding-Dialogue-Guide4.png)
+
+Conditionals are used when you want to make your topic avalaible for a limited time or when specific conditions have been acheived.
 
 
