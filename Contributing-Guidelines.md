@@ -113,7 +113,7 @@ Once the branch is set to **content**, click the pencil button to start editing.
 ![Guide 2](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Making-Dialogue-Guide1.png)
 
 List of categories:
-Psychology, Society, School, Life, Media,Literature,Games Literature Club, Romance, Club Members,You,Monika, DDLC, Mod, Technology, Philosophy, Misc, and Trivia.
+Psychology, Society, School, Life, Media, Literature, Games, Literature Club, Romance, Club Members,You, Monika, DDLC, Mod, Technology, Philosophy, Misc, Advice, and Trivia.
 
 **IMPORTANT:** Do NOT use capital letters on keywords. The input lowercases all strings, hence making capitalized letters in keywords unreachable.
 
