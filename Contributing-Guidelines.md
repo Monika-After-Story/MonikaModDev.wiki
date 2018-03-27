@@ -139,7 +139,11 @@ When you're done making changes, click propose file change.
 
 Note: If you're writing dialogue, do NOT use capital letters on keywords. The input lowercases all strings, hence making capitalized letters in keywords unreachable.
 
-![Guide 3](https://github.com/Backdash/MonikaModDev/blob/master/docs/guide3.png?raw=True)
+![Guide 3](https://github.com/Monika-After-Story/MonikaModDev/blob/content/docs/guide-remade-1.png)
+
+Ensure that that the base is set to content while the base fork is Monika-After-Story/MonikaModDev.
+
+The head fork has your username on it, if this is your first time submitting a pull request then it will automatically be named as patch 1 in compare.
 
 Click create pull request.
 
