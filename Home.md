@@ -2,13 +2,14 @@
 
 The wiki contains the following:
 * [Code of Conduct](https://github.com/Monika-After-Story/MonikaModDev/wiki/Code-of-Conduct)
+* [Coding Style](https://github.com/Monika-After-Story/MonikaModDev/wiki/Coding-Style)
 * [Contributing Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidelines)
 * [Credits](https://github.com/Monika-After-Story/MonikaModDev/wiki/Credits)
 * [Dialogue Coding](https://github.com/Monika-After-Story/MonikaModDev/wiki/Dialogue-Coding)
 * [FAQ](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ)
-* [License and Team Salvato IP Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/License-and-Team-Salvato-Guidelines)
 * [Installation and Readme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-and-Readme)
-* [Coding Style](https://github.com/Monika-After-Story/MonikaModDev/wiki/Coding-Style)
+* [License and Team Salvato IP Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/License-and-Team-Salvato-Guidelines)
+* [Rules System](https://github.com/Monika-After-Story/MonikaModDev/wiki/Rules-System)
 * [Testing Flow/Bug Testing](https://github.com/Monika-After-Story/MonikaModDev/wiki/Testing-Flow-and-Bug-Testing)
 * [Troubleshooting](https://github.com/Monika-After-Story/MonikaModDev/wiki/Troubleshooting)
 
