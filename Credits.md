@@ -152,6 +152,10 @@ avocadianmage
 
 haloff1 - Scrollable menu and mod template
 
+Aldoram5
+
+Kaido1224
+
 ### Testing
 
 0xFF
