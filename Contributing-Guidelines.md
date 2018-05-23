@@ -41,7 +41,9 @@ Here is an overview of the main branches for this project, and what goes where.
 
 `master` is the current release version of the mod, plus any simple bug fixes slated for the next release. Please submit bug fixes directly to master.
 
-`content` is where content changes like new dialogue and dialogue edits should be submitted.
+`content` is where new content is added, like new dialogue, new greetings, farewells, moods or stories.
+
+`enhancement` is where any type of fix should be added, like bug fixes,  typo fixes, etc.
 
 `next-release` is where new features are integrated once they are reasonably mature. A new branch should be made for individual new features, but these should be re-integrated often whenever reasonably stable to help in bug fixing and to keep production from getting too fractured.
 
