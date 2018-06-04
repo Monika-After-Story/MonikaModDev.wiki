@@ -1,6 +1,7 @@
 ### Welcome to the MonikaModDev wiki!
 
 The wiki contains the following:
+* [Adding Custom Music](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Music)
 * [Code of Conduct](https://github.com/Monika-After-Story/MonikaModDev/wiki/Code-of-Conduct)
 * [Coding Style](https://github.com/Monika-After-Story/MonikaModDev/wiki/Coding-Style)
 * [Contributing Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidelines)
