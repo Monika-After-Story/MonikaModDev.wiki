@@ -41,7 +41,7 @@ Here is an overview of the main branches for this project, and what goes where.
 
 `master` is the current release version of the mod, plus any simple bug fixes slated for the next release. Please submit bug fixes directly to master.
 
-`content` is where new dialogue is added, like new greetings, farewells, moods or stories. **Exception to this is minor typofixes that do not warrant dialogue review.**
+`content` is where new dialogue is added, like new greetings, farewells, moods or stories. This is also for new expressions and art. **Exception to this is minor typofixes that do not warrant dialogue review.**
 
 `enhancement` is where non-dialogue changes is added, like bug fixes and other small code changes. **This includes minor typofixes**
 
