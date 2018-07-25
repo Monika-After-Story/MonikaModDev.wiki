@@ -142,3 +142,6 @@ Warnings and errors in piano JSONs are logged to the file `pnm.txt`. The logging
 
 **MAS (and the piano minigame) will still run even if your piano JSON is invalid.** 
 Songs that failed to load properly are ignored.
+
+# Known Issues
+Song data regarding wins / passes / fails are stored internally and organized by song name. Once you've passed a song with a certain name, that song will always appear in play a song even if **the underlying JSON is not the same.** We are not planning to fix this since it would probably require a rewrite of how we store the data.
