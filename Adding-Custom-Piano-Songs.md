@@ -135,7 +135,7 @@ Notes are just strings. Here are the available notes: (They correspond to actual
 | C5 | ] |
 
 # Location
-Custom piano songs should be stored in `piano_songs/`.
+Custom piano songs should be stored in `piano_songs/` with a filename of `songname.json`
 
 # Checking for Correctness
 Warnings and errors in piano JSONs are logged to the file `pnm.txt`. The logging is fairly descriptive and should be enough to troubleshoot issues.
