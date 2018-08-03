@@ -13,7 +13,7 @@ This rule is defined by a `repeat` property which specifies the time interval fo
 
 An example of how this rule works:
 
-Let's suppose we have an `Event` scheduled for January 1st of 2018, if we want this event to repeat on February 1st of 2019 we just add a new Numerical rule specifying the `repeat` property to `year` and the `advance_by` to 1.  If we wanted to make that event run each two months we would have defined the  `repeat` property to `month` and the `advance_by` to 2.
+Let's suppose we have an `Event` scheduled for January 1st of 2018, if we want this event to repeat on January 1st of 2019 we just add a new Numerical rule specifying the `repeat` property to `year` and the `advance_by` to 1.  If we wanted to make that event run each two months we would have defined the  `repeat` property to `month` and the `advance_by` to 2.
 
 The `repeat` accepts only the values: "day", "week", "month" and "year".
 The `advance_by` accepts any integer higher than 0. 
