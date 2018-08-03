@@ -1,4 +1,4 @@
-Version 0.8.4 (probably) added support for custom piano songs in the piano mini-game. 
+Version 0.8.4 added support for custom piano songs in the piano mini-game. 
 
 # The Format
 
