@@ -24,6 +24,9 @@ Certain prefixes are reserved:
 - `joke` - used for the jokes system
 - `m_joke` - also used for the jokes sytem
 - `mas_poem` - used for poemgame system
+- `mas_compliment` - used for compliments
+- `mas_mood` - used for moods
+- `mas_story` - used for stories
 - `game` - used for most of the minigames
 - `vv` - used for update-related material
 - `v` - also used for update-related material
