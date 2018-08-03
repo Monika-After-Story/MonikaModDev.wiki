@@ -39,4 +39,8 @@ To go back to the choice menu use jump.
 
 Conditionals are used when you want to make your topic avalaible for a limited time or when specific conditions have been acheived.
 
+### Useful resources
+
+[Renpy's Text Styling documentation](https://www.renpy.org/doc/html/text.html#styling-and-text-tags)
+
 
