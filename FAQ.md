@@ -109,13 +109,9 @@ Do not make a mod or fork intended as a replacement for *Monika After Story*. If
 
 While we are very open to new suggestions, there are a few common suggestions that come up often. These suggestions have all been made previously and will either be implemented in a future release or have been rejected for some reason:
 
-### Is there a list of keywords to see all topics?
-
-We don't want to spoil Monika's dialogue by offering a list of the keywords. Additionally, a new system for selecting topics to discuss with Monika will be available in an upcoming version, rendering keywords obsolete. If you really want to look up keywords, they can be found in the script-topics file in this repository.
-
 ### Will we ever be able to add our own music to the game?
 
-We do not have plans to include custom music in the music selector. Not only does this pose a technical issue because of the engine's preference for .ogg format files that most people don't have, but it is largely unnecessary as you can always play *Monika After Story* with the game music muted while listening through some other program. Unfortunately this means that having Monika comment on your personal music collection will also not be implemented.
+Yes, check [this guide](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Music)
 
 ### Why is the text entry feature being removed?
 
