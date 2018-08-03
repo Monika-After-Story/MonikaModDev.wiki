@@ -1,6 +1,6 @@
 ## Introduction
 
-Since version 0.X.X a new rule-based system for Event has been introduced, with this system event's availability can be determined by checking the diverse rules that an event can have.
+Since version 0.7.4 a new rule-based system for Event has been introduced, with this system event's availability can be determined by checking the diverse rules that an event can have.
 The rules currently include time based repetition rules, affection range based rules, special random chance of selection rules for greetings and farewells.
 
 ### Repetition rules
@@ -71,7 +71,7 @@ init 5 python:
 
 label bye_special_friday:
     m "Bye [player]!"
-    m 1e "Example farewell"
+    m "Example farewell"
     return 'quit'
 ```
 
@@ -135,8 +135,46 @@ init 5 python:
     del rules
 
 label bye_example:
-    m 1k "Goodbye [player]!"
+    m "Goodbye [player]!"
     return 'quit'
 ``` 
+
+### Affection based rules
+
+With the introduction of the affection system on version 0.8.4, we can start using rules based on the current affection status of Monika.
+
+As the moment of writing this guide we only have one affection rule.
+
+#### MASAffectionRule
+
+The rule is defined by the  `min` and a `max` properties, both properties accept an integer number used to define the minimum and maximum affection for an event to be determined as available, both properties are inclusive. 
+To express a range of "higher than", you must define the `min` property to your desired threshold and the `max` property to `None`.
+To express a range of "lower than", you must define the `min` property to `None` and the `max` property to your desired threshold.
+Both properties shouldn't be defined as `None` at the same time, since having no affection threshold means this rule would be useless, because it would return a positive availability always. 
+
+Right now the rule is only checked for greetings, and it's only intended to determine availability it **doesn't**
+force selection.  
+
+Code Example
+
+``` renpy
+init 5 python:
+    rules = dict()
+    rules.update(MASAffectionRule.create_rule(min=160,max=None))
+    addEvent(
+        Event(
+            persistent.greeting_database,
+            eventlabel="greeting_high_affection",
+            unlocked=True,
+            rules=rules
+        ),
+        eventdb=evhand.greeting_database
+    )
+    del rules
+
+label greeting_high_affection:
+    m "Welcome back my love!"
+    return
+```
 
 
