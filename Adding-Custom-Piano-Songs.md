@@ -132,7 +132,7 @@ Notes are just strings. Here are the available notes: (They correspond to actual
 | A5 | p |
 | A5SH | - |
 | B5 | [ |
-| C5 | ] |
+| C6 | ] |
 
 # Location
 Custom piano songs should be stored in `piano_songs/` with a filename of `songname.json`
