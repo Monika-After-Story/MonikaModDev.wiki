@@ -45,13 +45,15 @@ Here is an overview of the main branches for this project, and what goes where.
 
 `enhancement` is where non-dialogue changes is added, like bug fixes and other small code changes. **This includes minor typofixes**
 
+`community` is where dialogue that isn't appropriate for official MAS can be added. In this branch, only the `script-community-addons.rpy` is compiled and released as a separate drop-in submod. Users can choose to add this submod on their own. Dialogue sent here is mostly checked for, but not limited to, spelling, grammar, coherence, and offensive language.
+
 ## Pitfalls to avoid
 
 While we're generally accepting of most help, there are a few things that we are *not* looking for.
 
-* Please **do not** submit meme-related content, and only include pop-culture references when they seem appropriate to Monika's character.
+* Please **do not** submit meme-related content, and only include pop-culture references when they seem appropriate to Monika's character. (If you must, you can add this to the `community` branch instead)
 
-* Please **do not** submit *lewd, offensive, or otherwise NSFW content or images*. These will be deleted, and you may be banned from future submissions as a result.
+* Please **do not** submit *lewd, offensive, or otherwise NSFW content or images*. These will be deleted, and you may be banned from future submissions as a result. 
 
 * Please **thoroughly test** your bug fixes and feature additions before submitting. If you do choose to submit work with known bugs, please report *very clearly* what those bugs are so they can be eliminated before being merged. Keep in mind that incomplete work like this is much more likely to be rejected, since bug-fixing a feature written by someone else is often more work than just implementing that feature from scratch.
 
