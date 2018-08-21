@@ -40,7 +40,7 @@ And to create:
 
 1. Create a constructor function to build the DelayedAction. This function should be prefixed with a single underscore and be built in the `mas_delact` store. This store will have access to the `store` import so you can retrieve all other variables from here. You should create this function at a init level before 994. This function should accept no parameters and return a `MASDelayedAction` object.
 2. Add that function to the `mas_delact.MAP` dict located in `event-handler.` Make sure that your ID is unique and is the same as the one you used in creation of the `MASDelayedAction` object. It is recommended to use a number for the ID.
-3. Call `mas_addDelayedAction` using your DelayedAction's ID when you need a DelayedAction.
+3. Call `mas_addDelayedAction` using your DelayedAction's ID when you need to queue a DelayedAction.
 
 # Execution
 
