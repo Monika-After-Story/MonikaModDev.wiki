@@ -25,6 +25,8 @@ When a DelayedAction's conditional is met, the action is executed. If the action
 
 Actions that are callables should return True on success and False otherwise to signify action success to the framework.
 
+Flowcheck is designed to work using bitwise checking, so a DelayedAction can be checked in multiple places by bitwise or'ing the `MAS_FC` constants.
+
 ## mas_delact
 
 This store contains save/load functions for the DelayedAction Map as well as the MAP that relates DelayedAction IDs with constructor functions.
