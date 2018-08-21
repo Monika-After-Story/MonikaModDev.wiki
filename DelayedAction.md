@@ -23,6 +23,8 @@ DelayedActions are meant to act as wrappers around common actions that allow the
 
 When a DelayedAction's conditional is met, the action is executed. If the action was successfully executed, then it is removed from the DelayedAction map and `persistent` delayed action list.
 
+Actions that are callables should return True on success and False otherwise to signify action success to the framework.
+
 ## mas_delact
 
 This store contains save/load functions for the DelayedAction Map as well as the MAP that relates DelayedAction IDs with constructor functions.
