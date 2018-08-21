@@ -23,7 +23,7 @@ DelayedActions are meant to act as wrappers around common actions that allow the
 
 When a DelayedAction's conditional is met, the action is executed. If the action was successfully executed, then it is removed from the DelayedAction map and `persistent` delayed action list.
 
-Actions that are callables should return True on success and False otherwise to signify action success to the framework.
+Actions that are callables should return True on success and False otherwise to signify action success to the framework. Callable actions are called with the `Event` object, keyword `ev`.
 
 Flowcheck is designed to work using bitwise checking, so a DelayedAction can be checked in multiple places by bitwise or'ing the `MAS_FC` constants.
 
