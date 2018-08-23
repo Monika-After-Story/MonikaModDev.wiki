@@ -31,8 +31,9 @@ Flowcheck (FC) constants are defined here
 
 # -999
 
-## global (zz_transforms)
-sets not_finite_loop checking to 120 seconds instead of 60
+## global (definitions)
+sets not_finite_loop checking to 120 seconds instead of 60.
+Also creates the log folder if it doesn't exist.
 
 # -990
 
