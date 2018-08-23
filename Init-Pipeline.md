@@ -367,11 +367,27 @@ Initialzes static classes used for creating rule tuples for `Event`s
 Contains some label constants for pong. Nothing here would be useful outside of pong. These are mainly to help with label replacing API, but this is a bad idea for efficiency, so probably dont follow this paradigm. There is a renpy-native way of label mapping/replacing, so we should use that for api purposes.
 
 ## global (screens)
-layour vars for the confirm quit popup
+layout vars for the confirm quit popup, screens, and screen styles
+**NOTE:** screens and styles here are done via init_offset rules
 
 ### vars
 * layout.QUIT_YES - message shown when user hits yes to the confirm quit popup
 * layout.QUIT_NO - message shown when user hits no to the confirm quit popup
+
+### styles
+**NOTE:** a large amount of styles. Not going to put them here.
+
+### screens
+**NOTE:** large amount of screens here. Only going to mention the custom / important ones.
+* preferences - this is where we add custom settings
+* twopane_scrollable_menu - the double paned scrollable menu, used int he Talk menu
+* scrollable_menu - single paned scrollable menu. Not generalized, so dont use this
+* mas_gen_scrollable_menu - generalized scrollable menu. Use this
+* mas_background_timed_jump - screen used to do timed menus
+* mas_generic_restart - a very generic retart menu. forgot what this is for
+
+### classes
+* PauseDisplayable - custom Displayable that acts as a much better pause
 
 ## mas_affection (script-affection)
 constants and core functions for the Affection system, as well as setting up the audit log
@@ -603,3 +619,286 @@ sets up music functions and the music menu
 * getPlayingMusicName - gets the name of the currently playing song
 * initMusicChoices - initializes the music menu
 * isInMusicList - checks if a song is int he music menu list
+
+# 0
+
+This is considered the default init level when no number is provided.
+Additionally this init level covers:
+- `default` statements
+- `define` statements
+- screens (unless changed by init offset)
+- labels (unless changed by init offset)
+- styles (unless changed by init offset)
+- transforms (unless changed by init offset)
+
+## mas_chess (chess)
+inits chess constants. None are useful outside of here.
+
+## global (definitions)
+inits a **ton** of stuff. Not going to list them here since there's just too many
+
+## config (definitions)
+inits some config vars
+
+## audio (definitions)
+all stock audio is defined here. Rain is added to this store as well.
+
+## mas_suntime (definitions)
+suntime-related constants and vars are defined here
+
+## times (definitions)
+times used in idle exp calcs
+
+## xp (definitions)
+constants for amount of XP gained for things
+
+## global (event-handler)
+inits import `Event` related functions
+
+### imports
+* evhand
+* datetime
+
+### functions
+* addEvent - adds an `Event` object to an `Event` database. Core function used for every Event init.
+* global versions of hideEvent*/lockEvent*/unlockEvent* functions
+* global versions of isFuture/isPresent/isPast functions
+* pushEvent - push an Event to the Event stack
+* queueEvent - queues an Event to the Event stack
+* popEvent - pops the next Event from the stack.
+* seen_event - checks if an Event has been seen or is currently in the Event stack
+* restartEvent - pushes an interuppted Event back onto the Event stack if its not in the blacklist
+* mas_isRstBlk - checks if the given label is part of the blacklist
+* mas_cleanJustSeen* - functions for cleaning an Event list of things that were seen recently
+* mas_unlockPrompt - attempts to unlock a Pool Event
+
+## global (import_ddlc)
+1 function lol
+
+### functions
+* dumpPersistentToFile - does what it says
+
+## config (options)
+key configuration vars
+
+## gui (options)
+key gui vars
+
+## build (options)
+build settings
+
+## preferences (options)
+key preferences
+
+## global (pong)
+pong's displayable as well as other pong-stuff
+
+### imports
+* random
+* math
+
+### classes
+* PongDisplayable - displayable that runs pong
+
+## global (progression)
+key functions for xp system
+
+### functions
+* grant_xp - give some experience
+* get_level - returns the user's current level
+
+## global (screens)
+a couple of functions
+
+### functions
+* RigMouse - aka the mouse movement glitch
+* FinishEnterName 
+* FileActionMod - shows that save dialogue thing
+
+## mas_layout (screens)
+Inits constants for layout adjustments, and some helper functions for them too
+
+### imports
+* store
+* mas_affection
+
+### constants
+**NOTE:** this makes a ton of constants, only going to mention important ones here
+* QUIT_MAP - mapping of affection levels to what their QUIT messages should be
+
+## global (script-affection)
+affection state vars, the final farewell displayable, surprise text code
+
+### vars
+* `mas_curr_affection` - current affection state
+* `mas_curr_affection_group` - current affection state group
+
+### classes
+* MASFinalNoteDisplayable - displayable for the final farewell poem
+
+## global (script-ch30)
+Very wide variety of things. Kind of like definitions 2.
+Also retrieves currentuser, checks playername vars, checks for battery support, registers the background audio channel.
+Only going to mention some of the stuff here.
+
+### imports
+* subprocess
+* os
+* eliza
+* datetime
+* battery
+* re
+* songs
+* `hkb_button`
+* `mas_globals`
+
+### vars
+* `morning_flag` - True if it's currently morning, False if not. this is more like a previous state var.
+
+### functions
+* `show_dialogue_box` - jumps to the talk menu
+* `pick_game` - jumps to Play menu
+* `mas_enable_quitbox` - enables monika's quit dialogue warning
+* `mas_disable_quitbox` - disables monika's quit dialogue warning
+* `mas_enable_quit` - enables quitting without monika knowing
+* `mas_disable_quit` - disables quitting without monika knowing
+* `mas_drawSpaceroomMasks` - draws the approrpriate window masks
+* `show_calendar` - shows the calendar. this is the callback for clicking the calendar button
+* `slow_dismiss` - callback for when Monika talks
+* `is_morning` - checks if it's currently morning
+* `mas_shouldRain` - checks if it should rain based on current affection
+
+## gmr (script-greetings)
+Stuff related to the Listen option in the opendoor greeting
+
+### vars
+* eardoor - list of unseen (or all) Listen options
+* `eardoor_all` - list of all the Listen options
+
+## opendoor (script-greetings)
+Stuff related to the opendoor greeting
+
+### constants
+* `MAX_DOOR` - I dont remember what this is for
+* `chance` - 1 out of x chance this greeting will appear
+
+## global (shake)
+We dont use this
+
+## global (splash)
+Splash messages are defined here
+
+## global (sprite-chart)
+All of Monika's images are defined here
+
+## mas_updater (updater)
+inits a ton of updater related stuff
+
+### constants
+* regular - update link
+* unstable - unstable link
+* timeout - timeout for update checking
+
+### vars
+* force - set to True to force an update check
+
+### functions
+* checkUpdate - checks for an update using Renpy's update checker
+
+## global (updates)
+functions related to update script migrations
+
+### functions
+* removeTopicID - unsees a topic if it has been seen
+* `mas_eraseTopic` - removes an Event from its persistent database and lock db
+* `mas_transferTopic` - transfers an Event's data and lock db data to another Event
+* `mas_transferTopicSeen` - transfers an Event's seen data to another Event
+* adjustTopicIDs - removes / transfers an Event's seen status
+* updateTopicIDs - updates a dict of Event's seen statuses
+* updateGameFrom - runs update scripts in the proper order
+
+## updates (updates_topics)
+mapping system for update script migrations
+
+### vars
+* `version_updates` - dict that maps a version to its next update version
+* `topics` - dict that maps a version to the topic adjustments it requires
+
+## global (zz_calendar)
+declares some runtime functions, adds Repeatables to the calendar.
+
+### imports
+* mas_calendar
+
+### functions
+* `mas_calDropOverlayShield` - enables input for the calendar overlay
+* `mas_calHideOverlay` - hides the calendar overlay
+* `mas_calIsVisible_ovl` - checks if the calendar overlay is visible
+* `mas_calRaiseOverlayShield` - disables input for the calendar overlay
+* `mas_calShowOverlay` - shows the calendar overlay, if not already showing
+
+## mas_dockstat (zz_dockingstation)
+not core, but still important functions
+
+### imports
+* store
+
+### functions
+* setMoniSize - does some calculating to figure out the appropriate Monika filesize
+
+## global (zz_hotkeys)
+basically all the hotkey-related functions are here. I'm only listing the public ones.
+
+### functions
+* `mas_HKRaiseShield` - disables the t/m/p hotkeys
+* `mas_HKDropShield` - enables the t/m/p hotkeys
+* `mas_HKIsEnabled` - checks if the t/m/p hotkeys are enabled
+* `mas_HKCanQuietMusic` - checks if we can lower or stop the music
+* `enable_esc` - enables the game menu / escape key (via `quick_menu`)
+* `disable_esc` - disables the game menu / escape key (via `quick_menu`)
+* `set_keymaps` - inits the keymaps
+
+## global (zz_hotkey_buttons)
+inits runtime hotkey button functions, as well as shows the buttons
+
+### functions
+* HKBHideButtons - hides the buttons
+* HKBShowButtons - shows the buttons
+* `mas_HKBRaiseShield` - disables the buttons
+* `mas_HKBDropShield` - enables the buttons
+* `mas_HKBIsEnabled` - checks if the buttons are enabled
+* `mas_HKBIsVisible` - checks if the buttons are visible
+* MovieOverlayHideButtons - hides movie buttons
+* MovieOverlayShowButtons - shows movie buttons
+
+## global (zz_music_selector)
+declars music-related functions
+
+### imports
+* songs
+
+### functions
+* `dec_musicvol` - decreases music channel volume
+* `inc_musicvol` - increases music channel volume
+* `mute_music` - mutes music channel
+* `play_song` - plays a song onto the music channel
+* `mas_startup_song` - starts playing the `persistent`.current_track
+* `select_music` - runs the music selection menu
+
+## global (zz_shields)
+defines shield functions
+
+### functions
+* `mas_DropShield_core` - enables core interactions
+* `mas_RaiseShield_core` - disables core interactions
+* `mas_DropShield_dlg` - enables dialogue-breaking interactions
+* `mas_RaiseShield_dlg` - disables dialogue-breaking interactions
+* `mas_DropShield_mumu` - enables music-menu-breaking interactions
+* `mas_RaiseShield_mumu` - disables music-menu-breaking interactions
+* `mas_MUMUDropShield` - enables the music menu
+* `mas_MUMURaiseShield` - disables the music menu
+
+# 500
+
+All images are built at this init level. 
+
