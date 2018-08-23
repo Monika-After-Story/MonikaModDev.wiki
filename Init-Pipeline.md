@@ -53,6 +53,7 @@ Core utility functions are defined here
 * copyfile - copies files from one location to another 
 * writelog - writes messages to mas log
 * trydel - attempts to delete a file at a path
+* logrotate - does a log rotation for a given log
 
 # -900
 
@@ -373,7 +374,13 @@ layour vars for the confirm quit popup
 * layout.QUIT_NO - message shown when user hits no to the confirm quit popup
 
 ## mas_affection (script-affection)
-constants and core functions for the Affection system
+constants and core functions for the Affection system, as well as setting up the audit log
+
+### imports
+* os
+* datetime
+* mas_utils
+* store
 
 ### constants
 **NOTE:** too many constants here. Most are state-related and/or contain the thresholds for different states. Only listing the important order lists / maps here.
@@ -381,6 +388,9 @@ constants and core functions for the Affection system
 * _aff_cascade_map - affection states in a map that routes an affection state to the next state closest to NORMAL
 * _affg_order - affection group states in the "natural order" of affection, from lowest to highest
 * _affg_cascade_map - affection group states in a map that routes an affection group to the next group state cloest to G_NORMAL
+
+### functions
+* audit - function for affection change auditing
 
 ## mas_anni (script-anniversary)
 Declares helper anniversary build functions
