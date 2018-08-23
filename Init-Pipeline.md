@@ -35,6 +35,9 @@ Flowcheck (FC) constants are defined here
 sets not_finite_loop checking to 120 seconds instead of 60.
 Also creates the log folder if it doesn't exist.
 
+### imports
+* os
+
 # -990
 
 ## mas_utils (definitions)
