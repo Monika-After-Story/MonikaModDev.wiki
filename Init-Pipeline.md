@@ -3,6 +3,53 @@ This page will be explanation of all the init levels we use in MAS, which should
 Init levels go from -999 -> 999. It is possible to use levels lower or higher than the limits, but renpy advises not to.
 Python early is even before -999, and happens before `persistent` is loaded.
 
+In general:
+1. Logging can be done after -990.
+2. `persistent`s are backed up at -900.
+3. DelayedActions can be built after -600.
+4. The lock db can be used after -500.
+5. Docking Station can be used after -45.
+6. Affection's numerical value can be loaded after -10.
+7. Monika images can be built after -5.
+8. All topics are created at 5.
+9. Update migration mapping is setup at 9.
+10. Update scripts run at 10.
+11. Affection functions can be used after 20.
+12. Images are built at 500.
+13. Overlays can be hidden/shown/enabled/disabled after 501.
+14. Piano JSONS are loaded at 800.
+15. DelayedAction runtime map is loaded at 994.
+16. Init-stage DelayedActions are run at 995.
+17. Late update scripts are run at 999.
+
+
+
+# QUICKLINKS
+
+## levels
+
+* [early](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#early)
+* [-999](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-999)
+* [-990](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-990)
+* [-900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-900)
+* [-600](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-600)
+* [-500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-500)
+* [-100](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-100)
+* [-45](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-45)
+* [-11](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-11)
+* [-10](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-10)
+* [-5](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-5)
+* [-4](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-4)
+* [-3](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-3)
+* [-2](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-2)
+* [-1](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-1)
+* [0](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#0)
+
+## by store
+
+## by file
+
+
 # early
 
 ## global (definitions)
@@ -898,7 +945,302 @@ defines shield functions
 * `mas_MUMUDropShield` - enables the music menu
 * `mas_MUMURaiseShield` - disables the music menu
 
+# 1
+
+## mas_chess (chess)
+huge number of chess constants, chess dialogue vars, as well as chess checking functions.
+Also initializes the dialogue actions map and the chess quiplists
+
+### imports
+* `os`
+* `chess.png`
+
+### vars
+* `quit_game` - enables quitting a chess match
+
+### functions
+* `isInProgressGame` - checks if a pgn game is valid and in progress
+
+## global (defintions)
+Properly sets `persistent.steam`
+
+## mas_randchat (definitions)
+Sets up the random chatter functions and constants
+
+### functions
+* `adjustRandFreq` - adjusts random chatter frequency given a slider value
+* `getRandChatDisp` - converts random chatter frequency into a display string
+
+## evhand (event-handler)
+Core action functions for `Event`'s usage. All of this stuff should be internal only.
+
+# 2
+
+## global (script-affection)
+Creates the final farewell poem
+
+# 4
+
+## global (definitions)
+makes the `mas_randchat` store globally available
+
+## mas_ptod (script-python)
+declares helper functions for python tips
+
+### imports
+* `datetime`
+* `evhand`
+
+### functions
+* `has_day_past_tip` - checks if a tip has been seen and a day has past
+* `has_day_past_tips` - multiple arg version of above function
+
+## global (updates)
+Runs pre-script topics update code. Not really used
+
+# 5
+
+Every topic is created at this init level. Avoid using this init level for anything else.
+
+# 9
+
+## global (updates_topics)
+Runs the label that inits the `updates` store with update mapping data.
+
+# 10
+
+## mas_anni (script-anniversary)
+Sets up anniversary database as well as key anniversary adjusting functions
+
+### constants
+* `ANNI_LIST` - list of anniversaries in order of potential appearance
+
+### vars
+* `anni_db` - `Event` database for anniversaries
+
+### functions
+* `_month_adjuster` - adjusts months for a new start date
+* `_day_adjuster` - adjust days for a new start date
+* `add_cal_annis` - adds anniversaries to the calendar
+* `clean_cal_annis` - cleans anniversaries from the calendar
+* `reset_annis` - resets all anniversaries using a new start date
+* `unlock_past_annis` - unlocks all anniversaries that are past the current date
+
+## global (script-greetings)
+This is just for the Listen option for the greetings. It removes seen labels and does resets if necessary.
+
+## global (updater)
+Declares the background update check function
+
+### functions
+* `mas_backgroundUpdateCheck` - launches the background update check thread
+
+## global (updates)
+Runs the version update migration scripts.
+
+## global (zz_hangman)
+Inits the wordlist for hangman
+
+### vars
+* `all_hm_words` - list containing all hangman words. This is filled here
+
+## songs (zz_music_selector)
+sets `music_volume` to the current volume of the music channel
+
+## global (zz_music_selector)
+Properly sets the custom music directory, current track and the available music choices.
+
+# 11
+
+## global (script-topics)
+Builds the event lists and sets seen limit to huge amount if necessary.
+
+### vars
+* `mas_rev_unseen` - list of unseen `Event`s
+* `mas_rev_seen` - list of seen `Event`s
+* `mas_rev_mostseen` - list of most seen `Event`s
+
+# 15
+
+## mas_affection (script-affection)
+Contains all the affection programming points, the logic to run those programming points, and wrapper functions around the core affection state comparators.
+**NOTE:** Makes a reference copy of the `persistent`
+**NOTE:** Makes a reference copy of the `layout` store.
+
+### imports
+* `store`
+* `evhand`
+* `mas_layout`
+
+### functions
+**NOTE:** Most of these are programming points. No need to list them here
+* `runAffPPs` - runs the affection state programming points
+* `runAffGPPs` - runs the affection state group programming points
+
+# 20
+
+## global (script-affection)
+Declares all the globally available affection functions
+
+### imports
+* `datetime`
+* `mas_affection`
+* `mas_utils`
+
+### vars
+* `mas_apology_reason` - the reason to apologize
+
+### functions
+* `mas_FreezeGoodAffExp` - freezes affection gains
+* `mas_FreezeBadAffExp` - freezes affection losses
+* `mas_FreezeBothAffExp` - freezes affection gains and losses
+* `mas_UnfreezeGoodAffExp` - unfreezes affection gains
+* `mas_UnfreezeBadAffExp` - unfreezes affection losses
+* `mas_UnfreezeBothAffExp` - unfreezes affection gains and losses
+* `mas_compareAff` - compare-to function for comparing affection states
+* `mas_compareAffG` - compare-to function for comparing affection group states
+* `mas_isMoniBroken` - checks if current affection is broken (or lower/higher)
+* `mas_isMoniDis` - checks if current affection is distressed (or lower/higher)
+* `mas_isMoniUpset` - checks if current affection is upset (or lower/higher)
+* `mas_isMoniNormal` - checks if current affection is normal (or lower/higher)
+* `mas_isMoniHappy` - checks if current affection is happy (or lower/higher)
+* `mas_isMoniAff` - checks if current affection is affectionate (or lower/higher)
+* `mas_isMoniEnamored` - checks if current affection is enamored (or lower/higher)
+* `mas_isMoniLove` - checks if current affection is love (or lower/higher)
+* `mas_isMoniGSad` - checks if current affection group is sad (or lower/higher)
+* `mas_isMoniGNormal` - checks if current affection group is normal (or lower/higher)
+* `mas_isMoniGHappy` - checks if current affection group is happy (or lower/higher)
+* `mas_updateAffectionExp` - sets the affection states to the correct value and runs affection programming points when appropriate
+* `mas_gainAffection` - increases affection
+* `mas_loseAffection` - decreases affection
+* `mas_setAffection` - sets affection to a value
+* `mas_checkAffection` - pushes an appropriate event based on affection level
+
+
+# 100
+
+## global (screens)
+sets up the appropriate layout vars for ui text
+
+## global (zz_calendar)
+declars a function for adjusting the conditional of the start date `Event`
+
+### functions
+* `mas_chgCalEVul` - literally just changes conditional for the state date `Event`
+
+# 200
+
+## mas_dockstat (zz_dockingstation)
+Declares Monika's dockingstation function
+
+### imports
+* `store`
+* `mas_utils`
+* `cStringIO`
+* `os`
+
+### functions
+* `generateMonika` - generates monika's new character file
+
 # 500
 
 All images are built at this init level. 
 
+# 501
+
+## global (zz_overlays)
+Declares overlay-related functions
+
+### functions
+* `mas_OVLDropShield` - enables all overlay screens
+* `mas_OVLHide` - hides all overlay screens
+* `mas_OVLRaiseShield` - disables all overlay screens
+* `mas_OVLShow` - shows all overlay screens
+
+# 790
+
+## mas_piano_keys (zz_pianokeys)
+Holds the functions for adding JSON songs to piano
+
+### imports
+* `json`
+
+### functions
+* `addSong` - adds a song to the `PianoNoteMatchList` database
+* `addCustomSongs` - parses the custom song folder for songs and adds them to the `PianoNoteMatchList` database
+* `addStockSongs` - adds a preset list of songs to the `PianoNoteMatchList` database
+
+# 800
+
+## mas_piano_keys (zz_pianokeys)
+Adds the stock and custom songs to the `PianoNoteMatchList` database. Also declares a function for generating the piano song menu.
+
+### functions
+* `getSongChoices` - generates a list of tuples for the piano song selection menu
+
+# 810
+
+## global (zz_pianokeys)
+Creates the piano displayable
+
+### imports
+* `mas_piano_keys`
+
+### classes
+* `PianoDisplayable` - displayable that runs the piano
+
+### functions
+* `pnmlLoadTuples` - loads `PianoNoteMatchList` data from `persistent` into corresponding objects in the `PianoNoteMatchList` database
+* `pnmlSaveTuples` - saves `PianoNoteMatchList` data into `persistent` from corresponding objects in the `PianoNoteMatchList` database
+
+# 850
+
+## global (event-handler)
+Creates the centralized `Event` database for easy lookup
+
+### vars
+* `mas_all_ev_db` - `Event` database that contains all `Event`s
+
+### functions
+* `mas_getEV` - gets an `Event` object from the centralized database
+* `mas_getEVCL` - gets a calendar label for an `Event` object
+
+# 899
+
+## global (chess)
+inits the chess quiplist
+
+# 900
+
+In general, all DelayedAction constructor functions are built here.
+
+## global (screens)
+Inits the quit messages for layout
+
+## mas_delact (script-greetings)
+Contains DelayedAction constructor functions for greetings
+
+## mas_delact (script-islands-event)
+Contains DelayedAction constructor functions for the islands event
+
+# 994
+
+## mas_delact (event-handler)
+Sets up the DelayedAction map 
+
+### constants
+* `MAP` - Maps DelayedAction IDs to constructor functions
+
+### functions
+* `loadDelayedActionMap` - generates the runtime map of DelayedActions from `persistent`
+* `saveDelayedActionMap` - saves the runtime map of DelayedActions to `persistent`
+
+# 995
+
+## global (event-handler)
+Runs DelayedActions at the init stage
+
+# 999
+
+## global (updates)
+Runs the late update scripts
