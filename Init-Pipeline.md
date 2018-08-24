@@ -71,6 +71,7 @@ In general:
 Now for the actual init levels.
 
 # early
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (definitions)
 The `Event`, `MASButtonDisplayable`, and `MASQuipList` classes are defined here.
@@ -97,6 +98,7 @@ Flowcheck (FC) constants are defined here
 * MAS_FC_* - flowcheck constants and list of them for DelayedAction framework
 
 # -999
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (definitions)
 sets not_finite_loop checking to 120 seconds instead of 60.
@@ -106,6 +108,7 @@ Also creates the log folder if it doesn't exist.
 * os
 
 # -990
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_utils (definitions)
 Core utility functions are defined here
@@ -123,6 +126,7 @@ Core utility functions are defined here
 * logrotate - does a log rotation for a given log
 
 # -900
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (zz_backup)
 Runs the `persistent` backup system. All code here is not intended for runtime usage.
@@ -138,6 +142,7 @@ Initializes image checksums and file maps for decoding images at runtime
 * os
 
 # -600
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (event-handler)
 Sets up the DelayedAction framework core.
@@ -160,6 +165,7 @@ Sets up the DelayedAction framework core.
 * store
 
 # -500
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (event-handler)
 Initializes the LOCK DB portion of the `Event` framework.
@@ -178,6 +184,7 @@ initializes key dockstat constants
 * b64_blocksize - irl blocksize we should be using for file I/O with base64 encoded files
 
 # -100
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_utils (definitions)
 Initializes utility functions, mainly ones not needed super early
@@ -201,6 +208,7 @@ Initializes utility functions, mainly ones not needed super early
 checks if the DDLC archives are in the game folder.
 
 # -45
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (zz_dockingstation)
 Initializes the DockingStation framework.
@@ -215,6 +223,7 @@ Initializes the DockingStation framework.
 * MASDockingStation - class designed for easy base64 file i/o + checksums. (think giving files and taking monika out)
 
 # -11
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_island_event (script-islands-event)
 Sets up the island event image decoder function
@@ -234,6 +243,7 @@ Sets up the island event image decoder function
 * removeImages - removes island images
 
 # -10
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (script-affection)
 Declares affection loading/saving functions.
@@ -273,6 +283,7 @@ only one thing. the image existence checker
 * getCharacterImage - retrieves the Displayable of a character + expression
 
 # -5 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_sprites (sprite-chart)
 Declares all the functions and constants used for DynamicDisplayable creation
@@ -292,6 +303,7 @@ Declares all the functions and constants used for DynamicDisplayable creation
 * init_acs - initializes an accessory for later use. **required for all accessories**
 
 # -4
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (zz_poemgame)
 initializes some poemgame classes and functions
@@ -304,6 +316,7 @@ initializes some poemgame classes and functions
 * glitchWord - glitches the given text with odds for space / unicode. better to use giltchtext for fully glitched text.
 
 # -3
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_piano_keys (zz_pianokeys)
 initializes lots of backing framework for the piano game + menus
@@ -329,6 +342,7 @@ initializes lots of backing framework for the piano game + menus
 **NOTE:** contains a huge amount of functions needed for JSON converting. None are useful outside of piano.
 
 # -2
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_topics (script-topics)
 Initializes topic-related constants and helper functions
@@ -361,6 +375,7 @@ Poemgame-related functions initalized here
 Everything here is suitable only for the poemgame, so not going to mention them here.
 
 # -1
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## _mas_root (definitions)
 contains very powerful functions. not for the faint of heart
@@ -688,6 +703,7 @@ sets up music functions and the music menu
 * isInMusicList - checks if a song is int he music menu list
 
 # 0
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 This is considered the default init level when no number is provided.
 Additionally this init level covers:
@@ -966,6 +982,7 @@ defines shield functions
 * `mas_MUMURaiseShield` - disables the music menu
 
 # 1
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_chess (chess)
 huge number of chess constants, chess dialogue vars, as well as chess checking functions.
@@ -995,11 +1012,13 @@ Sets up the random chatter functions and constants
 Core action functions for `Event`'s usage. All of this stuff should be internal only.
 
 # 2
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (script-affection)
 Creates the final farewell poem
 
 # 4
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (definitions)
 makes the `mas_randchat` store globally available
@@ -1019,15 +1038,18 @@ declares helper functions for python tips
 Runs pre-script topics update code. Not really used
 
 # 5
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 Every topic is created at this init level. Avoid using this init level for anything else.
 
 # 9
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (updates_topics)
 Runs the label that inits the `updates` store with update mapping data.
 
 # 10
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_anni (script-anniversary)
 Sets up anniversary database as well as key anniversary adjusting functions
@@ -1071,6 +1093,7 @@ sets `music_volume` to the current volume of the music channel
 Properly sets the custom music directory, current track and the available music choices.
 
 # 11
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (script-topics)
 Builds the event lists and sets seen limit to huge amount if necessary.
@@ -1081,6 +1104,7 @@ Builds the event lists and sets seen limit to huge amount if necessary.
 * `mas_rev_mostseen` - list of most seen `Event`s
 
 # 15
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_affection (script-affection)
 Contains all the affection programming points, the logic to run those programming points, and wrapper functions around the core affection state comparators.
@@ -1098,6 +1122,7 @@ Contains all the affection programming points, the logic to run those programmin
 * `runAffGPPs` - runs the affection state group programming points
 
 # 20
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (script-affection)
 Declares all the globally available affection functions
@@ -1136,8 +1161,8 @@ Declares all the globally available affection functions
 * `mas_setAffection` - sets affection to a value
 * `mas_checkAffection` - pushes an appropriate event based on affection level
 
-
 # 100
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (screens)
 sets up the appropriate layout vars for ui text
@@ -1149,6 +1174,7 @@ declars a function for adjusting the conditional of the start date `Event`
 * `mas_chgCalEVul` - literally just changes conditional for the state date `Event`
 
 # 200
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_dockstat (zz_dockingstation)
 Declares Monika's dockingstation function
@@ -1163,10 +1189,12 @@ Declares Monika's dockingstation function
 * `generateMonika` - generates monika's new character file
 
 # 500
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 All images are built at this init level. 
 
 # 501
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (zz_overlays)
 Declares overlay-related functions
@@ -1178,6 +1206,7 @@ Declares overlay-related functions
 * `mas_OVLShow` - shows all overlay screens
 
 # 790
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_piano_keys (zz_pianokeys)
 Holds the functions for adding JSON songs to piano
@@ -1191,6 +1220,7 @@ Holds the functions for adding JSON songs to piano
 * `addStockSongs` - adds a preset list of songs to the `PianoNoteMatchList` database
 
 # 800
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_piano_keys (zz_pianokeys)
 Adds the stock and custom songs to the `PianoNoteMatchList` database. Also declares a function for generating the piano song menu.
@@ -1199,6 +1229,7 @@ Adds the stock and custom songs to the `PianoNoteMatchList` database. Also decla
 * `getSongChoices` - generates a list of tuples for the piano song selection menu
 
 # 810
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (zz_pianokeys)
 Creates the piano displayable
@@ -1214,6 +1245,7 @@ Creates the piano displayable
 * `pnmlSaveTuples` - saves `PianoNoteMatchList` data into `persistent` from corresponding objects in the `PianoNoteMatchList` database
 
 # 850
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (event-handler)
 Creates the centralized `Event` database for easy lookup
@@ -1226,11 +1258,13 @@ Creates the centralized `Event` database for easy lookup
 * `mas_getEVCL` - gets a calendar label for an `Event` object
 
 # 899
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (chess)
 inits the chess quiplist
 
 # 900
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 In general, all DelayedAction constructor functions are built here.
 
@@ -1244,6 +1278,7 @@ Contains DelayedAction constructor functions for greetings
 Contains DelayedAction constructor functions for the islands event
 
 # 994
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## mas_delact (event-handler)
 Sets up the DelayedAction map 
@@ -1256,11 +1291,13 @@ Sets up the DelayedAction map
 * `saveDelayedActionMap` - saves the runtime map of DelayedActions to `persistent`
 
 # 995
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (event-handler)
 Runs DelayedActions at the init stage
 
 # 999
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (updates)
 Runs the late update scripts
