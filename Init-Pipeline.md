@@ -44,11 +44,31 @@ In general:
 * [-2](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-2)
 * [-1](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-1)
 * [0](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#0)
+* [1](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#1)
+* [2](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#2)
+* [4](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#4)
+* [5](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#5)
+* [9](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#9)
+* [10](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#10)
+* [11](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#11)
+* [15](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#15)
+* [20](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#20)
+* [100](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#100)
+* [200](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#200)
+* [500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#500)
+* [501](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#501)
+* [790](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#790)
+* [800](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#800)
+* [810](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#810)
+* [850](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#850)
+* [899](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#899)
+* [900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#900)
+* [994](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#994)
+* [995](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#995)
+* [999](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#999)
 
-## by store
-
-## by file
-
+---
+Now for the actual init levels.
 
 # early
 
