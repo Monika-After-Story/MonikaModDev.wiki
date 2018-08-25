@@ -4,24 +4,24 @@ Init levels go from -999 -> 999. It is possible to use levels lower or higher th
 Python early is even before -999, and happens before `persistent` is loaded.
 
 In general:
-1. Logging can be done after -990.
-2. `persistent`s are backed up at -900.
-3. DelayedActions can be built after -600.
-4. The lock db can be used after -500.
-5. Docking Station can be used after -45.
-6. Affection's numerical value can be loaded after -10.
-7. Monika images can be built after -5.
-8. All topics are created at 5.
-9. Update migration mapping is setup at 9.
-10. Update scripts run at 10.
-11. Affection functions can be used after 20.
-12. Images are built at 500.
-13. Overlays can be hidden/shown/enabled/disabled after 501.
-14. Piano JSONS are loaded at 800.
-15. DelayedAction runtime map is loaded at 994.
-16. Init-stage DelayedActions are run at 995.
-17. Late update scripts are run at 999.
-
+1. `Event` framework created in early.
+2. Logging can be done after -990.
+3. `persistent`s are backed up at -900.
+4. DelayedActions can be built after -600.
+5. The lock db can be used after -500.
+6. Docking Station can be used after -45.
+7. Affection's numerical value can be loaded after -10.
+8. Monika images can be built after -5.
+9. All topics are created at 5.
+10. Update migration mapping is setup at 9.
+11. Update scripts run at 10.
+12. Affection functions can be used after 20.
+13. Images are built at 500.
+14. Overlays can be hidden/shown/enabled/disabled after 501.
+15. Piano JSONS are loaded at 800.
+16. DelayedAction runtime map is loaded at 994.
+17. Init-stage DelayedActions are run at 995.
+18. Late update scripts are run at 999.
 
 
 # QUICKLINKS
