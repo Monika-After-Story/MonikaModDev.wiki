@@ -11,16 +11,32 @@ Also, please keep content in the current release out of here until 1 release ver
 
 # Affection
 
+* put stuff here
+
 # Chess
+
+* put stuff here
 
 # Farewells
 
+* put stuff here
+
 # Greetings
+
+* put stuff here
 
 # Hangman
 
+* put stuff here
+
 # Piano
+
+* put stuff here
 
 # Pong
 
+* put stuff here
+
 # Topics
+
+* put stuff here
