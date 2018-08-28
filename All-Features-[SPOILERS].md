@@ -27,16 +27,16 @@ Also, please keep content in the current release out of here until 1 release ver
 
 # Hangman
 
-* put stuff here
+* Monika will pick a word at random, prompting you to enter your guesses on what letters comform the word. She will give you a hint on who'd like the word the most.
 
 # Piano
 
-* put stuff here
+* Let her listen to you playing, she may even join in.
 
 # Pong
 
-* put stuff here
+* Play the very first type of videogame that existed, with Monika as your opponent!
 
 # Topics
 
-* put stuff here
+* There are various topics around to which Monika will talk about. It can range from sports to lifestyle, works of art or even reflect on her actions.
