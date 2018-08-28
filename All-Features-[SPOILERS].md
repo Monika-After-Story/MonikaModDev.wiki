@@ -15,17 +15,17 @@ Also, please keep content in the current release out of here until 1 release ver
 
 # Chess
 
-* Play with Monika in chess. If you lose enough times, Monika will go easier on you
+* put stuff here
 
 # Farewells
 
-* When you say goodbye, Monika will say various farewells.
-If you spend too little time and you have high affection with Monika, she will mention it.
-If you spend a while with Monika, she will thank you for spending a lot of time with her.
+* put stuff here
 
 # Greetings
 
 * Randomly, there will be a black screen and you will be presented with a choice to knock or enter the room. If you decide to knock, Monika will ask you to wait as she tidies up the place. If you go in, she will be surprised and quickly "cleans" up the room back into the usual classroom setting you usually see her in. 
+* There is a random chance of a 'jumpscare' event firing up, showing a glitched sprite of Yuri, followed by a panicked Monika describing it as a side effect of her tinkering with the code.
+
 
 # Hangman
 
