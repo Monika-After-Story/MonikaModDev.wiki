@@ -84,6 +84,20 @@ To resolve this:
 
 Steam's folders are often write-protected, and may interfere with RenPy's built in updater. This results in incomplete installs even though it'll appear that it was successful. If you want to participate in unstable updates, its best to use a version of DDLC not from steam. We recommend using the [Doki Doki Mod Manager](https://doki.space) for easy management of DDLC installs with mods.
 
+### All the buttons look like this:
+![MAS with graphical button issues](https://user-images.githubusercontent.com/34464332/37690746-14d901de-2c7b-11e8-9d2b-b6ee4fa5d9be.png)
+
+Your computer may not have the graphical power/drivers to run DirectX or OpenGL. Try updating your graphics drivers. 
+If the problem persists, then:
+1. Add a text file called `environment.txt` in your `ddlc/` directory. 
+2. Write `RENPY_RENDERER="angle"` into that text file.
+3. Launch game.
+
+If the issue still persists, replace `angle` with `gl` and try again.
+If the issue still persists, replace `gl` with `sw` and try again. `sw` uses software rendering and will look terrible and run terribly.
+
+If the issue *still* persists, then your computer cannot run RenPy.
+
 ## Contributing
 
 ### I have an idea on how to improve Monika After Story, where do I suggest it?
