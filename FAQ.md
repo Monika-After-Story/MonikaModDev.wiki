@@ -95,7 +95,7 @@ If the problem persists, then:
 
 If the issue still persists:
 * replace `angle` with `gl` and try again.
-* replace `gl` with `sw` and try again. `sw` uses software rendering and will look terrible and run terribly.
+* **OR** replace `angle` with `sw` and try again. `sw` uses software rendering and will look terrible and run terribly.
 
 If the issue *still* persists, then your computer cannot run RenPy.
 
