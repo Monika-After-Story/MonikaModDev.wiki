@@ -31,10 +31,13 @@ Also, please keep content in the current release out of here until 1 release ver
 * Randomly, there will be a black screen and you will be presented with a choice to knock or enter the room. If you decide to knock, Monika will ask you to wait as she tidies up the place. If you go in, she will be surprised and quickly "cleans" up the room back into the usual classroom setting you usually see her in. 
 * There is a random chance of a 'jumpscare' event firing up, showing a glitched sprite of Yuri, followed by a panicked Monika describing it as a side effect of her tinkering with the code.
 
-
 # Hangman
 
 * Monika will pick a word at random, prompting you to enter your guesses on what letters comform the word. She will give you a hint on who'd like the word the most.
+
+# Music
+
+* put stuff here
 
 # Piano
 
@@ -47,3 +50,8 @@ Also, please keep content in the current release out of here until 1 release ver
 # Topics
 
 * There are various topics around to which Monika will talk about. It can range from sports to lifestyle, works of art or even reflect on her actions.
+
+# UI
+(Things involving the User Interface. This includes the settings screen)
+
+* put stuff here
