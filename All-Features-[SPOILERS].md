@@ -11,7 +11,7 @@ Also, please keep content in the current release out of here until 1 release ver
 
 # Affection
 
-* put stuff here
+* Determines a number of effects, such as the content of topics. It can be increased or decreased by a variety of actions, such as complimenting Monika or not seeing her for long periods of time, respectively. With a high (positive or negative) affection value, special events may occur.
 
 # Chess
 
