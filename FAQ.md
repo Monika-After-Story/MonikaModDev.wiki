@@ -69,6 +69,21 @@ Then it is likely that developer files have been installed, instead of the relea
 Games are unlocked after spending time with Monika, whether that be viewing new
 topics with her or keeping her running in the background.
 
+### MAS keeps telling me that there's an update, but when I click Update Now, it says MAS is up to date.
+
+This usually means that you have downloaded and installed a dev version (aka the source code) instead of a release zip. Release zips are found on our [Release Page](https://github.com/Backdash/MonikaModDev/releases), in the format "Monika_After_Story-#.#.#-Mod.zip". (**NOT Source code (zip)**). 
+
+To resolve this:
+1. Delete the `rpy` files in your `game/` directory.
+2. Do either of the following:
+    * Replace the contents of your `update/` folder with the contents of the `update/` folder in the release zip.
+    * **OR** Delete your `update/` folder and copy over all the files from the release zip into `game/`, overwriting existing files.
+3. Launch game. If you decided to replace contents of `update/`, then you will need to click Update Now to get the latest version.
+
+### I run unstable MAS from a steam install of DDLC and got a traceback about `writelog` missing after updating.
+
+Steam's folders are often write-protected, and may interfere with RenPy's built in updater. This results in incomplete installs even though it'll appear that it was successful. If you want to participate in unstable updates, its best to use a version of DDLC not from steam. We recommend using the [Doki Doki Mod Manager](https://doki.space) for easy management of DDLC installs with mods.
+
 ## Contributing
 
 ### I have an idea on how to improve Monika After Story, where do I suggest it?
