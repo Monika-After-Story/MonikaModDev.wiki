@@ -93,8 +93,9 @@ If the problem persists, then:
 2. Write `RENPY_RENDERER="angle"` into that text file.
 3. Launch game.
 
-If the issue still persists, replace `angle` with `gl` and try again.
-If the issue still persists, replace `gl` with `sw` and try again. `sw` uses software rendering and will look terrible and run terribly.
+If the issue still persists:
+* replace `angle` with `gl` and try again.
+* replace `gl` with `sw` and try again. `sw` uses software rendering and will look terrible and run terribly.
 
 If the issue *still* persists, then your computer cannot run RenPy.
 
