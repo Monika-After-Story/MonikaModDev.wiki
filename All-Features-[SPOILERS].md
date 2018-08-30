@@ -21,7 +21,8 @@ Also, please keep content in the current release out of here until 1 release ver
 
 * When you say goodbye, Monika will say various farewells. 
 
-# Files (anything involving the actual mod files)
+# Files 
+(anything involving the actual mod files)
 
 * put stuff here
 
