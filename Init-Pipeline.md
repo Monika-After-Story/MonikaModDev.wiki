@@ -396,7 +396,8 @@ basically 4 billion startup-related stuff. Mostly small things that dont go anyw
 Also is where some base keymap stuff is set (not custom keymaps).
 
 ### imports
-* datetime
+* `datetime`
+* `os`
 
 ### functions
 * `get_procs` - retreives list of running processes if on windows
