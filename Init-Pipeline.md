@@ -63,6 +63,7 @@ In general:
 * [850](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#850)
 * [899](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#899)
 * [900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#900)
+* [970](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#970)
 * [994](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#994)
 * [995](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#995)
 * [999](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#999)
@@ -114,16 +115,18 @@ Also creates the log folder if it doesn't exist.
 Core utility functions are defined here
 
 ### imports
-* os
-* shutil
+* `os`
+* `shutil`
+* `datetime`
 
 ### functions
-* clean_gui_text - cleans gui text by removing key symbols
-* tryparseint - attempts to parse a value into an int
-* copyfile - copies files from one location to another 
-* writelog - writes messages to mas log
-* trydel - attempts to delete a file at a path
-* logrotate - does a log rotation for a given log
+* `clean_gui_text` - cleans gui text by removing key symbols
+* `tryparseint` - attempts to parse a value into an int
+* `copyfile` - copies files from one location to another 
+* `writelog` - writes messages to mas log
+* `trydel` - attempts to delete a file at a path
+* `logrotate` - does a log rotation for a given log
+* `tryparsedt` - attempts to parse a string into a datetime
 
 # -900
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -171,17 +174,18 @@ Sets up the DelayedAction framework core.
 Initializes the LOCK DB portion of the `Event` framework.
 
 ### vars
-* mas_init_lockdb_template - lockdb template (designed to be modified when adding properties)
-* `persistent`._mas_event_init_lockdb - actual database for lock data. Initialized if None
-* `persistent`._mas_event_init_lockdb_template - stored lockdb template (used to check if properties have been added to the Event framework)
-* `Event`.INIT_LOCKDB - sets this to the lock database
+* `mas_init_lockdb_template` - lockdb template (designed to be modified when adding properties)
+* `persistent._mas_event_init_lockdb` - actual database for lock data. Initialized if None
+* `persistent._mas_event_init_lockdb_template` - stored lockdb template (used to check if properties have been added to the Event framework)
+* `Event.INIT_LOCKDB` - sets this to the lock database
 
 ## mas_dockstat (zz_dockingstation)
 initializes key dockstat constants
 
 ### constants
-* blocksize - irl blocksize we should be using for any file I/O
-* b64_blocksize - irl blocksize we should be using for file I/O with base64 encoded files
+* `blocksize` - irl blocksize we should be using for any file I/O
+* `b64_blocksize` - irl blocksize we should be using for file I/O with base64 encoded files
+* `MAS_PKG_*` - monika status constants
 
 # -100
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -214,13 +218,13 @@ checks if the DDLC archives are in the game folder.
 Initializes the DockingStation framework.
 
 ### imports
-* os
+* `os`
 
 ### vars
-* mas_docking_station - instance of `MASDockingStation`, centered around the characters folder
+* `mas_docking_station` - instance of `MASDockingStation`, centered around the characters folder
 
 ### classes
-* MASDockingStation - class designed for easy base64 file i/o + checksums. (think giving files and taking monika out)
+* `MASDockingStation` - class designed for easy base64 file i/o + checksums. (think giving files and taking monika out)
 
 # -11
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -290,17 +294,19 @@ Declares all the functions and constants used for DynamicDisplayable creation
 
 ### constants
 **NOTE:** There are lots of constants here. Only including the ones that might need to be changed often.
-* POSES - list of non-leaning poses
-* L_POSES - list of leaning poses
+* `POSES` - list of non-leaning poses
+* `L_POSES` - list of leaning poses
 
 ### vars
-* lean_clothes_blacklist - list of clothes that should disable leaning
-* lean_hair_blacklist - list of hair that should disable leaning
-* lean_acs_blacklist - list of accessories that should disable leaning
+* `lean_clothes_blacklist` - list of clothes that should disable leaning
+* `lean_hair_blacklist` - list of hair that should disable leaning
+* `lean_acs_blacklist` - list of accessories that should disable leaning
 
 ### functions
 **NOTE:** there are lots of image generation functions here. Only including functions that might be used outside of here.
-* init_acs - initializes an accessory for later use. **required for all accessories**
+* `init_acs` - initializes an accessory for later use. **required for all accessories**
+* `tryparsehair` - checks if the given hair string exists
+* `tryparseclothes` - checks if the given clothes string exists
 
 # -4
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -393,16 +399,28 @@ Also is where some base keymap stuff is set (not custom keymaps).
 * datetime
 
 ### functions
-* get_procs - retreives list of running processes if on windows
-* is_running - checks if a process in the given list of process names is currently running
-* is_file_present - checks if a file is present. **NOTE:** this uses relative directories and is bad choice for cross platform. Better to use os.access instead.
-* mas_cvToHM - converts minutes into hour / minutes
-* mas_cvToDHM - converts miniutes into a displayable form of hour / minutes
-* get_pos - gets position of currently playing music
-* delete_all_saves - deletes all saved games. (basically useless)
-* delete_character - deletes a character file. (basically useless)
-* pause - seems to be a variant of pause? unsure of usage
-* enumerate_steam - returns installed Steam IDs from a steam install. Untested, unused, probably buggy
+* `get_procs` - retreives list of running processes if on windows
+* `is_running` - checks if a process in the given list of process names is currently running
+* `is_file_present` - checks if a file is present
+* `mas_cvToHM` - converts minutes into hour / minutes
+* `mas_isSTtoAny` - checks if a time object is within a suntime amount and an hour / minute amount
+* `mas_isSRtoAny` - checks if a time object is within sunrise and an hour / minute amount
+* `mas_isSStoAny` - checks if a time object is within sunset and an hour / minute amount
+* `mas_isAnytoST` - checks if a time object is within an hour / minute amount and a suntime amount
+* `mas_isAnytoSR` - checks if a time object is within an hour / minute amount and sunrise
+* `mas_isAnytoSS` - checks if a time object is within an hour / minute amount and sunset
+* `mas_isMNtoSR` - checks if a time object is wtihin midnight to sunrise
+* `mas_isSRtoN` - checks if a time object is within sunrise to noon
+* `mas_isNtoSS` - checks if a time object is within noon to sunset
+* `mas_isSStoMN` - checks if a time object is within sunset to midnight
+* `mas_isSunny` - checks if a time object is within sunrise to sunset
+* `mas_isNight` - checks if a time object is not within sunrise to sunset
+* `mas_cvToDHM` - converts miniutes into a displayable form of hour / minutes
+* `get_pos` - gets position of currently playing music
+* `delete_all_saves` - deletes all saved games. (basically useless)
+* `delete_character` - deletes a character file. (basically useless)
+* `pause` - seems to be a variant of pause? unsure of usage
+* `enumerate_steam` - returns installed Steam IDs from a steam install. Untested, unused, probably buggy
 
 ## evhand (event-handler)
 Event menu constants and key functions. also contains some `Event` databases
@@ -1184,9 +1202,19 @@ Declares Monika's dockingstation function
 * `mas_utils`
 * `cStringIO`
 * `os`
+* `mas_greetings`
+* `mas_sprites`
+* `evhand`
+* `random`
+* `datetime`
+* `threading`
 
 ### functions
 * `generateMonika` - generates monika's new character file
+* `findMonika` - finds Monika's character file
+* `parseMoniData` - parses monika character file data into components
+* `selectReturnHomeGreeting` - picks an appropriate greeting if we are returning monika to characters folder
+* `diffCheckTimes` - returns a timedelta difference between last checkin/checkout times
 
 # 500
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1276,6 +1304,12 @@ Contains DelayedAction constructor functions for greetings
 
 ## mas_delact (script-islands-event)
 Contains DelayedAction constructor functions for the islands event
+
+# 970
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## global (script-ch30)
+Checks for monika's file
 
 # 994
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
