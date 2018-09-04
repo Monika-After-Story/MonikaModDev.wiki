@@ -79,13 +79,13 @@ The `Event`, `MASButtonDisplayable`, and `MASQuipList` classes are defined here.
 Also basically the Event framework.
 
 ### imports
-* singleton
-* datetime
+* `singleton`
+* `datetime`
 
 ### constants
-* MAS_MONIKA_Z - zorder for monika display
-* MAS_BACKGROUND_Z - zorder for bg display
-* EV_ACT* - EV action constants + list of those constants
+* `MAS_MONIKA_Z` - zorder for monika display
+* `MAS_BACKGROUND_Z` - zorder for bg display
+* `EV_ACT*` - EV action constants + list of those constants
 
 ### classes
 * Event - core class that represents basically every topic
@@ -96,22 +96,25 @@ Also basically the Event framework.
 Flowcheck (FC) constants are defined here
 
 ### constants
-* MAS_FC_* - flowcheck constants and list of them for DelayedAction framework
+* `MAS_FC_*` - flowcheck constants and list of them for DelayedAction framework
+
+## global (zz_backup)
+Does persistent checks and disables backup system if necessary.
 
 # -999
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (definitions)
-sets not_finite_loop checking to 120 seconds instead of 60.
+sets `not_finite_loop` checking to 120 seconds instead of 60.
 Also creates the log folder if it doesn't exist.
 
 ### imports
-* os
+* `os`
 
 # -990
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## mas_utils (definitions)
+## `mas_utils` (definitions)
 Core utility functions are defined here
 
 ### imports
@@ -127,6 +130,7 @@ Core utility functions are defined here
 * `trydel` - attempts to delete a file at a path
 * `logrotate` - does a log rotation for a given log
 * `tryparsedt` - attempts to parse a string into a datetime
+* `trywrite` - attempts to write a file
 
 # -900
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1060,6 +1064,7 @@ Runs pre-script topics update code. Not really used
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 Every topic is created at this init level. Avoid using this init level for anything else.
+We also use this init to generate the backup notes.
 
 # 9
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
