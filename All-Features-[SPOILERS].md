@@ -17,7 +17,7 @@ Also, please keep content in the current release out of here until 1 release ver
 
 * Play with Monika in chess. If you lose enough times, Monika will go easier on you.
 
-# Farewells
+# Goodbye
 
 When you say goodbye, Monika will say various farewells. Depending on which goodbye you choose, the way Monika will greet you when you get back. These are the goodbyes you can choose:
 
