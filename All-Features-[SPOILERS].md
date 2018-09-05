@@ -17,6 +17,11 @@ Also, please keep content in the current release out of here until 1 release ver
 
 * Play with Monika in chess. If you lose enough times, Monika will go easier on you.
 
+# Files 
+(anything involving the actual mod files)
+
+* put stuff here
+
 # Goodbye
 
 When you say goodbye, Monika will say various farewells. Depending on which goodbye you choose, the way Monika will greet you when you get back. These are the goodbyes you can choose:
@@ -43,11 +48,6 @@ Monika tells you to study hard, and encourages you by saying that "nothing is mo
 
 ### _"Goodbye."_
 Monika will say a random farewell; however, if you say this at reasonable hours to go to sleep, she'll assume you're going to bed, and she'll wish you sweet dreams.
-
-# Files 
-(anything involving the actual mod files)
-
-* put stuff here
 
 # Greetings
 
