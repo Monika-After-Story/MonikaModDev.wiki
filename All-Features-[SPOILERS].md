@@ -35,6 +35,7 @@ Also, please keep content in the current release out of here until 1 release ver
 
 # Files 
 (anything involving the actual mod files)
+
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * put stuff here
@@ -100,6 +101,7 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
 
 # UI
 (Things involving the User Interface. This includes the settings screen)
+
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * put stuff here
