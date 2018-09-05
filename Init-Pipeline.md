@@ -943,16 +943,17 @@ declares some runtime functions, adds Repeatables to the calendar.
 * `mas_calRaiseOverlayShield` - disables input for the calendar overlay
 * `mas_calShowOverlay` - shows the calendar overlay, if not already showing
 
-## mas_dockstat (zz_dockingstation)
+## `mas_dockstat` (`zz_dockingstation`)
 not core, but still important functions
 
 ### imports
-* store
+* `store`
+* `cPickle`
 
 ### functions
-* setMoniSize - does some calculating to figure out the appropriate Monika filesize
+* s`etMoniSize` - does some calculating to figure out the appropriate Monika filesize
 
-## global (zz_hotkeys)
+## global (`zz_hotkeys`)
 basically all the hotkey-related functions are here. I'm only listing the public ones.
 
 ### functions
@@ -964,20 +965,20 @@ basically all the hotkey-related functions are here. I'm only listing the public
 * `disable_esc` - disables the game menu / escape key (via `quick_menu`)
 * `set_keymaps` - inits the keymaps
 
-## global (zz_hotkey_buttons)
+## global (`zz_hotkey_buttons`)
 inits runtime hotkey button functions, as well as shows the buttons
 
 ### functions
-* HKBHideButtons - hides the buttons
-* HKBShowButtons - shows the buttons
+* `HKBHideButtons` - hides the buttons
+* `HKBShowButtons` - shows the buttons
 * `mas_HKBRaiseShield` - disables the buttons
 * `mas_HKBDropShield` - enables the buttons
 * `mas_HKBIsEnabled` - checks if the buttons are enabled
 * `mas_HKBIsVisible` - checks if the buttons are visible
-* MovieOverlayHideButtons - hides movie buttons
-* MovieOverlayShowButtons - shows movie buttons
+* `MovieOverlayHideButtons` - hides movie buttons
+* `MovieOverlayShowButtons` - shows movie buttons
 
-## global (zz_music_selector)
+## global (`zz_music_selector`)
 declars music-related functions
 
 ### imports
