@@ -19,7 +19,30 @@ Also, please keep content in the current release out of here until 1 release ver
 
 # Farewells
 
-* When you say goodbye, Monika will say various farewells. 
+When you say goodbye, Monika will say various farewells. Depending on which goodbye you choose, the way Monika will greet you when you get back. These are the goodbyes you can choose:
+
+### _"I'll be going away for a while."_
+This goodbye negates affection loss over not spending time with Monika for several consecutive days.
+
+### _"I'm going to work."_
+Monika tells you to work hard, and that she'll be waiting for you when you get back.
+
+### _"I'm going to sleep."_
+Depending on what time of day you say this, Monika will react differently: 
+
+* If you go to bed between 10:00 and midnight, Monika will simply wish you sweet dreams.
+
+* If you go to bed past midnight, Monika will comment on you being up so late, with varying degrees of concern depending on the time, and should you stay up all night (past 5:00), Monika will be upset, and she'll tell you to go get some rest. 
+
+* If you say this during the afternoon (between midday and 18:00), Monika will assume you're taking a nap, and wishes you a restful sleep. 
+
+* If you say this after the afternoon, but before reasonable hours (between 18:00 and 20:00), Monika will say that it's a bit early, and she'll ask you if you'd rather spend some more time with her. At this point, you can either accept or decline.
+
+### _"I'm going to class."_
+Monika tells you to study hard, and encourages you by saying that "nothing is more attractive than a guy/girl/person with good grades".
+
+### _"Goodbye."_
+Monika will say a random farewell; however, if you say this at reasonable hours to go to sleep, she'll assume you're going to bed, and she'll wish you sweet dreams.
 
 # Files 
 (anything involving the actual mod files)
