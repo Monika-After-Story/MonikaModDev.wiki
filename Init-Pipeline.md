@@ -669,15 +669,23 @@ creates the custom graphics menu displayable
 ### classes
 MASGraphicsMenu - custom displayable for changing the render
 
-## mas_hangman (zz_hangman)
+## `mas_hangman` (`zz_hangman`)
 initializes some hangman constants
 
+### imports
+* `store`
+* `copy`
+* `random`
+
 ### constants
-* MONI_WORDS - list of monika's words
+* `MONI_WORDS` - list of monika's words
+* `EASY_MODE` - constant for easy hangman mode
+* `NORM_MODE` - constant for normal hangman mode
+* `HARD_MODE` - constant for hard hangman mode
 
 ### vars
-* hm_words - list of remaining hangman words
-* all_hm_words - list of all hangman words
+* `hm_words` - dict of current selectable words by difficulty
+* `all_hm_words` - dict of all hangman words by difficulty
 
 ## hkb_button (zz_hotkey_buttons)
 state vars for button enabling
@@ -1105,11 +1113,8 @@ Declares the background update check function
 ## global (updates)
 Runs the version update migration scripts.
 
-## global (zz_hangman)
-Inits the wordlist for hangman
-
-### vars
-* `all_hm_words` - list containing all hangman words. This is filled here
+## global (`zz_hangman`)
+Inits the wordlists for hangman
 
 ## songs (zz_music_selector)
 sets `music_volume` to the current volume of the music channel
