@@ -9,49 +9,99 @@ Also, please keep content in the current release out of here until 1 release ver
 
 (I'm going to divide this up into preliminary sections, go ahead and add more definitive ones remove others if it seems right)
 
+## Quicklinks
+
+* [Affection](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#affection)
+* [Chess](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#chess)
+* [Files](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#files)
+* [Goodbyes](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#goodbyes)
+* [Greetings](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#greetings)
+* [Hangman](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#hangman)
+* [Music](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#music)
+* [Piano](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#piano)
+* [Pong](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#pong)
+* [Topics](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#topics)
+* [UI](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#ui)
+
 # Affection
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * Determines a number of effects, such as the content of topics. It can be increased or decreased by a variety of actions, such as complimenting Monika or not seeing her for long periods of time, respectively. With a high (positive or negative) affection value, special events may occur.
 
 # Chess
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * Play with Monika in chess. If you lose enough times, Monika will go easier on you.
-
-# Farewells
-
-* When you say goodbye, Monika will say various farewells. 
 
 # Files 
 (anything involving the actual mod files)
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+
 * put stuff here
 
+# Goodbyes
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+
+When you say goodbye, Monika will say various farewells. Depending on which goodbye you choose, the way Monika will greet you when you get back. These are the goodbyes you can choose:
+
+### _"I'll be going away for a while."_
+This goodbye negates affection loss over not spending time with Monika for several consecutive days.
+
+### _"I'm going to work."_
+Monika tells you to work hard, and that she'll be waiting for you when you get back.
+
+### _"I'm going to sleep."_
+Depending on what time of day you say this, Monika will react differently: 
+
+* If you go to bed between 10:00 and midnight, Monika will simply wish you sweet dreams.
+
+* If you go to bed past midnight, Monika will comment on you being up so late, with varying degrees of concern depending on the time, and should you stay up all night (past 5:00), Monika will be upset, and she'll tell you to go get some rest. 
+
+* If you say this during the afternoon (between midday and 18:00), Monika will assume you're taking a nap, and wishes you a restful sleep. 
+
+* If you say this after the afternoon, but before reasonable hours (between 18:00 and 20:00), Monika will say that it's a bit early, and she'll ask you if you'd rather spend some more time with her. At this point, you can either accept or decline.
+
+### _"I'm going to class."_
+Monika tells you to study hard, and encourages you by saying that "nothing is more attractive than a guy/girl/person with good grades".
+
+### _"Goodbye."_
+Monika will say a random farewell; however, if you say this at reasonable hours to go to sleep, she'll assume you're going to bed, and she'll wish you sweet dreams.
+
 # Greetings
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * Randomly, there will be a black screen and you will be presented with a choice to knock or enter the room. If you decide to knock, Monika will ask you to wait as she tidies up the place. If you go in, she will be surprised and quickly "cleans" up the room back into the usual classroom setting you usually see her in. 
 * There is a random chance of a 'jumpscare' event firing up, showing a glitched sprite of Yuri, followed by a panicked Monika describing it as a side effect of her tinkering with the code.
 
 # Hangman
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * Monika will pick a word at random, prompting you to enter your guesses on what letters comform the word. She will give you a hint on who'd like the word the most.
 
 # Music
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * put stuff here
 
 # Piano
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * Let her listen to you playing, she may even join in.
 
 # Pong
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * Play the very first type of videogame that existed, with Monika as your opponent!
 
 # Topics
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * There are various topics around to which Monika will talk about. It can range from sports to lifestyle, works of art or even reflect on her actions.
 
 # UI
 (Things involving the User Interface. This includes the settings screen)
+
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * put stuff here
