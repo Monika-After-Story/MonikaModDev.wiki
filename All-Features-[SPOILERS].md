@@ -60,7 +60,7 @@ Depending on what time of day you say this, Monika will react differently:
 
 * If you say this during the afternoon (between midday and 18:00), Monika will assume you're taking a nap, and wishes you a restful sleep. 
 
-* If you say this after the afternoon, but before reasonable hours (between 18:00 and 20:00), Monika will say that it's a bit early, and she'll ask you if you'd rather spend some more time with her. At this point, you can either accept or decline.
+* If you say this after the afternoon, but before reasonable hours (between 18:00 and 20:00), Monika will say that it's a bit early to go to sleep, and she'll ask you if you'd rather spend some more time with her. At this point, you can either accept or decline.
 
 ### _"I'm going to class."_
 Monika tells you to study hard, and encourages you by saying that "nothing is more attractive than a guy/girl/person with good grades".
