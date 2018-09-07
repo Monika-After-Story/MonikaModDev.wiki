@@ -118,6 +118,7 @@ Also creates the log folder if it doesn't exist.
 Core utility functions are defined here
 
 ### imports
+* `store`
 * `os`
 * `shutil`
 * `datetime`
