@@ -1137,8 +1137,9 @@ Builds the event lists and sets seen limit to huge amount if necessary.
 # 15
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## mas_affection (script-affection)
+## `mas_affection` (`script-affection`)
 Contains all the affection programming points, the logic to run those programming points, and wrapper functions around the core affection state comparators.
+Also initializes the variying talk / play menu quips
 **NOTE:** Makes a reference copy of the `persistent`
 **NOTE:** Makes a reference copy of the `layout` store.
 
