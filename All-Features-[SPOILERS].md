@@ -14,6 +14,7 @@ Also, please keep content in the current release out of here until 1 release ver
 ## Quicklinks
 
 * [Affection](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#affection)
+* [Calendar](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#calendar)
 * [Chess](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#chess)
 * [Files](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#files)
 * [Goodbyes](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#goodbyes)
@@ -29,6 +30,11 @@ Also, please keep content in the current release out of here until 1 release ver
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * Determines a number of effects, such as the content of topics. It can be increased or decreased by a variety of actions, such as complimenting Monika or not seeing her for long periods of time, respectively. With a high (positive or negative) affection value, special events may occur.
+
+# Calendar
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+
+* put stuff here
 
 # Chess
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
