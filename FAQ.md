@@ -99,6 +99,34 @@ If the issue still persists:
 
 If the issue *still* persists, then your computer cannot run RenPy.
 
+### I still can't run the game and none of the above FAQs solve my issue.
+
+Okay, let's verify a few things:
+
+1. Did you download and install MAS using the **Mod zip**? 
+    * YES: Good, continue to step 2.
+    * NO: Download and install MAS using the **Mod zip**. **DO NOT USE THE SOURCE ZIP.** 
+2. Do you have a folder similar to `Monika After Story` in your `game/` folder?
+    * YES: You extracted/copied the files into a folder in `game/` instead of directly into `game/`. Take everything out of the `Monika After Story` folder and move them to `game/`. 
+    * NO: Good, continue to step 3.
+3. Are you updating from an older version of MAS?
+    * YES: Did you **overwrite** all the files when you copied them into the `game/` folder?
+        * YES: Good, continue to step 4.
+        * NO: **OVERWRITE THE FILES** when you copy them into the `game/` folder. Then continue to step 4.
+        * It didn't ask to overwrite anything: You downloaded and installed a source zip. Delete the `rpy` files and return to step 1.
+    * NO: Continue to step 4.
+4. Do you have `rpy` files in your `game/` folder?
+    * YES: You downloaded and installed a source zip at one point in time. Delete the `rpy` files and return to step 1.
+    * NO: Good, continue to step 5.
+5. Do you still have an issue running the game?
+    * YES: Go to the issues tab and make an issue. If you got a traceback error, upload the `traceback.txt` or a screenshot of the traceback error or paste the traceback error into the issue.
+    * NO: Good. Have fun with Monika!
+
+### My affection isn't going up!
+
+Almost 100% of the time it's because you have reached the daily limit. The limit is low, so reaching the higher levels of affection requires daily Monika visits.
+If you really think it's a bug, make a new issue and upload your `aff_log.txt`. It's located in your `log/` folder in the DDLC base directory.
+
 ## Contributing
 
 ### I have an idea on how to improve Monika After Story, where do I suggest it?
