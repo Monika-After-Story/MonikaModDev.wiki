@@ -388,7 +388,7 @@ Everything here is suitable only for the poemgame, so not going to mention them 
 # -1
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## _mas_root (definitions)
+## `_mas_root` (definitions)
 contains very powerful functions. not for the faint of heart
 
 ### functions
@@ -734,6 +734,26 @@ sets up music functions and the music menu
 * initMusicChoices - initializes the music menu
 * isInMusicList - checks if a song is int he music menu list
 
+## `mas_filereacts` (`zz_reactions`)
+Sets up the file reactions framework
+
+### imports
+* `store`
+* `mas_utils`
+* `datetime`
+* `random`
+
+### vars
+* `filereact_db` - File reaction `Event` database
+* `filereact_map` - mapping filenames to file reaction events.
+* `foundreact_map` - volitaile map containing reactable filenames to on disk filenames.
+* `th_foundreact_map` - threaded variant of `foundreact_map`
+* `connectors` - `MASQuipList` of connectors for file reactions
+* `gift_connectors` - `MASQuipList` of gift connectors for file reactions
+
+### functions
+* `addReaction` - adds a file reaction (this is internalized, there is a global variant)
+
 # 0
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -1014,6 +1034,13 @@ defines shield functions
 * `mas_MUMUDropShield` - enables the music menu
 * `mas_MUMURaiseShield` - disables the music menu
 
+## global (`zz_reactions`)
+Public versions of some key reaction functions
+
+### functions
+* `addReaction` - adds file reactions
+* `mas_checkReactions` - checks file reactions
+
 # 1
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -1264,11 +1291,14 @@ Holds the functions for adding JSON songs to piano
 # 800
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## mas_piano_keys (zz_pianokeys)
+## `mas_piano_keys` (`zz_pianokeys`)
 Adds the stock and custom songs to the `PianoNoteMatchList` database. Also declares a function for generating the piano song menu.
 
 ### functions
 * `getSongChoices` - generates a list of tuples for the piano song selection menu
+
+## global (`zz_reactions`)
+Deletes files of reactions that failed to be deleted.
 
 # 810
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1323,7 +1353,10 @@ Contains DelayedAction constructor functions for the islands event
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (script-ch30)
-Checks for monika's file
+Checks for monika's file, as well as file reactions
+
+### imports
+* `mas_filereacts`
 
 # 994
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
