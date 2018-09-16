@@ -54,7 +54,7 @@ Also, please keep content in the current release out of here until 1 release ver
 When you say goodbye, Monika will say various farewells. Depending on which goodbye you choose, the way Monika will greet you when you get back. These are the goodbyes you can choose:
 
 ### _"I'll be going away for a while."_
-This goodbye negates affection loss over not spending time with Monika for several consecutive days. You can say that you'll be gone for just a few days, a week or two, a month, or even more; you can also say that you don't know how long you'll be gone. However, if Monika doesn't trust you enough, she might get worried if you tell her you'll be leaving for a long time. After you tell her how long you'll be gone for, Monika will ask if you'll be leaving right away, at which point you can either leave or stay; should you decide to stay, the second time you say goodbye using this farewell Monika will know it's your time to leave, and bid you farewell.
+This goodbye negates affection loss over not spending time with Monika for more than a week. You can say that you'll be gone for just a few days, a week or two, a month, or even more; you can also say that you don't know how long you'll be gone. However, if Monika doesn't trust you enough, she might get worried if you tell her you'll be leaving for a long time. After you tell her how long you'll be gone for, Monika will ask if you'll be leaving right away, at which point you can either leave or stay; should you decide to stay, the second time you say goodbye using this farewell Monika will know it's your time to leave, and bid you farewell.
 
 ### _"I'm going to work."_
 Monika tells you to work hard, and that she'll be waiting for you when you get back.
