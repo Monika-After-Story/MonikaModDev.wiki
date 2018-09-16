@@ -926,7 +926,10 @@ Splash messages are defined here
 ## global (sprite-chart)
 All of Monika's images are defined here
 
-## mas_updater (updater)
+## `mas_coffee` (sprite-chart)
+Coffee-related vars are defined here
+
+## `mas_updater` (updater)
 inits a ton of updater related stuff
 
 ### constants
@@ -1073,6 +1076,15 @@ Core action functions for `Event`'s usage. All of this stuff should be internal 
 
 # 2
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## global (definitions)
+Creates coffee related functions
+
+### functions
+* `mas_isCoffeeTime` - checks if its coffee time
+* `mas_brewCoffee` - starts brewing coffee
+* `mas_drinkCoffee` - starts drinking coffee
+* `mas_resetCoffee` - resets coffee vars
 
 ## global (script-affection)
 Creates the final farewell poem
