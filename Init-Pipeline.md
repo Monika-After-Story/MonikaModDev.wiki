@@ -143,11 +143,11 @@ Runs the `persistent` backup system. All code here is not intended for runtime u
 * os
 * mas_utils
 
-## mas_ics (zz_dockingstation)
+## `mas_ics` (`zz_dockingstation`)
 Initializes image checksums and file maps for decoding images at runtime
 
 ### imports
-* os
+* `os`
 
 # -600
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -184,13 +184,14 @@ Initializes the LOCK DB portion of the `Event` framework.
 * `persistent._mas_event_init_lockdb_template` - stored lockdb template (used to check if properties have been added to the Event framework)
 * `Event.INIT_LOCKDB` - sets this to the lock database
 
-## mas_dockstat (zz_dockingstation)
+## `mas_dockstat` (`zz_dockingstation`)
 initializes key dockstat constants
 
 ### constants
 * `blocksize` - irl blocksize we should be using for any file I/O
 * `b64_blocksize` - irl blocksize we should be using for file I/O with base64 encoded files
 * `MAS_PKG_*` - monika status constants
+* `MAS_SBD_*` - monika surprise party constants
 
 # -100
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1247,7 +1248,7 @@ declars a function for adjusting the conditional of the start date `Event`
 # 200
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## mas_dockstat (zz_dockingstation)
+## `mas_dockstat` (`zz_dockingstation`)
 Declares Monika's dockingstation function
 
 ### imports
@@ -1256,6 +1257,7 @@ Declares Monika's dockingstation function
 * `cStringIO`
 * `os`
 * `mas_greetings`
+* `mas_ics`
 * `mas_sprites`
 * `evhand`
 * `random`
@@ -1268,6 +1270,7 @@ Declares Monika's dockingstation function
 * `parseMoniData` - parses monika character file data into components
 * `selectReturnHomeGreeting` - picks an appropriate greeting if we are returning monika to characters folder
 * `diffCheckTimes` - returns a timedelta difference between last checkin/checkout times
+* `packageCheck` - more generic package checking function that can do either `signForPackage` and `createPackageSlip`
 
 # 500
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1365,7 +1368,7 @@ Contains DelayedAction constructor functions for the islands event
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (script-ch30)
-Checks for monika's file, as well as file reactions
+Checks for monika's file, as well as file reactions, as well as bday stuff
 
 ### imports
 * `mas_filereacts`
