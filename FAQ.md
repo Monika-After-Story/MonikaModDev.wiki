@@ -62,7 +62,7 @@ If the traceback includes a line like the following:
 The label chara_monika_scare is defined twice, at
 ```
 
-Then it is likely that developer files have been installed, instead of the release distribution. Ensure that the game files downloaded were from the latest release, found on our [Release Page](https://github.com/Backdash/MonikaModDev/releases), and that the file downloaded was the mod zip file and *not* the Source Code.
+Then it is likely that developer files have been installed, instead of the release distribution. Ensure that the game files downloaded were from the latest release, found on our [Release Page](http://www.monikaafterstory.com/releases.html).
 
 ### Where are the minigames (chess, hangman, piano...)?
 
@@ -71,7 +71,7 @@ topics with her or keeping her running in the background.
 
 ### MAS keeps telling me that there's an update, but when I click Update Now, it says MAS is up to date.
 
-This usually means that you have downloaded and installed a dev version (aka the source code) instead of a release zip. Release zips are found on our [Release Page](https://github.com/Backdash/MonikaModDev/releases), in the format "Monika_After_Story-#.#.#-Mod.zip". (**NOT Source code (zip)**). 
+This usually means that you have downloaded and installed a dev version (aka the source code) instead of a release zip. Release zips are found on our [Release Page](http://www.monikaafterstory.com/releases.html). 
 
 To resolve this:
 1. Delete the `rpy` files in your `game/` directory.
