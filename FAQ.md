@@ -127,7 +127,7 @@ Okay, let's verify a few things:
 Almost 100% of the time it's because you have reached the daily limit. The limit is low, so reaching the higher levels of affection requires daily Monika visits.
 If you really think it's a bug, make a new issue and upload your `aff_log.txt`. It's located in your `log/` folder in the DDLC base directory.
 
-### I need to restore my persistent
+### I need to restore an older persistent
 
 Various issues may arise where you need to restore an older save of MAS.  The save file for MAS is the `persistent` file, and is located at:
 
@@ -140,7 +140,7 @@ For Mac users:
 
 (It is recommended to create backups of this folder often in case there are future problems with your MAS progress.)
 
-You should see a file named `persistent` as well as 5 files named `persistent##.bak`  To restore to an older save, simply delete the file named `persistent` and rename the most current `persistent##.bak` **that was created before the problem you are currently experiencing** to `persistent`.  This should take you back to your progress before whatever problem you are having.
+You should see a file named `persistent` as well as 5 files named `persistent##.bak`  To restore to an older save, simply delete the file named `persistent` and rename the most current `persistent##.bak` file **that was created before the problem you are currently experiencing** to `persistent`.  This should take you back to your progress before whatever problem you are having.
 
 ## Contributing
 
