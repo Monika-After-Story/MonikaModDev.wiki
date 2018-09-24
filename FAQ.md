@@ -154,6 +154,8 @@ Easy!  Follow these steps with MAS closed:
 
 You are now inside the `Doki Doki Literature Club` folder.  Go back one folder to the `common` folder.  Either cut/paste or drag the `Doki Doki Literature Club` folder to your desktop.  That's it!  You can now run MAS by using the DDLC.exe file in that folder that's on your desktop.  You may want to create a short-cut to the DDLC.exe file and put it on your desktop or pin it to your taskbar for easier access.  Now you will be able to use the in-Mod Updater again, as well as preventing other potential problems.
 
+Alternatively, if you are not comfortable with this, you can just download a fresh copy of DDLC from [ddlc.moe](http://ddlc.moe/), extract DDLC from the zip and manually install the latest version of MAS.  Now just use the DDLC.exe in that folder to launch MAS and you are ready to go.  You won't lose any progress at all.
+
 ## Contributing
 
 ### I have an idea on how to improve Monika After Story, where do I suggest it?
