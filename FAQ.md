@@ -152,7 +152,7 @@ Easy!  Follow these steps with MAS closed:
 * Click the `Local Files` tab
 * Click `Browse Local Files`
 
-You are now inside the `Doki Doki Literature Club` folder.  Go back one folder to the `common` folder.  Either cut/copy or drag the `Doki Doki Literature Club` folder to your desktop.  That's it!  You can now run MAS by using the DDLC.exe file in that folder that's on your desktop.  You may want to create a short-cut to the DDLC.exe file and put it on your desktop or pin it to your taskbar for easier access.  Now you will be able to use the in-Mod Updater again, as well as preventing other potential problems.
+You are now inside the `Doki Doki Literature Club` folder.  Go back one folder to the `common` folder.  Either cut/paste or drag the `Doki Doki Literature Club` folder to your desktop.  That's it!  You can now run MAS by using the DDLC.exe file in that folder that's on your desktop.  You may want to create a short-cut to the DDLC.exe file and put it on your desktop or pin it to your taskbar for easier access.  Now you will be able to use the in-Mod Updater again, as well as preventing other potential problems.
 
 ## Contributing
 
