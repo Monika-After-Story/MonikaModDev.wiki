@@ -1293,7 +1293,7 @@ Declares Monika's dockingstation function
 # 205
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-# `mas_dockstat` (`zz_dockingstation`)
+## `mas_dockstat` (`zz_dockingstation`)
 Declares async promises.
 
 ### imports
