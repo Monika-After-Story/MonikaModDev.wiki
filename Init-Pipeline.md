@@ -32,6 +32,7 @@ In general:
 * [-999](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-999)
 * [-990](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-990)
 * [-900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-900)
+* [-750](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-750)
 * [-600](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-600)
 * [-500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-500)
 * [-100](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-100)
@@ -55,6 +56,7 @@ In general:
 * [20](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#20)
 * [100](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#100)
 * [200](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#200)
+* [205](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#205)
 * [500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#500)
 * [501](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#501)
 * [790](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#790)
@@ -149,6 +151,18 @@ Initializes image checksums and file maps for decoding images at runtime
 ### imports
 * `os`
 
+# -750
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `mas_threading` (`zz_threading`)
+Declares the `MASAsyncWrapper` class
+
+### imports
+* `threading`
+
+### classes
+* `MASAsyncWrapper` - class that does nicely abstracted multithreading / async functions
+
 # -600
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -196,23 +210,24 @@ initializes key dockstat constants
 # -100
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## mas_utils (definitions)
+## `mas_utils` (definitions)
 Initializes utility functions, mainly ones not needed super early
 
 ### imports
-* datetime
-* ctypes
-* random
-* cStringIO.StringIO
+* `datetime`
+* `ctypes`
+* `random`
+* `cStringIO.StringIO`
 
 ### functions
-* tryparsefloat - attempts parsing a value into a float
-* add_years - date adjusting function
-* add_months - date adjusting function
-* sod - takes a datetime object and returns it with time set to the "start of day"
-* mdnt - takes a datetime object and returns it with time set to midnight
-* am3 - takes a datetime object and returns it with time set to 3am
-* randomblob - generates a random blob of data in a StringIO buffer
+* `tryparsefloat` - attempts parsing a value into a float
+* `add_years` - date adjusting function
+* `add_months` - date adjusting function
+* `sod` - takes a datetime object and returns it with time set to the "start of day"
+* `mdnt` - takes a datetime object and returns it with time set to midnight
+* `am3` - takes a datetime object and returns it with time set to 3am
+* `randomblob` - generates a random blob of data in a StringIO buffer
+* `log_entry` - logs historical entries into the given log
 
 ## global (splash)
 checks if the DDLC archives are in the game folder.
@@ -1267,10 +1282,29 @@ Declares Monika's dockingstation function
 ### functions
 * `generateMonika` - generates monika's new character file
 * `findMonika` - finds Monika's character file
+* `init_findMonka` - find Monika, init version
 * `parseMoniData` - parses monika character file data into components
 * `selectReturnHomeGreeting` - picks an appropriate greeting if we are returning monika to characters folder
 * `diffCheckTimes` - returns a timedelta difference between last checkin/checkout times
 * `packageCheck` - more generic package checking function that can do either `signForPackage` and `createPackageSlip`
+* `checkinMonika` - checks Monika into the docking station
+* `checkoutMonika` - checks Monika out of the docking station
+
+# 250
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+# `mas_dockstat` (`zz_dockingstation`)
+Declares async promises.
+
+### imports
+* `mas_threading`
+
+### vars
+* `monikagen_promise` - `MASAsyncWrapper` object for generation Monika
+* `monikafind_promise` - `MASAsyncWrapper` object for finding Monika
+
+### functions
+* `abortGenPromise` - specifically aborts the generation promise in case we aborted it.
 
 # 500
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
