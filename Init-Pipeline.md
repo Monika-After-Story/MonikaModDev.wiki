@@ -1290,7 +1290,7 @@ Declares Monika's dockingstation function
 * `checkinMonika` - checks Monika into the docking station
 * `checkoutMonika` - checks Monika out of the docking station
 
-# 250
+# 205
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 # `mas_dockstat` (`zz_dockingstation`)
