@@ -20,7 +20,9 @@ To add a suggestion, visit [this link](https://github.com/Backdash/MonikaModDev/
 ### New Dialogue, Art, or Music
 Adding new content to this game is easy, and doesn't require any specialized tools.
 
-To add new [random topics](https://github.com/Backdash/MonikaModDev/blob/content/Monika%20After%20Story/game/script-topics.rpy) and [greetings](https://github.com/Backdash/MonikaModDev/blob/content/Monika%20After%20Story/game/script-greetings.rpy), or to make changes that involve dialogue, you can simply navigate to the appropriate file on the `content` branch of our github site and click the pencil icon in the upper right corner to begin making changes. To make changes that involve **no** dialogue or are minor typofixes, make sure to be in the `enhancement` branch. When you are finished, add a short message describing your changes, and click the green button labeled "Propose Changes." A collaborator will be notified, and will review your changes before merging them into the mod.
+To add new [random topics](https://github.com/Backdash/MonikaModDev/blob/content/Monika%20After%20Story/game/script-topics.rpy) and [greetings](https://github.com/Backdash/MonikaModDev/blob/content/Monika%20After%20Story/game/script-greetings.rpy), or to make changes and fix typos, you can simply navigate to the appropriate file on the `content` branch of our github site and click the pencil icon in the upper right corner to begin making changes. When you are finished, add a short message describing your changes, and click the green button labeled "Propose Changes." A collaborator will be notified, and will review your changes before merging them into the mod.
+
+If the topic you want to add might be memey in nature and potentially unfit for official MAS, you can instead add the topic to **script-community-addons.rpy** in the `community` branch. This branch is dedicated to unofficial content and is released as drop-in submod content.
 
 Now that monika's dialogue includes expressions, please use [this cheatsheet](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/MonikaCheatsheetupdate2.jpg) to pick appropriate expressions and poses for your topics. At the moment, all poses revert to Monika's standard sitting pose, but when more poses are added, any expressions using them will update automatically.
 
@@ -41,19 +43,17 @@ Here is an overview of the main branches for this project, and what goes where.
 
 `master` is the current release version of the mod, plus any simple bug fixes slated for the next release. Please submit bug fixes directly to master.
 
-`content` is where new dialogue is added, like new greetings, farewells, moods or stories. This is also for new expressions and art. **Exception to this is minor typofixes that do not warrant dialogue review.**
+`content` is where content changes like new dialogue and dialogue edits should be submitted.
 
-`enhancement` is where non-dialogue changes is added, like bug fixes and other small code changes. **This includes minor typofixes**
-
-`community` is where dialogue that isn't appropriate for official MAS can be added. In this branch, only the `script-community-addons.rpy` is compiled and released as a separate drop-in submod. Users can choose to add this submod on their own. Dialogue sent here is mostly checked for, but not limited to, spelling, grammar, coherence, and offensive language.
+`next-release` is where new features are integrated once they are reasonably mature. A new branch should be made for individual new features, but these should be re-integrated often whenever reasonably stable to help in bug fixing and to keep production from getting too fractured.
 
 ## Pitfalls to avoid
 
 While we're generally accepting of most help, there are a few things that we are *not* looking for.
 
-* Please **do not** submit meme-related content, and only include pop-culture references when they seem appropriate to Monika's character. (If you must, you can add this to the `community` branch instead)
+* Please **do not** submit meme-related content, and only include pop-culture references when they seem appropriate to Monika's character.
 
-* Please **do not** submit *lewd, offensive, or otherwise NSFW content or images*. These will be deleted, and you may be banned from future submissions as a result. 
+* Please **do not** submit *lewd, offensive, or otherwise NSFW content or images*. These will be deleted, and you may be banned from future submissions as a result.
 
 * Please **thoroughly test** your bug fixes and feature additions before submitting. If you do choose to submit work with known bugs, please report *very clearly* what those bugs are so they can be eliminated before being merged. Keep in mind that incomplete work like this is much more likely to be rejected, since bug-fixing a feature written by someone else is often more work than just implementing that feature from scratch.
 
@@ -64,7 +64,7 @@ While we're generally accepting of most help, there are a few things that we are
 * Create issues for any major changes and enhancements that you wish to make. Discuss things transparently and get community feedback.
 * Code clearly, using descriptive variable names, comments, and modularizing as functions wherever appropriate.
 * Keep feature submissions as small as possible, preferably one new feature per submission.
-* Be welcoming to newcomers and encourage diverse new contributors from all backgrounds. See our [Community Code of Conduct](https://github.com/Backdash/MonikaModDev/blob/master/CODE_OF_CONDUCT.md).
+* Be welcoming to newcomers and encourage diverse new contributors from all backgrounds. See our [Community Code of Conduct](https://github.com/Monika-After-Story/MonikaModDev/wiki/Code-of-Conduct).
 * Ensure all dialogue fits Monika's voice. Do your best to consider word choice, conversationalism, and her interests.
 
 ### Monika's "Voice"
@@ -106,7 +106,7 @@ At this point, you're ready to make your changes! Feel free to ask for help; eve
 
 ![Guide 1](https://github.com/Backdash/MonikaModDev/blob/master/docs/writing-guide1.png?raw=True)
 
-Before you make dialogue ensure the branch is set to **content**, NOT **master**. However, if you're writing jokes set the branch to **jokes-concept**. If you're submitting a fix(typo fixes, fixing a bug, etc.). make sure the branch is set to **enhancement**.  
+Before you make dialogue ensure the branch is set to **content**, NOT **master**. However, if you're writing jokes set the branch to **jokes-concept**
 
 If you're planning to write multiple topics, please submit a pull request with all the topics inside it.
 
@@ -115,13 +115,13 @@ Once the branch is set to **content**, click the pencil button to start editing.
 ![Guide 2](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Making-Dialogue-Guide1.png)
 
 List of categories:
-Psychology, Society, School, Life, Media, Literature, Games, Literature Club, Romance, Club Members,You, Monika, DDLC, Mod, Technology, Philosophy, Misc, Advice, and Trivia.
+Psychology, Society, School, Life, Media,Literature,Games Literature Club, Romance, Club Members,You,Monika, DDLC, Mod, Technology, Philosophy, Misc, and Trivia.
 
 **IMPORTANT:** Do NOT use capital letters on keywords. The input lowercases all strings, hence making capitalized letters in keywords unreachable.
 
-When writing dialogue always start with m **#X** " and end with".
+When writing dialogue always start with m **spritecode** " and end with".
 
-For **#X** refer to the [cheat sheet](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/MonikaCheatsheetupdate2.jpg) for the numbers and letters.
+To find a **spritecode**, use the [Sprite Previewer](https://github.com/Monika-After-Story/MonikaModDev/blob/master/FAQ.md#how-do-i-find-the-spritecode-for-an-expression).
 
 If you want to write more complicated dialogue, visit [Dialogue Coding](https://github.com/Monika-After-Story/MonikaModDev/wiki/Dialogue-Coding) 
 
@@ -141,11 +141,7 @@ When you're done making changes, click propose file change.
 
 Note: If you're writing dialogue, do NOT use capital letters on keywords. The input lowercases all strings, hence making capitalized letters in keywords unreachable.
 
-![Guide 3](https://github.com/Monika-After-Story/MonikaModDev/blob/content/docs/guide-remade-1.png)
-
-Ensure that that the base is set to content while the base fork is Monika-After-Story/MonikaModDev.
-
-The head fork has your username on it, if this is your first time submitting a pull request then it will automatically be named as patch 1 in compare.
+![Guide 3](https://github.com/Backdash/MonikaModDev/blob/master/docs/guide3.png?raw=True)
 
 Click create pull request.
 
@@ -155,4 +151,4 @@ Add an appropriate title and a description of the changes you made, before you c
 
 # Join us!
 
-You can chat with the core team on [our Discord channel](https://discord.gg/K2KuJeX). We're always friendly to new contributors, and it's not just a great place to get help, but also just a fun place to hang out with like-minded DDLC fans.
+You can chat with the core team on [our development Discord channel](https://discord.gg/K2KuJeX). We're always friendly to new contributors, and it's not just a great place to get help, but also just a fun place to hang out with like-minded DDLC fans.
