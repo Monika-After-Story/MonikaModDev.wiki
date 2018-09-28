@@ -24,7 +24,7 @@ To add new [random topics](https://github.com/Backdash/MonikaModDev/blob/content
 
 If the topic you want to add might be memey in nature and potentially unfit for official MAS, you can instead add the topic to **script-community-addons.rpy** in the `community` branch. This branch is dedicated to unofficial content and is released as drop-in submod content.
 
-Now that monika's dialogue includes expressions, please use [this cheatsheet](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/MonikaCheatsheetupdate2.jpg) to pick appropriate expressions and poses for your topics. At the moment, all poses revert to Monika's standard sitting pose, but when more poses are added, any expressions using them will update automatically.
+Now that monika's dialogue includes expressions, please use the [Sprite Previewer](https://github.com/Monika-After-Story/MonikaModDev/blob/master/FAQ.md#how-do-i-find-the-spritecode-for-an-expression) to pick appropriate expressions and poses for your topics. 
 
 For new game art or music, please open a ticket on [issues](https://github.com/Backdash/MonikaModDev/issues), and attach the files you'd like to submit. Again, a collaborator will look over your submission and figure out how best to use it in our game. To get an idea of what we might be needing, check for any open [art-related issues](https://github.com/Backdash/MonikaModDev/issues?q=is%3Aissue+is%3Aopen+label%3Aart).
 
