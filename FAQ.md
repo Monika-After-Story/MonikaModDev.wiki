@@ -131,7 +131,7 @@ If you really think it's a bug, make a new issue and upload your `aff_log.txt`. 
 
 Various issues may arise where you need to restore an older save of MAS.  The save file for MAS is the `persistent` file, and is located at:
 
-For Windows users:  goto either `%APPDATA%\RenPy\Monika After Story` or `%APPDATA%\Roaming\RenPy\Monika After Story` depending on your system.
+For Windows users:  hold down the `Windows` key and press `R`, copy and paste either `%APPDATA%\RenPy\Monika After Story` or `%APPDATA%\Roaming\RenPy\Monika After Story` (depending on your system) into the prompt.
 
 For Mac users:
 * Open `Finder`
