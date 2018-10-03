@@ -170,6 +170,12 @@ We are always looking for new dialogue and art. Please see our [Contributing Gui
 
 Our issues page will show a list of technical issues, new features, and requests that are available. Anything with the [Help Wanted](https://github.com/Backdash/MonikaModDev/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) tag is a good place to start if you would like to help add something to the game!
 
+### I put my Pull Request in the wrong branch and don't want to suffer the wrath of devs! How do I fix it?
+
+You'll have to change the branch your PR is on. Ideally, you would want to do a git rebase, as shown here:
+![](https://user-images.githubusercontent.com/38822045/46440684-176b4b80-c732-11e8-98ef-edaad9f28f6c.png)
+You could also make a brand new PR if you want to annoy some devs. Please don't do that. 
+
 ### How can I get in touch with the development staff?
 
 The easiest way to contact our dev team is through our [Discord channel](https://discord.gg/7P5DnJ4).
