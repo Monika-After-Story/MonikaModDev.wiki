@@ -319,13 +319,13 @@ Declares all the functions and constants used for DynamicDisplayable creation
 * `L_POSES` - list of leaning poses
 
 ### vars
-* `lean_clothes_blacklist` - list of clothes that should disable leaning
-* `lean_hair_blacklist` - list of hair that should disable leaning
 * `lean_acs_blacklist` - list of accessories that should disable leaning
 
 ### functions
 **NOTE:** there are lots of image generation functions here. Only including functions that might be used outside of here.
 * `init_acs` - initializes an accessory for later use. **required for all accessories**
+* `init_hair` - initalizes a hairstyle for later use. **required for all hairstyles**
+* `init_clothes_` - initializes clothes for later use. **required for all clothes**
 * `tryparsehair` - checks if the given hair string exists
 * `tryparseclothes` - checks if the given clothes string exists
 
@@ -386,16 +386,20 @@ Initializes topic-related constants and helper functions
 Initializes MASMonika character object for hair/clothing/acs framework
 
 ### imports
-* math
-* namedtuple (UNUSED)
+* `math`
+* `namedtuple` (UNUSED)
 
 ### classes
-* MASMonika - represents Monika's clothes and hair and accessories
-* MASPoseMap - helper class for mapping poses to images. Very specialized for MASAccessory
-* MASAccessory - class representation of an accessory
+* `MASMonika` - represents Monika's clothes and hair and accessories
+* `MASPoseMap` - helper class for mapping poses to images.
+* `MASSpriteBase` - base class for all object-represented sprite sets
+* `MASSpriteFallbackBase` - base class for all object-represented sprite sets that can use `MASPoseMap` as a fallback system
+* `MASAccessory` - class representation of an accessory
+* `MASHair` - class representation of a hairstyle
+* `MASClothes` - class representation of clothes
 
 ### functions
-* mas_drawmonika - drawing function used for DynamicDisplayables
+* `mas_drawmonika` - drawing function used for DynamicDisplayables
 
 ## mas_poemgame_fun (zz_poemgame)
 Poemgame-related functions initalized here
@@ -638,7 +642,7 @@ functions core to the topic selection algorithm. Also seeds random.
 * mas_buildSeenEventLists - builds the seen / most seen event lists
 
 ## global (sprite-chart)
-initializes MASAccessory objects
+initializes `MASAccessory`, `MASHair`, and `MASClothes` objects
 
 ## global (updater)
 Creates the custom displayable updater screen
