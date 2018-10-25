@@ -55,6 +55,7 @@ In general:
 * [15](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#15)
 * [20](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#20)
 * [100](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#100)
+* [101](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#101)
 * [200](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#200)
 * [205](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#205)
 * [500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#500)
@@ -250,22 +251,49 @@ Initializes the DockingStation framework.
 # -11
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## mas_island_event (script-islands-event)
+## `mas_o31_event` (`script-holidays`)
+Sets up the o31 event vars and image decoder
+
+### imports
+* `store`
+* `mas_dockstat`
+* `mas_ics`
+
+### vars
+* `o31_cg_station` - MASDockingStation instance centered around the o31 cg folder
+* `o31_cg_decoded` - True if we decoded the cg, False otherwise
+* `mas_return_from_tt` - True if we just returned from the Trick/Treat farewell
+
+### functions
+* `decodeImage` - decodes a specific cg image
+* `removeImages` - removes all cg images
+* `isMonikaInCostume` - True if monika is in costume, False otherwise
+* `isTTGreeting` - True if we have a greeting type associated with a Trick/Treat farewell
+
+## `mas_island_event` (`script-islands-event`)
 Sets up the island event image decoder function
 
 ### imports
-* os
-* store
-* mas_dockstat
-* mas_ics
-* mas_utils
+* `store`
+* `mas_dockstat`
+* `mas_ics`
 
 ### vars
-* islands_station - MASDockingStation instance centered around the islands folder
+* `islands_station` - MASDockingStation instance centered around the islands folder
 
 ### functions
-* decodeImages - decodes island images
-* removeImages - removes island images
+* `decodeImages` - decodes island images
+* `removeImages` - removes island images
+
+## `mas_dockstat` (`zz_dockingstation`)
+sets up image decoder functions
+
+### imports
+* `mas_utils`
+
+### functions
+* `decodeImages` - generic image decoder
+* `removeImages` - generic image remover
 
 # -10
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -548,11 +576,15 @@ Declares helper anniversary build functions
 * build_anni - builds an anniversary date using the first_session datetime and the given advancers
 * build_anni_end - same as build_anni, except gets the ending datetime of an anniversary
 
-## mas_globals (script-ch30)
+## `mas_globals` (`script-ch30`)
 Meant to initalize globals. not really used though.
 
 ### vars
-* dlg_workflow - True if we are in the middle of dialogue, False otherwise
+* `dlg_workflow` - True if we are in the middle of dialogue, False otherwise
+* `show_vignette` - True if we should show the vignette mask everywhere, False means do not show
+* `show_lightning` - True if we should show lightning during idle, False means do not show
+* `lightning_chance` - 1 out of x chance that lightning will show during idle
+* `lightning_s_chance` - 1 out of x chance that the sayori lightning egg will show during idle
 
 ## mas_compliments (script-compliments)
 initializes compliment menu constants, the compliment database, and compliment quips
@@ -922,6 +954,8 @@ Only going to mention some of the stuff here.
 * `slow_dismiss` - callback for when Monika talks
 * `is_morning` - checks if it's currently morning
 * `mas_shouldRain` - checks if it should rain based on current affection
+* `mas_forceRain` - forces rain art, sounds, and locks rain topics
+* `mas_lockHair` - locks hair topics
 
 ## gmr (script-greetings)
 Stuff related to the Listen option in the opendoor greeting
@@ -1003,7 +1037,7 @@ not core, but still important functions
 * `cPickle`
 
 ### functions
-* s`etMoniSize` - does some calculating to figure out the appropriate Monika filesize
+* `setMoniSize` - does some calculating to figure out the appropriate Monika filesize
 
 ## global (`zz_hotkeys`)
 basically all the hotkey-related functions are here. I'm only listing the public ones.
@@ -1114,6 +1148,9 @@ Creates the final farewell poem
 
 ## global (definitions)
 makes the `mas_randchat` store globally available
+
+## `global` (`script-islands-event`)
+adjust islands flag if needed
 
 ## mas_ptod (script-python)
 declares helper functions for python tips
@@ -1264,6 +1301,12 @@ declars a function for adjusting the conditional of the start date `Event`
 ### functions
 * `mas_chgCalEVul` - literally just changes conditional for the state date `Event`
 
+# 101
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `global` (`script-holidays`)
+sets up holiday related start up stuff
+
 # 200
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -1272,7 +1315,6 @@ Declares Monika's dockingstation function
 
 ### imports
 * `store`
-* `mas_utils`
 * `cStringIO`
 * `os`
 * `mas_greetings`
@@ -1293,6 +1335,7 @@ Declares Monika's dockingstation function
 * `packageCheck` - more generic package checking function that can do either `signForPackage` and `createPackageSlip`
 * `checkinMonika` - checks Monika into the docking station
 * `checkoutMonika` - checks Monika out of the docking station
+* `getCheckTimes` - gets a corresponding checkin/checkout time for a given checksum
 
 # 205
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1406,7 +1449,11 @@ Contains DelayedAction constructor functions for the islands event
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (script-ch30)
-Checks for monika's file, as well as file reactions, as well as bday stuff
+Checks for:
+* monika's file
+* file reactions
+* bday stuff
+* o31 stuff
 
 ### imports
 * `mas_filereacts`
