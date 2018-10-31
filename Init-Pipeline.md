@@ -429,6 +429,12 @@ Initializes MASMonika character object for hair/clothing/acs framework
 ### functions
 * `mas_drawmonika` - drawing function used for DynamicDisplayables
 
+## `mas_sprites` (sprite-chart)
+Programming points for sprites
+
+### imports
+* `store`
+
 ## mas_poemgame_fun (zz_poemgame)
 Poemgame-related functions initalized here
 Everything here is suitable only for the poemgame, so not going to mention them here.
