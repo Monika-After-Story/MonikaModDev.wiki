@@ -7,9 +7,12 @@ In general:
 1. `Event` framework created in early.
 2. Logging can be done after -990.
 3. `persistent`s are backed up at -900.
-4. DelayedActions can be built after -600.
-5. The lock db can be used after -500.
-6. Docking Station can be used after -45.
+4. DelayedActions can be built after -880.
+5. Pre-adding DelayedActions can happen after -880.
+6. DelayedAction creation functions need to be defined before -875
+7. Historical data saving happens at -800.
+7. The lock db can be used after -500.
+8. Docking Station can be used after -45.
 7. Affection's numerical value can be loaded after -10.
 8. Monika images can be built after -5.
 9. All topics are created at 5.
@@ -32,6 +35,15 @@ In general:
 * [-999](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-999)
 * [-990](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-990)
 * [-900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-900)
+* [-880](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-880)
+* [-875](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-875)
+* [-876](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-876)
+* [-860](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-860)
+* [-850](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-850)
+* [-816](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-816)
+* [-815](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-815)
+* [-810](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-810)
+* [-800](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-800)
 * [-750](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-750)
 * [-600](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-600)
 * [-500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-500)
@@ -152,6 +164,119 @@ Initializes image checksums and file maps for decoding images at runtime
 ### imports
 * `os`
 
+# -880
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `global` (`event-handler`)
+Sets up the `MASDelayedAction` framework core.
+
+### vars
+* `persistent._mas_delayed_action_list` - static list of `MASDelayedAction` ids. initialized if None
+* `mas_delayed_action_map` - runtime map of `MASDelayedActions`
+
+### classes
+* `MASDelayedAction` - class used for the DelayedAction framework
+
+### functions
+* `mas_removeDelayedAction` - functions used for removing/dequeing DelayedActions
+* `mas_runDelayedAction` - attempts to run DelayedActions
+* `mas_addDelayedAction` - functions used for adding/queueing DelayedActions
+
+## `mas_delact` (`event-handler`)
+Declares a special function for adding `MASDelayedAction` ids early in the pipeline.
+
+### imports
+* `store`
+
+### functions
+* `_MDA_safeadd` - special function for early adding of `MASDelayedAction`. Normal users should use the approved add/remove functions instead of this.
+
+# -876
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+In general, all `MASDelayedAction` constructor functions are built here.
+
+## `mas_delact` (`script-greetings`)
+Contains `MASDelayedAction` constructor functions for greetings
+
+## `mas_delact` (`script-islands-event`)
+Contains `MASDelayedAction` constructor functions for the islands event
+
+## `mas_delact` (`script-story-events`)
+Contains `MASDelayedAction` constructor functions for the bday events. Also contains the action callables for those `MASDelayedActions`.
+
+# -875
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `mas_delact` (`event-handler`)
+Contains a map mapping `MASDelayedAction` creation functions to IDs.
+Because of this, all `MASDelayedAction` creation functions need to be created before this init level.
+
+# -860
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `mas_history` (`zz_history`)
+Declares main history saver functions and constants, as well as some `persistents`
+
+### imports
+* `store`
+* `datetime`
+
+### constants
+* `L_FOUND` - found data in the archives
+* `L_NO_YEAR` - did not find year in the archives
+* `L_NO_KEY` - did not find key in the archives
+
+### functions
+* `addMHS` - adds a `MASHistorySaver` object to the database.
+* `getMHS` - retrieves a `MASHistorySaver` object based on ID
+
+# -850
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `global` (`zz_history`)
+Declares public history saver functions and the main class
+
+### classes
+* `MASHistorySaver` - history saving object that automates data migration as well as other things
+
+### functions
+* `mas_HistLookup` - looks up data in the archives
+* `mas_HistLookup_ot` - looks up data in the archives, over multiple years
+* `mas_HistLookup_otl` - looks up data in the archives, given a list of years
+* `mas_HistVerify` - checks if some data matches what was stored in the archives at one point. (checks multiple years)
+
+# -816
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+`MASDelayedAction` callbacks can be defined here, but it's better to define them closer to where they are needed.
+
+# -815
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `mas_history` (`zz_history`)
+Where programming points for `MASHistorySaver` objects can be defined.
+
+### imports
+* `_MDA_safeadd` from `mas_delact`
+
+# -810
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+Most `MASHistorySaver` objects are created here.
+
+## `global` (`script-holidays`)
+Creates the `MASHistorySaver` object for o31.
+
+## `global` (`zz_history`)
+Creates the `MASHistorySaver` object for player model variables and bday.
+
+# -800
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `mas_history` (`zz_history`)
+Runs the `MASHistorySaver` algorithm.
+
 # -750
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -167,20 +292,7 @@ Declares the `MASAsyncWrapper` class
 # -600
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## global (event-handler)
-Sets up the DelayedAction framework core.
 
-### vars
-* `persistent`._mas_delayed_action_list - static list of DelayedAction ids. initialized if None
-* mas_delayed_action_map - runtime map of DelayedActions
-
-### classes
-* MASDelayedAction - class used for the DelayedAction framework
-
-### functions
-* mas_removeDelayedAction* - functions used for removing/dequeing DelayedActions
-* mas_runDelayedAction - attempts to run DelayedActions
-* mas_addDelayedAction* - functions used for adding/queueing DelayedActions
 
 ## mas_delact (event-handler)
 
@@ -1444,12 +1556,6 @@ In general, all DelayedAction constructor functions are built here.
 
 ## global (screens)
 Inits the quit messages for layout
-
-## mas_delact (script-greetings)
-Contains DelayedAction constructor functions for greetings
-
-## mas_delact (script-islands-event)
-Contains DelayedAction constructor functions for the islands event
 
 # 970
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
