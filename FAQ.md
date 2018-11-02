@@ -138,6 +138,8 @@ For Mac users:
 * Click `Go` at the top of your screen and hold alt/option to make `Library` appear and click it
 *  Follow `Library > RenPy > Monika After Story`
 
+For Linux users: the persistent is located at `~/.renpy/Monika After Story`
+
 (It is recommended to create backups of this folder often in case there are future problems with your MAS progress.)
 
 You should see a file named `persistent` as well as 5 files named `persistent##.bak`  To restore to an older save, simply delete the file named `persistent` and rename the most current `persistent##.bak` file **that was created before the problem you are currently experiencing** to `persistent`.  This should take you back to your progress before whatever problem you are having.
