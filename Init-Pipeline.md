@@ -1030,17 +1030,24 @@ inits import `Event` related functions
 * datetime
 
 ### functions
-* addEvent - adds an `Event` object to an `Event` database. Core function used for every Event init.
-* global versions of hideEvent*/lockEvent*/unlockEvent* functions
+* `addEvent` - adds an `Event` object to an `Event` database. Core function used for every `Event` init.
+* `mas_hideEvent` - locks/derandoms/depools/deconditionals an event
+* `mas_hideEventLabel` - same as above but for an event label
+* `mas_showEvent` - unlocks/randoms/pools an event
+* `mas_showEventLabel` - same as above but for an event label
+* `mas_lockEvent` - locks an event
+* `mas_lockEventLabel` - same as above but for an event label
+* `mas_unlockEvent` - unlocks an event
+* `mas_unlockEventLabel` - same as bove but for an event label
 * global versions of isFuture/isPresent/isPast functions
-* pushEvent - push an Event to the Event stack
-* queueEvent - queues an Event to the Event stack
-* popEvent - pops the next Event from the stack.
-* seen_event - checks if an Event has been seen or is currently in the Event stack
-* restartEvent - pushes an interuppted Event back onto the Event stack if its not in the blacklist
-* mas_isRstBlk - checks if the given label is part of the blacklist
-* mas_cleanJustSeen* - functions for cleaning an Event list of things that were seen recently
-* mas_unlockPrompt - attempts to unlock a Pool Event
+* `pushEvent` - push an Event to the Event stack
+* `queueEvent` - queues an Event to the Event stack
+* `popEvent` - pops the next Event from the stack.
+* `seen_event` - checks if an Event has been seen or is currently in the Event stack
+* `restartEvent` - pushes an interuppted Event back onto the Event stack if its not in the blacklist
+* `mas_isRstBlk` - checks if the given label is part of the blacklist
+* `mas_cleanJustSeen*` - functions for cleaning an Event list of things that were seen recently
+* `mas_unlockPrompt` - attempts to unlock a Pool Event
 
 ## global (import_ddlc)
 1 function lol
