@@ -19,12 +19,13 @@ In general:
 10. Update migration mapping is setup at 9.
 11. Update scripts run at 10.
 12. Affection functions can be used after 20.
-13. Images are built at 500.
-14. Overlays can be hidden/shown/enabled/disabled after 501.
-15. Piano JSONS are loaded at 800.
-16. DelayedAction runtime map is loaded at 994.
-17. Init-stage DelayedActions are run at 995.
-18. Late update scripts are run at 999.
+13. Selectable data is loaded from persistent at 200.
+14. Images are built at 500.
+15. Overlays can be hidden/shown/enabled/disabled after 501.
+16. Piano JSONS are loaded at 800.
+17. DelayedAction runtime map is loaded at 994.
+18. Init-stage DelayedActions are run at 995.
+19. Late update scripts are run at 999.
 
 
 # QUICKLINKS
@@ -49,6 +50,7 @@ In general:
 * [-500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-500)
 * [-100](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-100)
 * [-45](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-45)
+* [-20](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-20)
 * [-11](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-11)
 * [-10](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-10)
 * [-5](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-5)
@@ -90,7 +92,7 @@ Now for the actual init levels.
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (definitions)
-The `Event`, `MASButtonDisplayable`, and `MASQuipList` classes are defined here.
+The `Event`, `MASButtonDisplayable`, `MASQuipList` and `MASMailbox` classes are defined here.
 Also basically the Event framework.
 
 ### imports
@@ -103,9 +105,10 @@ Also basically the Event framework.
 * `EV_ACT*` - EV action constants + list of those constants
 
 ### classes
-* Event - core class that represents basically every topic
-* MASButtonDisplayable - core displayable that can act as a button in custom displayables
-* MASQuipList - quip manager class for easy quip management. Not used often, but can do random label launching nicely
+* `Event` - core class that represents basically every topic
+* `MASButtonDisplayable` - core displayable that can act as a button in custom displayables
+* `MASQuipList` - quip manager class for easy quip management. Not used often, but can do random label launching nicely
+* `MASMailbox` - async communication helper for comms between objects. Users should extend this rather than use directly.
 
 ## global (event-handler)
 Flowcheck (FC) constants are defined here
@@ -360,6 +363,17 @@ Initializes the DockingStation framework.
 ### classes
 * `MASDockingStation` - class designed for easy base64 file i/o + checksums. (think giving files and taking monika out)
 
+# -20
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `global` (`zz_selector`)
+Declares selectable classes.
+
+### classes
+* `MASSelectableAccessory` - Selectable class for accessories
+* `MASSelectableHair` - Selectable class for hair
+* `MASSelectableClothes` - Selectable class for clothes
+
 # -11
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -440,6 +454,48 @@ state vars for enabling certain functions
 
 ### functions
 * allowdismiss - returns state of allow_dismiss
+
+## `mas_selspr` (`zz_selector`)
+Declares selection screen constants and functions, and the selectable mailbox class
+
+### imports
+* `store`
+* `mas_utils`
+
+### constants
+* `MB_DISP` - display text mailbox constant
+* `MB_DISP_DEF` - default display text mailbox constant
+* `MB_CONF` - confirm flag enable mailbox constant
+* `SELECT_ACS` - accessory selection type constant
+* `SELECT_HAIR` - hair selection type constant
+* `SELECT_CLOTH` - clothes selection type constant
+
+### vars
+* `ACS_SEL_MAP` - accessory selectables map
+* `ACS_SEL_SL` - accessory selectables sorted list
+* `HAIR_SEL_MAP` - hair selectables map
+* `HAIR_SEL_SL` - hair selectables sorted list
+* `CLOTH_SEL_MAP` - clothes selectables map
+* `CLOTH_SEL_SL` - clothes selectables sorted list
+
+### functions
+* `init_selectable_acs` - ints a selectable for an accessory.
+* `init_selectable_clothes` - inits a selectable for clothes
+* `init_selectable_hair` - inits a selectable for hair
+* `save_selectables` - saves selectable data to persistent
+* `load_selectables` - loads selectable data from persistent
+* `get_sel_acs` - gets the selectable for an accessory
+* `get_sel_clothes` - gets the selectable for clothes
+* `get_sel_hair` - gets the selectable for hair
+* `lock_acs` - locks selectable for an accessory
+* `lock_clothes` - locks selectable for clothes
+* `lock_hair` - locks selectable for hair
+* `unlock_acs` - unlocks selectable for an accessory
+* `unlock_clothes` - unlocks selectable for clothes
+* `unlock_hair` - unlocks selectable for hair
+
+### classes
+* `MASSelectableSpriteMailbox` - mailbox specific to selection screen mechanics
 
 ## global (zz_transforms)
 only one thing. the image existence checker
@@ -923,6 +979,15 @@ Sets up the file reactions framework
 
 ### functions
 * `addReaction` - adds a file reaction (this is internalized, there is a global variant)
+
+## `global` (`zz_selector`)
+Declares displayable for selectables
+
+### imports
+* `random`
+
+### classes
+* `MASSelectableImageButtonDisplayable` - displayable for an image button that is associated with selectable.
 
 # 0
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1454,6 +1519,9 @@ Declares Monika's dockingstation function
 * `checkinMonika` - checks Monika into the docking station
 * `checkoutMonika` - checks Monika out of the docking station
 * `getCheckTimes` - gets a corresponding checkin/checkout time for a given checksum
+
+## `mas_selspr` (`zz_selector`)
+Loads selectable data.
 
 # 205
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
