@@ -1,6 +1,6 @@
 # Intro
 
-Accepting features from version **0.8.8** and previous.
+Accepting features from version **0.8.9** and previous.
 
 **WARNING** everything in here consists of spoilers for this mod.
 
