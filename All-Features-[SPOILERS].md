@@ -34,7 +34,7 @@ Also, please keep content in the current release out of here until 1 release ver
 # Calendar
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
-* put stuff here
+* Lists holidays and Monika's birthday. Located behind Monika in the spaceroom, can be accessed by clicking on it.
 
 # Chess
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
