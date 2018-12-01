@@ -90,12 +90,12 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
 # Music
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
-* put stuff here
+* Change the BGM. Contains songs from the game's OST and fan-made remixes.
 
 # Piano
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
-* Let her listen to you playing, she may even join in.
+* Let her listen to you playing, she may even join in. Playing Your Reality to her prompts reactions based on how well you're playing.
 
 # Pong
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
