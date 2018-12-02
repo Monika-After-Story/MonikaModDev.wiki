@@ -215,6 +215,9 @@ Contains `MASDelayedAction` constructor functions for the bday events. Also cont
 Contains a map mapping `MASDelayedAction` creation functions to IDs.
 Because of this, all `MASDelayedAction` creation functions need to be created before this init level.
 
+### imports
+* `datetime`
+
 # -860
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
