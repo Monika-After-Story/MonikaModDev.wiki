@@ -154,6 +154,24 @@ Core utility functions are defined here
 # -900
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
+## `mas_affection` (`script-affection`)
+Affection constants and core functions
+
+### constants
+* `BROKEN` - broken aff state
+* `DISTRESSED` - distressed aff state
+* `UPSET` - upset aff state
+* `NORMAL` - normal aff state
+* `HAPPY` - happy aff state
+* `AFFECTIONATE` - aff aff state
+* `ENAMORED` - enamored aff state
+* `LOVE` - love aff state
+* `_aff_order` - affection states in the "natural order" of affection, from lowest to highest
+* `_aff_level_map` - map of affection states, used in validations.
+* `_aff_cascade_map` - affection states in a map that routes an affection state to the next state closest to NORMAL
+* `_affg_order` - affection group states in the "natural order" of affection, from lowest to highest
+* `_affg_cascade_map` - affection group states in a map that routes an affection group to the next group state cloest to G_NORMAL
+
 ## global (zz_backup)
 Runs the `persistent` backup system. All code here is not intended for runtime usage.
 
@@ -721,7 +739,7 @@ layout vars for the confirm quit popup, screens, and screen styles
 * PauseDisplayable - custom Displayable that acts as a much better pause
 
 ## mas_affection (script-affection)
-constants and core functions for the Affection system, as well as setting up the audit log
+Audit log for the affection system.
 
 ### imports
 * os
@@ -729,15 +747,8 @@ constants and core functions for the Affection system, as well as setting up the
 * mas_utils
 * store
 
-### constants
-**NOTE:** too many constants here. Most are state-related and/or contain the thresholds for different states. Only listing the important order lists / maps here.
-* _aff_order - affection states in the "natural order" of affection, from lowest to highest
-* _aff_cascade_map - affection states in a map that routes an affection state to the next state closest to NORMAL
-* _affg_order - affection group states in the "natural order" of affection, from lowest to highest
-* _affg_cascade_map - affection group states in a map that routes an affection group to the next group state cloest to G_NORMAL
-
 ### functions
-* audit - function for affection change auditing
+* `audit` - function for affection change auditing
 
 ## mas_anni (script-anniversary)
 Declares helper anniversary build functions
@@ -832,23 +843,24 @@ story constants and database
 ### vars
 * story_database - `Event` database of stories
 
-## global (script-topics)
+## `global` (`script-topics`)
 functions core to the topic selection algorithm. Also seeds random.
 
 ### imports
-* random
-* songs
-* evhand
+* `random`
+* `songs`
+* `evhand`
 
 ### functions
-* remove_seen_labels - removes labels that have already been seen from the given list
-* mas_randomSelectAndRemove - randomly selects an element from the given list and removes it from the list
-* mas_randomSelectAndPush - like mas_randomSelectAndRemove, but also pushes the event to the stack
-* mas_insertSort - insertion sort an item into a list
-* mas_splitSeenEvents - splits a list of seen events into seen and most_seen
-* mas_splitRandomEvents - splits dict of events into seen and unseen
-* mas_buildEventLists - builds the unseen / seen / most seen event lists
-* mas_buildSeenEventLists - builds the seen / most seen event lists
+* `remove_seen_labels` - removes labels that have already been seen from the given list
+* `mas_randomSelectAndRemove` - randomly selects an element from the given list and removes it from the list
+* `mas_randomSelectAndPush` - like `mas_randomSelectAndRemove`, but also pushes the event to the stack
+* `mas_insertSort` - insertion sort an item into a list
+* `mas_splitSeenEvents` - splits a list of seen events into seen and most seen
+* `mas_splitRandomEvents` - splits dict of events into seen and unseen
+* `mas_buildEventLists` - builds the unseen / seen / most seen event lists
+* `mas_buildSeenEventLists` - builds the seen / most seen event lists
+* `mas_rebuildEventLists` - rebuilds the unseen / seen / most seen event lists
 
 ## global (sprite-chart)
 initializes `MASAccessory`, `MASHair`, and `MASClothes` objects
@@ -1416,7 +1428,7 @@ Properly sets the custom music directory, current track and the available music 
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
 ## global (script-topics)
-Builds the event lists and sets seen limit to huge amount if necessary.
+Initializes the seen lists. They are not built until later.
 
 ### vars
 * `mas_rev_unseen` - list of unseen `Event`s
@@ -1463,6 +1475,7 @@ Declares all the globally available affection functions
 * `mas_UnfreezeGoodAffExp` - unfreezes affection gains
 * `mas_UnfreezeBadAffExp` - unfreezes affection losses
 * `mas_UnfreezeBothAffExp` - unfreezes affection gains and losses
+* `mas_betweenAff` - checks if affection is between 2 states
 * `mas_compareAff` - compare-to function for comparing affection states
 * `mas_compareAffG` - compare-to function for comparing affection group states
 * `mas_isMoniBroken` - checks if current affection is broken (or lower/higher)
