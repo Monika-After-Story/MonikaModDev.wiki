@@ -77,7 +77,6 @@ In general:
 * [790](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#790)
 * [800](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#800)
 * [810](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#810)
-* [850](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#850)
 * [899](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#899)
 * [900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#900)
 * [970](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#970)
@@ -1354,6 +1353,9 @@ Creates the final farewell poem
 ## global (definitions)
 makes the `mas_randchat` store globally available
 
+## `global` (`event-handler`)
+Maps event databases to codes
+
 ## `global` (`script-islands-event`)
 adjust islands flag if needed
 
@@ -1376,6 +1378,20 @@ Runs pre-script topics update code. Not really used
 
 Every topic is created at this init level. Avoid using this init level for anything else.
 We also use this init to generate the backup notes.
+
+# 6
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `global` (`event-handler`)
+Creates all event database, also key functions
+
+### functions
+* `mas_getEV` - gets an event object via label
+* `mas_getEVCL` - only for calendar use.
+* `mas_hideEVL` - hides an event, using a code to determine database
+* `mas_showEVL` - shows an event, using a code to determine database
+* `mas_lockEVL` - locks an event, using a code to determine database
+* `mas_unlockEVL` - unlocks an event, using a code to determine database`
 
 # 9
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1620,19 +1636,6 @@ Creates the piano displayable
 ### functions
 * `pnmlLoadTuples` - loads `PianoNoteMatchList` data from `persistent` into corresponding objects in the `PianoNoteMatchList` database
 * `pnmlSaveTuples` - saves `PianoNoteMatchList` data into `persistent` from corresponding objects in the `PianoNoteMatchList` database
-
-# 850
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
-
-## global (event-handler)
-Creates the centralized `Event` database for easy lookup
-
-### vars
-* `mas_all_ev_db` - `Event` database that contains all `Event`s
-
-### functions
-* `mas_getEV` - gets an `Event` object from the centralized database
-* `mas_getEVCL` - gets a calendar label for an `Event` object
 
 # 899
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
