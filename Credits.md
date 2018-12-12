@@ -169,11 +169,15 @@ TacticalGrill
 winblows
 
 ### Art
+Aldoram5
+
 Danymations
 
 Daydreamer
 
 Iron707 - Natsuki desk
+
+Kaido1224
 
 NotSoGiantDad
 
