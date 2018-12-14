@@ -33,7 +33,7 @@ FieryAmber (Amber)<br>
 NotSoGiantDad<br>
 Synnical<br>
 ThePyClone (Clone)<br>
-[therationalpi](https://github.com/therationalpi) (Pi) - Project Lead/Mod Template Creator<br>
+[therationalpi](https://github.com/therationalpi) (Pi) - Project Lead/Coder<br>
 winblows (John)<br>
 
 ## Notable Contributors
