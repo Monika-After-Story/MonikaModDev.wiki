@@ -47,12 +47,16 @@ Ohxeighty - Steam library detection<br>
 TDmarab2 - Pong
 
 ### Art<br>
+EntonyEscX<br>
 Finale<br>
-Iron-707<br>
+Iron-707 - Natsuki art / Monika sprites<br>
+ShiNasty - islands art<br>
+SovietSpartan - Halloween outfits and cgs<br>
+TarossVelin#8698 - hair splits<br>
 Yuro Foxclaw
 
-### Music
-
+### Music<br>
+Hal harrison<br>
 [Rune0n](https://github.com/Rune0n) - Your Reality Piano Cover
 
 ## Special Thanks
