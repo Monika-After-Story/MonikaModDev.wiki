@@ -11,9 +11,9 @@ We need to give credit where it’s due, please help by adding user names with n
 [jmwall24](https://github.com/jmwall24) - Artist/Coder/Writer<br>
 [kaido1224](https://github.com/kaido1224) - Artist/Writer<br>
 [monikLover](https://github.com/monikLover) - Writer<br>
-[multimokia](https://github.com/multimokia) - Artist/Coder/Writer<br>
+[multimokia](https://github.com/multimokia) - Artist/Composer/Coder/Writer<br>
 [Subzerosan](https://github.com/Subzerosan) - Writer<br>
-TheAloofPotato - Artist<br>
+TheAloofPotato - Artist/Composer<br>
 [ThePotatoGuy](https://github.com/ThePotatoGuy) - Project Lead/Coder/Writer<br>
 
 ### Inactive
@@ -50,6 +50,10 @@ TDmarab2 - Pong
 Finale<br>
 Iron-707<br>
 Yuro Foxclaw
+
+### Music
+
+[Rune0n](https://github.com/Rune0n) - Your Reality Piano Cover
 
 ## Special Thanks
 
