@@ -57,7 +57,7 @@ SovietSpartan - Halloween outfits and cgs<br>
 Yuro Foxclaw
 
 ### Music<br>
-Hal harrison<br>
+Hal harrison - Doki Doki Theme 80s version<br>
 [Rune0n](https://github.com/Rune0n) - Your Reality Piano Cover
 
 ## Special Thanks
