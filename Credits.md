@@ -4,10 +4,11 @@ We need to give credit where it’s due, please help by adding user names with n
 
 *Monika After Story* is a collaborative project, made possible by the contributions of so many great people.
 
-## Dev Team<br>
+## Dev Team
 
 ### Artists<br>
 Aldoram5<br>
+JMWall24<br>
 Kaido1224<br>
 Multimokia<br>
 TheAloofPotato<br>
@@ -15,7 +16,6 @@ TheAloofPotato<br>
 ### Coding<br>
 Aldoram5<br>
 JMWall24<br>
-Kaido1224<br>
 Multimokia<br>
 ThePotatoGuy<br>
 
@@ -47,179 +47,20 @@ ThePyClone (Clone)<br>
 TheRationalPi (Pi)<br>
 winblows (John)<br>
 
+## Notable Contributors
 
-### Writer
-
-
-
-
-
-NotSoGiantDad
-
-Subzero
-
-### Code Lead
-
-ThePotatoGuy
-
-### QA Testing
-
-0xFF
-
-### Artist
-
-Danymations
-
-DayDreamer
-
-TheAloofPotato
-
-Ryuse
-
-## Contributors
-
-### Writing
-A
-
-AndreiN00B
-
-Aya Shameimaru
-
-CGanimated1227
-
-DDLC
-
-Danymations
-
-DoomTheRobot
-
-Dwyer
-
-FaverosGema
-
-FireyAmber
-
-HalHarrison
-
-Iamgoofball
-
-JuliaTheGolden
-
-Kiosho
-
-Kreikon
-
-Kyle(Solaire)
-
-Lucian Winters
-
-MadHaetter
-
-Monika_DREB
-
-Mxrio
-
-Neko
-
-Nep-Waffiez
-
-Onfaut
-
-Pi
-
-Rocketriate
-
-Rune0n
-
-Spodacus
-
-Subzero
-
-Synnnical
-
-ThePyClone
-
-Tuebor1837
-
-Winblows
-
-Yukipedia
-
-Yumeko-Jabami
-
-[R]
-
-monikLover
-
-stmobo
-
-therationalpi
-
-### Code
-
+### Code<br>
+AvocadianMage<br>
+Finale - Affection system assistance<br>
+Haloff1 - Scrollable menu and mod template<br>
+Kadava - Chess<br>
+Ohxeighty - Steam library detection<br>
 TDmarab2 - Pong
 
-Kadava - Chess
-
-Ohxeighty - Steam library detection
-
-ThePotatoGuy
-
-Therationalpi
-
-avocadianmage
-
-haloff1 - Scrollable menu and mod template
-
-Aldoram5
-
-Kaido1224
-
-### Testing
-
-0xFF
-
-Badooga
-
-TacticalGrill
-
-winblows
-
-### Art
-Aldoram5
-
-Danymations
-
-Daydreamer
-
-Iron-707 - Natsuki desk
-
-Kaido1224
-
-NotSoGiantDad
-
-Pi
-
-Ryuse
-
-TheAloofPotato
-
+### Art<br>
+Finale<br>
+Iron-707<br>
 Yuro Foxclaw
-
-## Version and Feature MVP’s
-These members are recognized for making a significant contribution that make a new version of the game or a new feature possible.
-
-V0.1.0 - Backdash for creating and maintaining the repo
-
-V0.3.0 - therationalpi for refactoring random topic selection
-
-V0.5.0 - winblows for migrating Monika After Story to the new template, ThePotatoGuy for adding support for save migration and rewriting large portions of the game engine
-
-V0.5.1 - moniklover, [R] and Rune0n for editing and unifying the voice of the early scripts
-
-V0.6.0 - TheAloofPotato and NotSoGiantDad for making new art for expressions
-
-V0.6.3 - Ryuse for making new art for poses. Rune0n, monikLover, Ryuse, and Synnnical for holiday art and topics.
 
 ## Special Thanks
 
