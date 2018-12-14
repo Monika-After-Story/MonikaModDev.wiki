@@ -40,7 +40,9 @@ winblows (John)<br>
 
 ### Code<br>
 AvocadianMage<br>
-Finale - Affection system assistance<br>
+[dennisOdenbreit] (https://github.com/dennisOdenbreit) - Rework pong to be more fair<br>
+[fdzjuancarlos] (https://github.com/fdzjuancarlos) - Movie watching module<br>
+[Finale] (https://github.com/Olliesama) - Affection system assistance<br>
 Haloff1 - Scrollable menu and mod template<br>
 Kadava - Chess<br>
 Ohxeighty - Steam library detection<br>
@@ -48,7 +50,7 @@ TDmarab2 - Pong
 
 ### Art<br>
 EntonyEscX<br>
-Finale<br>
+[Finale] (https://github.com/Olliesama)<br>
 Iron-707 - Natsuki art / Monika sprites<br>
 ShiNasty - islands art<br>
 SovietSpartan - Halloween outfits and cgs<br>
