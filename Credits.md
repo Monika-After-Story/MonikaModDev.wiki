@@ -6,25 +6,24 @@ We need to give credit where it’s due, please help by adding user names with n
 
 ## Dev Team
 
-###Inactive<br>
+### Inactive<br>
 Aya Shameimaru<br>
-Julia The Golden
-Lucian
-Rune0n
-Ryuse
+Julia The Golden<br>
+Lucian<br>
+Rune0n<br>
+Ryuse<br>
 
 ## Retired Dev Team
-FieryAmber (Amber)
-Backdash
-0xFF (Bin)
-ThePyClone (Clone)
-Danymations (Danyelle)
-DayDreamer
-winblows (John)
-Notsogiantdad
+0xFF (Bin)<br>
+Backdash<br>
+Danymations (Danyelle)<br>
+DayDreamer<br>
+FieryAmber (Amber)<br>
+NotSoGiantDad<br>
+Synnical<br>
+ThePyClone (Clone)<br>
 TheRationalPi (Pi)
-Synnical
-
+winblows (John)<br>
 
 ### Writing Lead
 
