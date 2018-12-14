@@ -6,8 +6,8 @@ We need to give credit where it’s due, please help by adding user names with n
 
 ## Dev Team
 
-###Inactive
-Aya Shameimaru
+###Inactive<br>
+Aya Shameimaru<br>
 Julia The Golden
 Lucian
 Rune0n
