@@ -1,7 +1,5 @@
 We need to give credit where it’s due, please help by adding user names with names for contributors, use markdown formatting.
 
-# Credits
-
 *Monika After Story* is a collaborative project, made possible by the contributions of so many great people.
 
 ## Dev Team
