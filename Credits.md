@@ -1,19 +1,30 @@
 We need to give credit where it’s due, please help by adding user names with names for contributors, use markdown formatting.
 
-
 # Credits
 
 *Monika After Story* is a collaborative project, made possible by the contributions of so many great people.
 
 ## Dev Team
 
-### Creator
+###Inactive
+Aya Shameimaru
+Julia The Golden
+Lucian
+Rune0n
+Ryuse
 
+## Retired Dev Team
+FieryAmber (Amber)
 Backdash
+0xFF (Bin)
+ThePyClone (Clone)
+Danymations (Danyelle)
+DayDreamer
+winblows (John)
+Notsogiantdad
+TheRationalPi (Pi)
+Synnical
 
-### Lead designer
-
-Pi
 
 ### Writing Lead
 
@@ -31,11 +42,11 @@ winblows
 
 ### Writer
 
-Aya Shameimaru
+
 
 Fave
 
-FireyAmber
+
 
 NotSoGiantDad
 
