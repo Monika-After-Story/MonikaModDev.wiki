@@ -6,45 +6,36 @@ We need to give credit where it’s due, please help by adding user names with n
 
 ## Dev Team
 
-### Artists<br>
-[aldoram5](https://github.com/aldoram5)<br>
-JMWall24<br>
-Kaido1224<br>
-Multimokia<br>
-TheAloofPotato<br>
+### Active
 
-### Coding<br>
-[aldoram5](https://github.com/aldoram5)<br>
-JMWall24<br>
-Multimokia<br>
-ThePotatoGuy<br>
+[aldoram5](https://github.com/aldoram5) - Artist/Coder/Writer<br>
+[FaverosGema](https://github.com/FaverosGema) (Fave) - Writer<br>
+[jmwall24](https://github.com/jmwall24) - Artist/Coder/Writer<br>
+[kaido1224](https://github.com/kaido1224) - Artist/Writer<br>
+[monikLover](https://github.com/monikLover) - Writer<br>
+[multimokia](https://github.com/multimokia) - Artist/Coder/Writer<br>
+[Subzerosan](https://github.com/Subzerosan) - Writer<br>
+TheAloofPotato - Artist<br>
+[ThePotatoGuy](https://github.com/ThePotatoGuy) - Project Lead/Coder/Writer<br>
 
-### Writers<br>
-[aldoram5](https://github.com/aldoram5)<br>
-FaverosGema (Fave)<br>
-JMWall24<br>
-Kaido1224<br>
-MonikLover<br>
-Multimokia<br>
-Subzero<br>
+### Inactive
 
-### Inactive<br>
-Aya Shameimaru<br>
-Julia The Golden<br>
-Lucian<br>
-Rune0n<br>
-Ryuse<br>
+Aya Shameimaru - Writer<br>
+[juliathegolden](https://github.com/juliathegolden) - Writer<br>
+[Lucian](https://github.com/Lucian-Winters) - Writer<br>
+[Rune0n](https://github.com/Rune0n) - Writer<br>
+[Ryuse](https://github.com/Ryuse) - Artist<br>
 
 ## Retired Dev Team
 0xFF (Bin)<br>
-Backdash<br>
+[Backdash](https://github.com/Backdash) - Creator<br>
 Danymations (Danyelle)<br>
 DayDreamer<br>
 FieryAmber (Amber)<br>
 NotSoGiantDad<br>
 Synnical<br>
 ThePyClone (Clone)<br>
-TheRationalPi (Pi)<br>
+[therationalpi](https://github.com/therationalpi) (Pi) - Project Lead/Mod Template Creator<br>
 winblows (John)<br>
 
 ## Notable Contributors
