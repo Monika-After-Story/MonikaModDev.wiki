@@ -6,8 +6,25 @@ We need to give credit where it’s due, please help by adding user names with n
 
 ## Dev Team<br>
 
-### Writing Lead<br>
-MonikLover
+### Artists<br>
+Aldoram5<br>
+Kaido1224<br>
+Multimokia<br>
+TheAloofPotato<br>
+
+### Coding<br>
+Aldoram5<br>
+JMWall24<br>
+Kaido1224<br>
+Multimokia<br>
+ThePotatoGuy<br>
+
+### Writers<br>
+FaverosGema (Fave)<br>
+JMWall24<br>
+MonikLover<br>
+Multimokia<br>
+Subzero<br>
 
 ### Inactive<br>
 Aya Shameimaru<br>
@@ -29,18 +46,9 @@ TheRationalPi (Pi)<br>
 winblows (John)<br>
 
 
-
-Lucian Winters
-
-Synnnical
-
-winblows
-
 ### Writer
 
 
-
-Fave
 
 
 
