@@ -4,7 +4,10 @@ We need to give credit where it’s due, please help by adding user names with n
 
 *Monika After Story* is a collaborative project, made possible by the contributions of so many great people.
 
-## Dev Team
+## Dev Team<br>
+
+### Writing Lead<br>
+MonikLover
 
 ### Inactive<br>
 Aya Shameimaru<br>
@@ -22,16 +25,10 @@ FieryAmber (Amber)<br>
 NotSoGiantDad<br>
 Synnical<br>
 ThePyClone (Clone)<br>
-TheRationalPi (Pi)
+TheRationalPi (Pi)<br>
 winblows (John)<br>
 
-### Writing Lead
 
-monikLover
-
-Rune0n
-
-### Editor
 
 Lucian Winters
 
