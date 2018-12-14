@@ -18,7 +18,7 @@ TheAloofPotato - Artist/Composer<br>
 
 ### Inactive
 
-Aya Shameimaru - Writer<br>
+[Aya Shameimaru](https://github.com/ashameimaru) - Writer<br>
 [juliathegolden](https://github.com/juliathegolden) - Writer<br>
 [Lucian](https://github.com/Lucian-Winters) - Writer<br>
 [Rune0n](https://github.com/Rune0n) - Writer<br>
