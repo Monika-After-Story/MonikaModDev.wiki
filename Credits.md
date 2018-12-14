@@ -7,20 +7,20 @@ We need to give credit where it’s due, please help by adding user names with n
 ## Dev Team
 
 ### Artists<br>
-Aldoram5<br>
+[aldoram5](https://github.com/aldoram5)<br>
 JMWall24<br>
 Kaido1224<br>
 Multimokia<br>
 TheAloofPotato<br>
 
 ### Coding<br>
-Aldoram5<br>
+[aldoram5](https://github.com/aldoram5)<br>
 JMWall24<br>
 Multimokia<br>
 ThePotatoGuy<br>
 
 ### Writers<br>
-Aldoram5<br>
+[aldoram5](https://github.com/aldoram5)<br>
 FaverosGema (Fave)<br>
 JMWall24<br>
 Kaido1224<br>
