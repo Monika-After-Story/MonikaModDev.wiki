@@ -20,8 +20,10 @@ Multimokia<br>
 ThePotatoGuy<br>
 
 ### Writers<br>
+Aldoram5<br>
 FaverosGema (Fave)<br>
 JMWall24<br>
+Kaido1224<br>
 MonikLover<br>
 Multimokia<br>
 Subzero<br>
