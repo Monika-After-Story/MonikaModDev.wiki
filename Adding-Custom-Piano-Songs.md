@@ -113,7 +113,7 @@ Notes are just strings. Here are the available notes: (They correspond to actual
 
 | Notes | Default key |
 | --- | --- |
-| F4 | z |
+| F4 | q |
 | F4SH | 2 |
 | G4 | w |
 | G4SH | 3 |
