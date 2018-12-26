@@ -171,6 +171,9 @@ Affection constants and core functions
 * `_affg_order` - affection group states in the "natural order" of affection, from lowest to highest
 * `_affg_cascade_map` - affection group states in a map that routes an affection group to the next group state cloest to G_NORMAL
 
+## global (script-holidays)
+Deletes christmas.rpy and rpyc.
+
 ## global (zz_backup)
 Runs the `persistent` backup system. All code here is not intended for runtime usage.
 
@@ -289,7 +292,7 @@ Where programming points for `MASHistorySaver` objects can be defined.
 Most `MASHistorySaver` objects are created here.
 
 ## `global` (`script-holidays`)
-Creates the `MASHistorySaver` object for o31.
+Creates the `MASHistorySaver` object for o31, d25, and nye
 
 ## `global` (`zz_history`)
 Creates the `MASHistorySaver` object for player model variables and bday.
@@ -444,8 +447,26 @@ sets up image decoder functions
 # -10
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
+All Date-related functions should be init'd here. Please move them here if not already done so.
+
 ## global (script-affection)
 Declares affection loading/saving functions.
+
+## global (script-holidays)
+Date checking functions for holidays
+
+### functions
+* `mas_isO31` - determines if the given date is o31
+* `mas_isD25` - determines if given date is d25
+* `mas_isD25Eve` - determines if given date is d25 eve
+* `mas_isD25Season` - determines if given date is in d25 season
+* `mas_isD25Post` - determines if given date is in d25 season but after d25
+* `mas_isD25PreNYE` - determines if given date is in d25 season but before nye
+* `mas_isD25PostNYD` - determines if given date is in d25 season but after nyd
+* `mas_isD25Gift` - determines if given date is in range of days where gifts can be considered d25 gifts
+* `mas_isD25Outfit` - determines if given date is in range of days where Monika wears the santa outfit
+* `mas_isNYE` - determines if given date is nye
+* `mas_isNYD` - determines if given date is nyd
 
 ## global (script-islands-event)
 Decodes images.
