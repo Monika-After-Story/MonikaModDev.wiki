@@ -587,6 +587,31 @@ initializes lots of backing framework for the piano game + menus
 # -2
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
+## `mas_anni` (`script-anniversary`)
+Declares helper anniversary build functions
+**NOTE:** contains a pointer copy to `persistent`
+
+### imports
+* `evhand`
+* `mas_calendar`
+* `mas_utils`
+* `datetime`
+
+### functions
+* `build_anni` - builds an anniversary date using the `first_session` datetime and the given advancers
+* `build_anni_end` - same as `build_anni`, except gets the ending datetime of an anniversary
+* `isAnni` - checks if the today is an anniversary, using the given milestone
+* `isAnniWeek` - checks if today is a 1 week anniversary
+* `isAnniOneMonth` - checks if today is a 1 month anni
+* `isAnniThreeMonth` - checks if today is a 3 month anni
+* `isAnniSixMonth` - checks if today is a 6 month anni
+* `isAnniAny` - checks if today is any anni
+* `anniCount` - returns how many years the player has been with monika
+* `pastOneWeek` - True if player has been with monika for at least 1 week
+* `pastOneMonth` - True if player has been with monika for at least 1 month
+* `pastThreeMonths` - True if player has been with monika for at least 3 months
+* `pastSixMonths` - True if player has been with monika for at least six months
+
 ## mas_topics (script-topics)
 Initializes topic-related constants and helper functions
 
@@ -748,20 +773,6 @@ Audit log for the affection system.
 
 ### functions
 * `audit` - function for affection change auditing
-
-## mas_anni (script-anniversary)
-Declares helper anniversary build functions
-**NOTE:** contains a pointer copy to `persistent`
-
-### imports
-* evhand
-* mas_calendar
-* mas_utils
-* datetime
-
-### functions
-* build_anni - builds an anniversary date using the first_session datetime and the given advancers
-* build_anni_end - same as build_anni, except gets the ending datetime of an anniversary
 
 ## `mas_globals` (`script-ch30`)
 Meant to initalize globals. not really used though.
