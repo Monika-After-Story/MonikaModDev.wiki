@@ -153,7 +153,14 @@ Core utility functions are defined here
 # -900
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## `mas_affection` (`script-affection`)
+## `mas_ev_data_ver` (event-handler)
+Verifies persistent event data
+
+### imports
+* `datetime`
+* `store`
+
+## `mas_affection` (script-affection)
 Affection constants and core functions
 
 ### constants
