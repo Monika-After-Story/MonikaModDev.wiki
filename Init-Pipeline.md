@@ -275,9 +275,12 @@ Declares public history saver functions and the main class
 
 ### functions
 * `mas_HistLookup` - looks up data in the archives
+* `mas_HistLookup_k` - key-centric version of `mas_HistLookup`
 * `mas_HistLookup_ot` - looks up data in the archives, over multiple years
 * `mas_HistLookup_otl` - looks up data in the archives, given a list of years
+* `mas_HistLookup_otl_k` - key-centric version of `mas_HistLookup_otl`
 * `mas_HistVerify` - checks if some data matches what was stored in the archives at one point. (checks multiple years)
+* `mas_HistVerify_k` - key-centric version of `mas_HistVerify`
 
 # -816
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
