@@ -36,6 +36,25 @@ Also, please keep content in the current release out of here until 1 release ver
 
 * Lists holidays and Monika's birthday. Located behind Monika in the spaceroom, can be accessed by clicking on it.
 
+| Event  | Date |
+| ------------- | ------------- |
+| New Year's Day | January 1st. |
+| Valentine's Day | February 14th. |
+| White Day | March 14th. |
+| Day I Become an AI | April 1st. |
+| My (Monika's) Birthday | September 22nd. |
+| Halloween | October 31st. |
+| Christmas Eve | December 24th. |
+| Christmas | December 25th. |
+| New Year's Eve | December 31st. |
+
+* Additional dates, such as anniversaries will also appear:  
+the day of meeting, will be noted with a heart.  
+the remaining anniversaries are as follows:  
+1 Week, 1 Month, 3 Months, 6 Months, 1 Year, 2 Years, 3 Years, 4 Years, 5 Years, 10 Years, And 20 Years.
+
+* The player can also set their birthday on the Calendar by selecting the "I'm feeling... like a year older" dialog option, and selecting their birthday on the calendar, which will cause it to appear at the specified date.
+
 # Chess
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
