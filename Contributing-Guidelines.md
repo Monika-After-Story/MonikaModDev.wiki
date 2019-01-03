@@ -28,7 +28,7 @@ Now that monika's dialogue includes expressions, please use the [Sprite Previewe
 
 For new game art or music, please open a ticket on [issues](https://github.com/Backdash/MonikaModDev/issues), and attach the files you'd like to submit. Again, a collaborator will look over your submission and figure out how best to use it in our game. To get an idea of what we might be needing, check for any open [art-related issues](https://github.com/Backdash/MonikaModDev/issues?q=is%3Aissue+is%3Aopen+label%3Aart).
 
- ### Bug fixes and New Software Features
+### Bug fixes and New Software Features
  Making changes to the code for the game is a bit more involved. Here are a few steps you should take:
 
 1. Download and install the [Ren'Py SDK version 6.99.12](https://www.renpy.org/release/6.99.12). *(NOTE: The current version of DDLC is not compatible with .rpyc files generated with other versions of the Renpy SDK)*
@@ -39,13 +39,7 @@ For new game art or music, please open a ticket on [issues](https://github.com/B
 6. Consult the [open issues](https://github.com/Backdash/MonikaModDev/issues) and/or[visit our development Discord channel](https://discord.gg/MRKPk4) to find things to work on.
 7. Submit any changes as pull requests to the appropriate branch.
 
-Here is an overview of the main branches for this project, and what goes where.
-
-`master` is the current release version of the mod, plus any simple bug fixes slated for the next release. Please submit bug fixes directly to master.
-
-`content` is where content changes like new dialogue and dialogue edits should be submitted.
-
-`next-release` is where new features are integrated once they are reasonably mature. A new branch should be made for individual new features, but these should be re-integrated often whenever reasonably stable to help in bug fixing and to keep production from getting too fractured.
+All bug fixes and small typofixes should be based to `enhancement`. If a code change includes **any** sort of dialogue/art change, or changes to dialogue/art systems that would require adjustment of existing dialogue/art (**except for typo fixes**), then **base to `content`**.
 
 ## Pitfalls to avoid
 
