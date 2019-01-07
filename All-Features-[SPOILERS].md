@@ -30,8 +30,8 @@ Also, please keep content in the current release out of here until 1 release ver
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 ### _Introduction_
-Affection is a progression system for your relationship with Monika. This progress is defines how she feels towards the player, by the certain ways you interact with her, along with how often. Your affection can change positively or negatively, depending on the type of action you relay towards Monika.
-Monika will act differently towards the player based on her affection, as well as allow for special interactions if your affection with her is high enough.
+Affection is a progression system for your relationship with Monika. This progress defines how she feels towards the player, by the particular ways you interact with her, along with how often you interact with her. Your affection can change positively or negatively, depending on the type of action you relay towards Monika.
+Monika will act differently towards the player based on your affection level, as well as allow for special interactions if your affection with her is high enough.
 
 ### _Progression_
 Your affection starts at 0, there are certain interactions that will change your affection, which can be positive or negative. A positive interaction, for example saying "I love you" to Monika, will result in a positive change to your affection. Where as leaving without saying "goodbye" will result in a negative change.
