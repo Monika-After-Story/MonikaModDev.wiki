@@ -41,7 +41,7 @@ The amount of affection you gain or lose, will not only depend on what type of i
 * **Bad** - -30 to -74 - Gain +0.5, Loss -3
 * **Shattered** -75 Affection - Gain +0.5, Loss -5
 
-Note: Once you change from **Start** to **Good** or **Bad**, you cannot return to Start, you will only change between Good, Bad and Shattered.
+_Note:_ Once you change from **Start** to **Good** or **Bad**, you cannot return to Start, you will only change between Good, Bad and Shattered.
 
 ### _Daily Cap and Bypasses_
 Affection has a cap as to how much you can gain per day, with the cap being 7. Note that you only stop _gaining_ affection, once you are at, or have gone past 7.
