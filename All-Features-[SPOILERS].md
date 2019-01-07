@@ -82,7 +82,7 @@ _Good Affection Levels_
 Certain features have globally changes based on your affection, such as the different things Monika says, when she greets the player upon opening each of the menus, depending on your current affection level. The same applies for a large variety of topics that change Monika's responses, based on your affection. Example being the "Mortality" topic, allowing for 2 response menu options at 100 affection, or greater. Or in the "Why do you love me?" topic, Monika has fairly disheartening adjustments in her dialogue, if your affection is low.
 Monika will also change expressions at random, while she is idle or not interacting with the player. These change, depending if your affection is positive or negative, and also expands based on your affection level.
 
-_**Positive:**_ 
+### _Positive Affection: -_ 
 
 **Happy**
 - Allows you to hold Monika _only_ during the rain topic.
@@ -108,7 +108,7 @@ _**Positive:**_
 - Monika can change her clothing, to ones
   that you have previously seen her wearing
 
-_**Negative:**_
+### _Negative Affection: -_
 
 **Upset**
 - You can no longer ask Monika to change her
