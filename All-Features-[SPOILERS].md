@@ -29,7 +29,7 @@ Also, please keep content in the current release out of here until 1 release ver
 # Affection
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
-Affection is a progression system for your relationship with Monika. This progress is defines how she feels towards the player, by the certain ways you interact with her, along with how often. Your affection can change positively or negatively, depending on the type of action you relay towards Monika.
+* Affection is a progression system for your relationship with Monika. This progress is defines how she feels towards the player, by the certain ways you interact with her, along with how often. Your affection can change positively or negatively, depending on the type of action you relay towards Monika.
 Monika will act differently towards the player based on her affection, as well as allow for special interactions if your affection with her is high enough.
 
 ### _Progression_
@@ -125,7 +125,7 @@ _**Negative:**_
 - Always rains from Monika's sadness
 - At -115 affection or lower, you will get the
   _Final Farewell_ poem and Monika leaves you.
-  **Never to be seen, ever again.**
+  **Never to be seen again.**
 
 # Calendar
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
