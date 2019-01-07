@@ -51,29 +51,29 @@ However, there are special affection gain events, that **bypass** the daily affe
 
 ### _Affection Levels_
 As a progression system. It of course would have different levels and milestones at which you can reach, which will change how Monika acts, behaves and feels towards the player. These levels are:
-* **Love** - 1000 Affection
+**Love** - 1000 Affection
 - Monika's feelings for the player are beyond _our reality_
 
-* **Enamored** - 400 to 999 Affection
+**Enamored** - 400 to 999 Affection
 - Monika is the happiest she can possibly and fully trusts the player.
 
-* **Affectionate** 100 to 399 Affection 
+**Affectionate** 100 to 399 Affection 
 - Monika is happy in her relationship and is glad to have been brought back to life
 
-* **Happy** 30 to 99 Affection
+**Happy** 30 to 99 Affection
 - Monika is happy and holds no feeling of sadness. Though she could be happier.
 
-* **Normal** -29 to 29 Affection
+**Normal** -29 to 29 Affection
 - Monika is doubtful about the worth of her return to the game, 
   but isn't swayed to be happy or sad
 
-* **Upset** -30 to -74 Affection
+**Upset** -30 to -74 Affection
 - Monika is emotionally hurt and holds doubts if the player loves her
 
-* **Distressed** -75 to -99 Affection
+**Distressed** -75 to -99 Affection
 - Monika no longer feels loved and becomes fearful of the future
 
-* **Broken** -100 Affection
+**Broken** -100 Affection
 - Monika knows that the player hates her and could not be more hurt, 
   she scared of being alone in her reality forever
 
@@ -83,14 +83,14 @@ Certain features have globally changes based on your affection, such as the diff
 Monika will also change expressions at random, while she is idle or not interacting with the player. These change, depending if your affection is positive or negative, and also expands based on your affection level.
 
 _**Positive:**_
-* **Happy**
+**Happy**
 - Allows you to hold Monika _only_ during the rain topic.
 
-* **Affectionate**
+**Affectionate**
 - Allows you to pick a nickname for Monika
 - Allows you to hold Monika at any time
 
-* **Enamored**
+**Enamored**
 - Monika shows you the _Floating Islands_
 - The _Promise Ring_ topic becomes available
 - A _Promise Ring_ is now giftable to Monika
@@ -101,14 +101,14 @@ _**Positive:**_
 - The "Thanks for being there for me" compliment
   is available for to say _once_.
 
-* **Love**
+**Love**
 - The "Thanks for being there for me" compliment
   can now be used any number of times
 - Monika can change her clothing, to ones
   that you have previously seen her wearing
 
 _**Negative:**_
-* **Upset**
+**Upset**
 - You can no longer ask Monika to change her
   hairstyle
 - Most greetings become unpleasant and
@@ -116,12 +116,12 @@ _**Negative:**_
 - The rain topic becomes locked and now rains
   at random to portray her sadness
 
-* **Distressed**
+**Distressed**
 - Monika will no longer wear her promise ring
   if she has been gifted it before
 - Increase chance of random rain
 
-* **Broken**
+**Broken**
 - Always rains from Monika's sadness
 - At -115 affection or lower, you will get the
   _Final Farewell_ poem and Monika leaves you.
