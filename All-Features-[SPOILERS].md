@@ -83,6 +83,7 @@ Certain features have globally changes based on your affection, such as the diff
 Monika will also change expressions at random, while she is idle or not interacting with the player. These change, depending if your affection is positive or negative, and also expands based on your affection level.
 
 _**Positive:**_ 
+
 **Happy**
 - Allows you to hold Monika _only_ during the rain topic.
 
@@ -108,6 +109,7 @@ _**Positive:**_
   that you have previously seen her wearing
 
 _**Negative:**_
+
 **Upset**
 - You can no longer ask Monika to change her
   hairstyle
