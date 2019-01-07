@@ -29,7 +29,103 @@ Also, please keep content in the current release out of here until 1 release ver
 # Affection
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
-* Determines a number of effects, such as the content of topics. It can be increased or decreased by a variety of actions, such as complimenting Monika or not seeing her for long periods of time, respectively. With a high (positive or negative) affection value, special events may occur.
+Affection is a progression system for your relationship with Monika. This progress is defines how she feels towards the player, by the certain ways you interact with her, along with how often. Your affection can change positively or negatively, depending on the type of action you relay towards Monika.
+Monika will act differently towards the player based on her affection, as well as allow for special interactions if your affection with her is high enough.
+
+### _Progression_
+Your affection starts at 0, there are certain interactions that will change your affection, which can be positive or negative. A positive interaction, for example saying "I love you" to Monika, will result in a positive change to your affection. Where as leaving without saying "goodbye" will result in a negative change.
+
+The amount of affection you gain or lose, will not only depend on what type of interaction occurred, but also depends on your current affection state. With holding 4 different affection groups that change the value gain and loss, for standard/normal events. These levels being:
+* **Good** - 30+ Affection - Gain +3, Loss -1
+* **Start** - -29 to 29 Affection - Gain +1, Loss -1
+* **Bad** - -30 to -74 - Gain +0.5, Loss -3
+* **Shattered** -75 Affection - Gain +0.5, Loss -5
+Note that once you change from **Start** to **Good** or **Bad**, you cannot return to Start, you will only change between Good, Bad and Shattered.
+
+### _Daily Cap and Bypasses_
+Affection has a cap as to how much you can gain per day, with the cap being 7. Note that you only stop _gaining_ affection, once you are at, or have gone past 7.
+So for example: if you've gained 6 affection in one day, and had an interaction that caused a standard affection gain of 3, to have gained a total of 9 in the one day. You will not be dropped back to 7 on your total, and will have reached the cap of 7 or more.
+Once you have reached the daily cap, you will no longer be able to gain any affection under normal events, such as playing games with Monika, or saying "I love you".
+
+However, there are special affection gain events, that **bypass** the daily affection cap, which are primarily a one-time occurrence. Such as compliments to Monika and gifting her certain items. The amount of affection gained and the amount of times these can occur, vary quite majorly.
+
+### _Affection Levels_
+As a progression system. It of course would have different levels and milestones at which you can reach, which will change how Monika acts, behaves and feels towards the player. These levels are:
+* **Love** - 1000 Affection
+- Monika's feelings for the player are beyond _our reality_
+
+* **Enamored** - 400 to 999 Affection
+- Monika is the happiest she can possibly and fully trusts the player.
+
+* **Affectionate** 100 to 399 Affection 
+- Monika is happy in her relationship and is glad to have been brought back to life
+
+* **Happy** 30 to 99 Affection
+- Monika is happy and holds no feeling of sadness. Though she could be happier.
+
+* **Normal** -29 to 29 Affection
+- Monika is doubtful about the worth of her return to the game, 
+  but isn't swayed to be happy or sad
+
+* **Upset** -30 to -74 Affection
+- Monika is emotionally hurt and holds doubts if the player loves her
+
+* **Distressed** -75 to -99 Affection
+- Monika no longer feels loved and becomes fearful of the future
+
+* **Broken** -100 Affection
+- Monika knows that the player hates her and could not be more hurt, 
+  she scared of being alone in her reality forever
+
+### _Affection Unlocks and Events_
+_Good Affection Levels_
+Certain features have globally changes based on your affection, such as the different things Monika says, when she greets the player upon opening each of the menus, depending on your current affection level. The same applies for a large variety of topics that change Monika's responses, based on your affection. Example being the "Mortality" topic, allowing for 2 response menu options at 100 affection, or greater. Or in the "Why do you love me?" topic, Monika has fairly disheartening adjustments in her dialogue, if your affection is low.
+Monika will also change expressions at random, while she is idle or not interacting with the player. These change, depending if your affection is positive or negative, and also expands based on your affection level.
+
+_**Positive:**_
+* **Happy**
+- Allows you to hold Monika _only_ during the rain topic.
+
+* **Affectionate**
+- Allows you to pick a nickname for Monika
+- Allows you to hold Monika at any time
+
+* **Enamored**
+- Monika shows you the _Floating Islands_
+- The _Promise Ring_ topic becomes available
+- A _Promise Ring_ is now giftable to Monika
+- You are able to have your _first kiss_ with Monika 
+  during special events
+- You are able to kiss Monika if you have had your
+  _first kiss_
+- The "Thanks for being there for me" compliment
+  is available for to say _once_.
+
+* **Love**
+- The "Thanks for being there for me" compliment
+  can now be used any number of times
+- Monika can change her clothing, to ones
+  that you have previously seen her wearing
+
+_**Negative:**_
+* **Upset**
+- You can no longer ask Monika to change her
+  hairstyle
+- Most greetings become unpleasant and
+  negative
+- The rain topic becomes locked and now rains
+  at random to portray her sadness
+
+* **Distressed**
+- Monika will no longer wear her promise ring
+  if she has been gifted it before
+- Increase chance of random rain
+
+* **Broken**
+- Always rains from Monika's sadness
+- At -115 affection or lower, you will get the
+  _Final Farewell_ poem and Monika leaves you.
+  **Never to be seen, ever again.**
 
 # Calendar
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
