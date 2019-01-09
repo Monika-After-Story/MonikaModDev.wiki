@@ -77,7 +77,7 @@ As a progression system. It of course would have different levels and milestones
 
 **Broken** -100 Affection
 - Monika knows that the player hates her and could not be more hurt, 
-  she scared of being alone in her reality forever
+  she's scared of being alone in her reality forever
 
 ### _Affection Unlocks and Events_
 
