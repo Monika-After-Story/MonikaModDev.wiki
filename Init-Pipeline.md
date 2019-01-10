@@ -407,6 +407,17 @@ Declares selectable classes.
 * `MASSelectableHair` - Selectable class for hair
 * `MASSelectableClothes` - Selectable class for clothes
 
+## `mas_weather` (`zz_weather`)
+Important weather data + weather programming points
+
+### constants
+* `WEATHER_MAP` - database of weather objects
+
+### functions
+* `loadMWData` - loads weather data from persistent
+* `saveMWData` - saves weather data to persistentnt
+* `unlockedWeathers` - returns number of unlocked weather items
+
 # -11
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -428,6 +439,7 @@ Sets up the o31 event vars and image decoder
 * `removeImages` - removes all cg images
 * `isMonikaInCostume` - True if monika is in costume, False otherwise
 * `isTTGreeting` - True if we have a greeting type associated with a Trick/Treat farewell
+* `spentO31` - True if user spent o31 with the player, False if not
 
 ## `mas_island_event` (`script-islands-event`)
 Sets up the island event image decoder function
@@ -814,6 +826,7 @@ Meant to initalize globals. not really used though.
 * `show_lightning` - True if we should show lightning during idle, False means do not show
 * `lightning_chance` - 1 out of x chance that lightning will show during idle
 * `lightning_s_chance` - 1 out of x chance that the sayori lightning egg will show during idle
+* `show_s_light` - True if we show the sayori thunder egg, False if not
 
 ## mas_compliments (script-compliments)
 initializes compliment menu constants, the compliment database, and compliment quips
@@ -1044,6 +1057,9 @@ Declares displayable for selectables
 
 ### classes
 * `MASSelectableImageButtonDisplayable` - displayable for an image button that is associated with selectable.
+
+## global (`zz_weather`)
+Weather objects are declared here. We also load weather data.
 
 # 0
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1482,6 +1498,12 @@ sets `music_volume` to the current volume of the music channel
 ## global (zz_music_selector)
 Properly sets the custom music directory, current track and the available music choices.
 
+## global (`zz_weather`)
+Weather class
+
+### classes
+* `MASWeather` - weather object class
+
 # 11
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -1662,6 +1684,13 @@ Adds the stock and custom songs to the `PianoNoteMatchList` database. Also decla
 
 ## global (`zz_reactions`)
 Deletes files of reactions that failed to be deleted.
+
+## global (`zz_weather`)
+Global weather functions, as well as setting the initial weather
+
+### functions
+* `mas_setWeather` - sets the weather without calling exit programming points
+* `mas_changeWeather` - sets the weather calling both entry and exit programming points
 
 # 810
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
