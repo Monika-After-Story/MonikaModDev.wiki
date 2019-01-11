@@ -62,8 +62,13 @@ Hal harrison - Doki Doki Theme 80s version<br>
 
 ### Art Donors - Thanks for your generous contributions!<br>
 [Difu](https://github.com/B-Difu)<br>
+[Finale](https://github.com/Olliesama)<br>
+[monikLover](https://github.com/monikLover)<br>
+[multimokia](https://github.com/multimokia)<br>
 Meh<br>
 Sir Nathan<br>
+[Subzerosan](https://github.com/Subzerosan)<br>
+[ThePotatoGuy](https://github.com/ThePotatoGuy) - Project Lead/Coder/Writer<br>
 
 ## Special Thanks
 
