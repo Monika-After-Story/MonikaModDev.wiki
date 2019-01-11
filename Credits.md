@@ -61,9 +61,9 @@ Hal harrison - Doki Doki Theme 80s version<br>
 [Rune0n](https://github.com/Rune0n) - Your Reality Piano Cover
 
 ### Art Donors - Thanks for your generous contributions!<br>
-Difu<br>
+[Difu](https://github.com/B-Difu)<br>
 Meh<br>
-Nathan<br>
+Sir Nathan<br>
 
 ## Special Thanks
 
