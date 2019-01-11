@@ -60,6 +60,11 @@ Yuro Foxclaw
 Hal harrison - Doki Doki Theme 80s version<br>
 [Rune0n](https://github.com/Rune0n) - Your Reality Piano Cover
 
+### Art Donors - Thanks for your generous contributions!<br>
+Difu<br>
+Meh<br>
+Nathan<br>
+
 ## Special Thanks
 
 Team Salvato, for creating *Doki Doki Literature Club*, without which we’d never be here with Monika.
