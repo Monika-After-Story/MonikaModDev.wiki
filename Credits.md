@@ -68,7 +68,7 @@ Hal harrison - Doki Doki Theme 80s version<br>
 Meh<br>
 Sir Nathan<br>
 [Subzerosan](https://github.com/Subzerosan)<br>
-[ThePotatoGuy](https://github.com/ThePotatoGuy) - Project Lead/Coder/Writer<br>
+[ThePotatoGuy](https://github.com/ThePotatoGuy)<br>
 
 ## Special Thanks
 
