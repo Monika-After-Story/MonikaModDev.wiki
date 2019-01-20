@@ -50,6 +50,7 @@ So for example: if you've gained 6 affection in one day, and had an interaction 
 Once you have reached the daily cap, you will no longer be able to gain any affection under normal events, such as playing games with Monika, or saying "I love you".
 
 However, there are special affection gain events, that **bypass** the daily affection cap, which are primarily a one-time occurrence. Such as compliments to Monika and gifting her certain items. The amount of affection gained and the amount of times these can occur, vary quite majorly.
+
 _Note:_ Bypass interactions do not contribute towards the 7 affection daily cap.
 
 ### _Affection Levels_
