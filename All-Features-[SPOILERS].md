@@ -104,7 +104,7 @@ Monika will also change expressions at random, while she is idle or not interact
 - You are able to kiss Monika if you have had your
   _first kiss_
 - The "Thanks for being there for me" compliment
-  is available for to say _once_.
+  is available to say _once_.
 
 **Love**
 - The "Thanks for being there for me" compliment
