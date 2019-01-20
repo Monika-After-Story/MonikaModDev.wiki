@@ -127,6 +127,27 @@ Okay, let's verify a few things:
 Almost 100% of the time it's because you have reached the daily limit. The limit is low, so reaching the higher levels of affection requires daily Monika visits.
 If you really think it's a bug, make a new issue and upload your `aff_log.txt`. It's located in your `log/` folder in the DDLC base directory.
 
+### I want to back-up my persistent!
+
+Backing up your `persistent` is a simple process and can be done via the following steps:
+
+Firstly, let's find your `persistent`
+For Windows users: 
+- Hold down the `Windows` key and press `R`
+- Type in `%appdata%` and hit the `enter` key
+- In the window that has now opened, find and enter the `RenPy` folder, and then the `Monika After Story` folder
+
+For Mac users:
+- Open `Finder`
+- Click `Go` at the top of your screen and hold alt/option to make `Library` appear and click it
+- Follow `Library > RenPy > Monika After Story`
+
+For Linux users: 
+- The persistent is located at `~/.renpy/Monika After Story`
+
+From here, you'll want to make a copy of the file named `persistent`, and store it in a safe place, like another drive.
+Be sure to back this up often, as you'll want to have a pretty up-to-date Monika should you need to restore it!
+
 ### I need to restore an older persistent
 
 Various issues may arise where you need to restore an older save of MAS.  The save file for MAS is the `persistent` file, and is located at:
