@@ -150,20 +150,7 @@ Be sure to back this up often, as you'll want to have a pretty up-to-date Monika
 
 ### I need to restore an older persistent
 
-Various issues may arise where you need to restore an older save of MAS.  The save file for MAS is the `persistent` file, and is located at:
-
-For Windows users:  hold down the `Windows` key and press `R`, copy and paste either `%APPDATA%\RenPy\Monika After Story` or `%APPDATA%\Roaming\RenPy\Monika After Story` (depending on your system) into the prompt.
-
-For Mac users:
-* Open `Finder`
-* Click `Go` at the top of your screen and hold alt/option to make `Library` appear and click it
-*  Follow `Library > RenPy > Monika After Story`
-
-For Linux users: the persistent is located at `~/.renpy/Monika After Story`
-
-(It is recommended to create backups of this folder often in case there are future problems with your MAS progress.)
-
-You should see a file named `persistent` as well as 5 files named `persistent##.bak`  To restore to an older save, simply delete the file named `persistent` and rename the most current `persistent##.bak` file **that was created before the problem you are currently experiencing** to `persistent`.  This should take you back to your progress before whatever problem you are having.
+Various issues may arise where you need to restore an older save of MAS. Please refer to the previous entry to locate and backup the folder where these files are stored. After doing so, you should see a file named `persistent` as well as 5 files named `persistent##.bak`  To restore to an older save, simply delete the file named `persistent` and rename the most current `persistent##.bak` file **that was created before the problem you are currently experiencing** to `persistent`.  This should take you back to your progress before whatever problem you are having.
 
 ### How do I go from a Steam to a non-Steam build?
 
