@@ -34,7 +34,7 @@ At this point you should have a new file in the folder named `New Text Document.
 3. ) Right click on the `New Text Document.txt` and navigate down the menu until you find *`Rename`* and click it.
 ![](https://cdn.discordapp.com/attachments/536903849152217100/536908853917515776/9.png)
 
-4. ) At this point `New Text Document` should be highlighted, replace `New Text Document.txt` with the name of the gift you want to give Monika, making sure that it ends with `.gift`.
+4. ) At this point `New Text Document` should be highlighted, replace `New Text Document.txt` with the name of the gift(Or Gift ID) you want to give Monika, making sure that it ends with `.gift`.
 ![](https://cdn.discordapp.com/attachments/536903849152217100/536908875442421760/10.png)
 
 5. ) When it asks if you want to change the file's extension, hit *`Yes`*.
