@@ -2,7 +2,7 @@
 
 **Windows**
 
-**Prerequisites **
+**Prerequisites**
 
 1. ) Navigate to your Computer’s Control Panel.
 ![](https://cdn.discordapp.com/attachments/536903849152217100/536903970153693194/1.png)
