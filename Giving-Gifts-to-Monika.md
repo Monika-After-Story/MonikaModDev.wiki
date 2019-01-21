@@ -56,52 +56,51 @@ Now open Monika After Story. If everything was done right, this should happen:
 ![](https://cdn.discordapp.com/attachments/536903849152217100/536911172125982740/Gift_3.png)
 
 
-***
-**List of Gifts**
+### List of Gifts:
 
 **Gift Name - Gift ID - Availability - Extra Conditions** 
 
-Good Gifts will Give Affection 
-Neutral Gifts will Give No Affection
-Bad Gifts will Take Away Affection
+* Good Gifts will Give Affection 
+* Neutral Gifts will Give No Affection
+* Bad Gifts will Take Away Affection
 
 **Good Gifts** - _9 Gifts_ 
 
-Coffee - *coffee* - All Year
-Quetzal Plushie - *quetzalplushie* - All Year
-Promise Ring - *promisering* - Must have 400+ Affection.
-Candy - *candy* - Halloween Only - Will **Lose** Affection if given 4+ times.
-Candy Corn - *candycorn* - Halloween Only - Will **Lose** Affection if given more than once.
-Hot Chocolate - *hotchocolate* - All Year 
-Fudge - *fudge* - All Year 
-Christmas Cookies - *christmascookies* - Christmas Only
-Candy Canes - *candycane* - Christmas Only
+* Coffee - *coffee* - All Year
+* Quetzal Plushie - *quetzalplushie* - All Year
+* Promise Ring - *promisering* - Must have 400+ Affection.
+* Candy - *candy* - Halloween Only - Will **Lose** Affection if given 4+ times.
+* Candy Corn - *candycorn* - Halloween Only - Will **Lose** Affection if given more than once.
+* Hot Chocolate - *hotchocolate* - All Year 
+* Fudge - *fudge* - All Year 
+* Christmas Cookies - *christmascookies* - Christmas Only
+* Candy Canes - *candycane* - Christmas Only
 
 _Ribbons_ - _11 Gifts_
-All Ribbons are Available All Year and get an Affection Boost during Holidays
-Black Ribbon - *blackribbon*
-Blue Ribbon - *blueribbon*
-Dark Purple Ribbon - *darkpurpleribbon*
-Gray Ribbon - *grayribbon*
-Green Ribbon - *greenribbon*
-Light Purple Ribbon - *lightpurpleribbon*
-Peach Ribbon - *peachribbon*
-Pink Ribbon - *pinkribbon*
-Red Ribbon - *redribbon*
-Teal Ribbon - *tealribbon*
-Yellow Ribbon - *yellowribbon*
+* All Ribbons are Available All Year and get an Affection Boost during Holidays
+
+* Black Ribbon - *blackribbon*
+* Blue Ribbon - *blueribbon*
+* Dark Purple Ribbon - *darkpurpleribbon*
+* Gray Ribbon - *grayribbon*
+* Green Ribbon - *greenribbon*
+* Light Purple Ribbon - *lightpurpleribbon*
+* Peach Ribbon - *peachribbon*
+* Pink Ribbon - *pinkribbon*
+* Red Ribbon - *redribbon*
+* Teal Ribbon - *tealribbon*
+* Yellow Ribbon - *yellowribbon*
 
 
 **Neutral Gifts** - _3 Gifts_
  
-Plush - *plushie* - All Year
-Cupcake - *cupcake* - All Year
-Knife - *knife* - All Year
+* Plush - *plushie* - All Year
+* Cupcake - *cupcake* - All Year
+* Knife - *knife* - All Year
 
 
 **Bad Gifts** - _1 Gift_
 
-Birthday Cake - *birthdaycake* - All Year - If Given on Monika's Birthday, It will give affection.
+* Birthday Cake - *birthdaycake* - All Year - If Given on Monika's Birthday, It will give affection.
 
-***
- 
+*** 
