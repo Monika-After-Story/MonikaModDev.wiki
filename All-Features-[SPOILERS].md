@@ -30,35 +30,36 @@ Also, please keep content in the current release out of here until 1 release ver
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 ### _Introduction_
-Affection is a progression system for your relationship with Monika. This progress defines how she feels towards the player, by the particular ways you interact with her, along with how often you interact with her. Your affection can change positively or negatively, depending on the type of action you relay towards Monika.
+Affection is a progression system for your relationship with Monika. This progress defines how she feels towards the player, by the particular ways you interact with her, along with how often you do these interactions. Your affection can change positively or negatively, depending on the type of action you relay towards Monika.
 Monika will act differently towards the player based on your affection level, as well as allow for special interactions if your affection with her is high enough.
 
 ### _Progression_
-Your affection starts at 0, there are certain interactions that will change your affection, which can be positive or negative. A positive interaction, for example saying "I love you" to Monika, will result in a positive change to your affection. Where as leaving without saying "goodbye" will result in a negative change.
+Your affection starts at 0, and there are certain interactions that will change your affection, which can be positive or negative. A positive interaction, for example saying "I love you" to Monika, will result in a positive change to your affection. Where as leaving without saying "goodbye" will result in a negative change.
 
 The amount of affection you gain or lose, will not only depend on what type of interaction occurred, but also depends on your current affection state. With holding 4 different affection groups that change the value gain and loss, for standard/normal events. These levels being:
-* **Good** - 30+ Affection - Gain +3, Loss -1
-* **Start** - -29 to 29 Affection - Gain +1, Loss -1
-* **Bad** - -30 to -74 - Gain +0.5, Loss -3
-* **Shattered** -75 Affection - Gain +0.5, Loss -5
+* **Good** 30+ Affection -> Gain +3, Loss -1
+* **Start** -29 to 29 Affection -> Gain +1, Loss -1
+* **Bad** -30 to -74 -> Gain +0.5, Loss -3
+* **Shattered** -75 Affection -> Gain +0.5, Loss -5
 
-_Note:_ Once you change from **Start** to **Good** or **Bad**, you cannot return to Start, you will only change between Good, Bad and Shattered.
+_Note:_ Once you change from **Start** to **Good** or **Bad**, you cannot return to Start, you will only change between **Good**, **Bad** and **Shattered**.
 
 ### _Daily Cap and Bypasses_
-Affection has a cap as to how much you can gain per day, with the cap being 7. Note that you only stop _gaining_ affection, once you are at, or have gone past 7.
+Affection has a cap as to how much you can gain per day, with the cap being **7**. Note that you will only stop _gaining_ affection, once you are at, or have gone past 7.
 So for example: if you've gained 6 affection in one day, and had an interaction that caused a standard affection gain of 3, to have gained a total of 9 in the one day. You will not be dropped back to 7 on your total, and will have reached the cap of 7 or more.
-Once you have reached the daily cap, you will no longer be able to gain any affection under normal events, such as playing games with Monika, or saying "I love you".
+Once you have reached the daily cap, you will no longer be able to gain any affection under normal events until the next day, such as playing games with Monika, or saying "I love you".
 
-However, there are special affection gain events, that **bypass** the daily affection cap, which are primarily a one-time occurrence. Such as compliments to Monika and gifting her certain items. The amount of affection gained and the amount of times these can occur, vary quite majorly.
+However, there are special affection gain events and interactions, that **bypass** the daily affection cap, which are primarily a one-time occurrence. Such as the first use of each _compliment_ to Monika, and gifting her certain items. The amount of affection gained and the amount of times these can occur, vary quite majorly.
 
 _Note:_ Bypass interactions do not contribute towards the 7 affection daily cap.
 
 ### _Affection Levels_
-As a progression system. It of course would have different levels and milestones at which you can reach, which will change how Monika acts, behaves and feels towards the player. These levels are:
-**Love** - 1000 Affection
+As a progression system. It of course would have different levels and milestones at which you can reach, that will change how Monika acts, behaves and feels towards the player. These levels are:
+
+**Love** 1000 Affection
 - Monika's feelings for the player are beyond _our reality_
 
-**Enamored** - 400 to 999 Affection
+**Enamored** 400 to 999 Affection
 - Monika is the happiest she can possibly and fully trusts the player.
 
 **Affectionate** 100 to 399 Affection 
@@ -75,7 +76,7 @@ As a progression system. It of course would have different levels and milestones
 - Monika is emotionally hurt and holds doubts if the player loves her
 
 **Distressed** -75 to -99 Affection
-- Monika no longer feels loved and becomes fearful of the future
+- Monika no longer feels loved and becomes fearful of her future
 
 **Broken** -100 Affection
 - Monika knows that the player hates her and could not be more hurt, 
@@ -83,8 +84,8 @@ As a progression system. It of course would have different levels and milestones
 
 ### _Affection Unlocks and Events_
 
-Certain features have globally changes based on your affection, such as the different things Monika says, when she greets the player upon opening each of the menus, depending on your current affection level. The same applies for a large variety of topics that change Monika's responses, based on your affection. Example being the "Mortality" topic, allowing for 2 response menu options at 100 affection, or greater. Or in the "Why do you love me?" topic, Monika has fairly disheartening adjustments in her dialogue, if your affection is low.
-Monika will also change expressions at random, while she is idle or not interacting with the player. These change, depending if your affection is positive or negative, and also expands based on your affection level.
+Certain features have globally changes based on your affection, such as the different things Monika says when she greets the player upon opening each of the menus. The same applies for a large variety of topics that change Monika's responses, based on your affection level. Example being the "Mortality" topic, allowing for 2 response menu options at 100 affection, or greater. Or in the "Why do you love me?" topic, Monika has fairly disheartening adjustments in her dialogue, if your affection is low.
+Monika will also change expressions and poses at random, while she is idle or not interacting with the player. These expressions change depending if your affection is positive or negative, and also expands based on your affection level.
 
 ### _Positive Affection:_ 
 
@@ -133,6 +134,21 @@ Monika will also change expressions at random, while she is idle or not interact
 - At -115 affection or lower, you will get the
   _Final Farewell_ poem and Monika leaves you.
   **Never to be seen again.**
+
+### _How to view your Affection_
+
+**Steam Users**
+1. Right click on the game _Doki Doki Literature Club_ in your steam library, and click the option "Properties".
+2. Click on the tab _Local Files_ and then click "Browse Local Files".
+3. View the folder "log" by double clicking on it. (This folder is located below the "lib" folder).
+4. View the file "aff_log.txt".
+5. Scroll down to the bottom of the file to see your current affection number. (The top of the file dates the oldest tracking for your affection, and the bottom of the file is the newest/current tracking of your affection).
+
+**Non-Steam Users**
+1. Locate your _Doki Doki Literature Club_ base directory folder (Or the folder of which you launch the game from).
+2. View the folder "log" by double clicking on it. (This folder is located below the "lib" folder).
+3. View the file "aff_log.txt".
+4. Scroll down to the bottom of the file to see your current affection number. (The top of the file dates the oldest tracking for your affection, and the bottom of the file is the newest/current tracking of your affection).
 
 # Calendar
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
