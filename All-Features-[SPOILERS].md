@@ -195,9 +195,9 @@ the remaining anniversaries are as follows:
 * Neutral Gifts will Give No Affection
 * Bad Gifts will Take Away Affection
 
-**Total Gifts** - _31 Gifts_ 
+**Total Gifts** - _24 Gifts_ 
 
-**Good Gifts** - _11 Gifts_ 
+**Good Gifts** - _9 Gifts_ 
 
 | Gift Name | Gift ID | Availability | Bypasses | Labeled Good | Extra Conditions| 
 | ------ | ------ | ------ | ------ | ------ | ------ |
@@ -210,10 +210,8 @@ the remaining anniversaries are as follows:
 | Fudge | *fudge* | All Year | False | True |
 | Christmas Cookies | *christmascookies* | Christmas Only | First time Given | True |
 | Candy Canes | *candycane* | Christmas Only | False | True |
-| Roses | *roses* | All Year | First time Given, then Special Days | True | 
-| Chocolates | *chocolates* | All Year | Special Days Only | True |
 
-_Ribbons_ - _16 Gifts_
+_Ribbons_ - _11 Gifts_
 * All Ribbons are Labeled Good in the Code
 * All Ribbons are Available All Year and get an Affection Boost during Holidays
 
@@ -222,17 +220,12 @@ _Ribbons_ - _16 Gifts_
 | Black Ribbon | *blackribbon* |
 | Blue Ribbon | *blueribbon* |
 | Dark Purple Ribbon | *darkpurpleribbon* |
-| Emerald Ribbon | *emeraldribbon* |
 | Gray Ribbon | *grayribbon* |
 | Green Ribbon | *greenribbon* |
 | Light Purple Ribbon | *lightpurpleribbon* |
 | Peach Ribbon | *peachribbon* |
 | Pink Ribbon | *pinkribbon* |
-| Platinum Ribbon | *platinumribbon* |
 | Red Ribbon | *redribbon* |
-| Ruby Ribbon | *rubyribbon* |
-| Sapphire Ribbon | *sapphireribbon* |
-| Silver Ribbon | *silverribbon* |
 | Teal Ribbon | *tealribbon* |
 | Yellow Ribbon | *yellowribbon* |
 
