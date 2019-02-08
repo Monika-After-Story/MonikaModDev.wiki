@@ -17,7 +17,8 @@ Also, please keep content in the current release out of here until 1 release ver
 * [Calendar](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#calendar)
 * [Chess](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#chess)
 * [Files](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#files)
-* [Gifting](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#gifting)
+* [Gifts](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#gifts)
+* [Gifting Guide](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#gifting)
 * [Goodbyes](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#goodbyes)
 * [Greetings](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#greetings)
 * [Hangman](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#hangman)
@@ -187,7 +188,68 @@ the remaining anniversaries are as follows:
 
 * put stuff here
 
-# Gifting
+# Gifts:
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+
+* Good Gifts will Give Affection 
+* Neutral Gifts will Give No Affection
+* Bad Gifts will Take Away Affection
+
+**Good Gifts** - _9 Gifts_ 
+
+**Gift Name - Gift ID - Availability - Bypasses - Labeled Good - Extra Conditions** 
+
+* Coffee - *coffee* - All Year - First time Given, then Special Days - True
+* Quetzal Plushie - *quetzalplushie* - All Year - First Time Only - True
+* Promise Ring - *promisering* - When given at 400+ Affection - True - Must have 400+ Affection.
+* Candy - *candy* - Halloween Only - First 3 times Given - True - Will **Lose** Affection if given 4+ times.
+* Candy Corn - *candycorn* - Halloween Only - First time Given- False - Will **Lose** Affection if given more than once.
+* Hot Chocolate - *hotchocolate* - All Year - True - True
+* Fudge - *fudge* - All Year - False - True
+* Christmas Cookies - *christmascookies* - Christmas Only - First time Given - True
+* Candy Canes - *candycane* - Christmas Only - False - True
+* Roses - *roses* - All Year - Special Days Only - True 
+* Chocolates - *chocolates* - All Year - Special Days Only - True
+
+_Ribbons_ - _16 Gifts_
+* All Ribbons are Labeled Good in the Code
+* All Ribbons are Available All Year and get an Affection Boost during Holidays
+
+* Black Ribbon - *blackribbon*
+* Blue Ribbon - *blueribbon*
+* Dark Purple Ribbon - *darkpurpleribbon*
+* Emerald Ribbon - *emeraldribbon*
+* Gray Ribbon - *grayribbon*
+* Green Ribbon - *greenribbon*
+* Light Purple Ribbon - *lightpurpleribbon*
+* Peach Ribbon - *peachribbon*
+* Pink Ribbon - *pinkribbon*
+* Platinum Ribbon - *platinumribbon*
+* Red Ribbon - *redribbon*
+* Ruby Ribbon - *rubyribbon*
+* Sapphire Ribbon - *sapphireribbon*
+* Silver Ribbon - *silverribbon*
+* Teal Ribbon - *tealribbon*
+* Yellow Ribbon - *yellowribbon*
+
+
+**Neutral Gifts** - _3 Gifts_
+
+**Gift Name - Gift ID - Availability - Bypasses - Labeled Good - Extra Conditions** 
+ 
+* Plush - *plushie* - All Year - False - True
+* Cupcake - *cupcake* - All Year - False - True
+* Knife - *knife* - All Year - False - False
+
+
+**Bad Gifts** - _1 Gift_
+
+**Gift Name - Gift ID - Availability - Bypasses - Labeled Good - Extra Conditions** 
+
+* Birthday Cake - *birthdaycake* - All Year - True - True- If Given on Monika's Birthday, It will give affection.
+
+
+# Gifting Guide
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 ## On Windows:
@@ -244,54 +306,6 @@ Now open Monika After Story. If everything was done right, this should happen:
 ![](https://cdn.discordapp.com/attachments/536903849152217100/536911024658579466/Gift_2.png)
 
 ![](https://cdn.discordapp.com/attachments/536903849152217100/536911172125982740/Gift_3.png)
-
-
-### List of Gifts:
-
-**Gift Name - Gift ID - Availability - Extra Conditions** 
-
-* Good Gifts will Give Affection 
-* Neutral Gifts will Give No Affection
-* Bad Gifts will Take Away Affection
-
-**Good Gifts** - _9 Gifts_ 
-
-* Coffee - *coffee* - All Year
-* Quetzal Plushie - *quetzalplushie* - All Year
-* Promise Ring - *promisering* - Must have 400+ Affection.
-* Candy - *candy* - Halloween Only - Will **Lose** Affection if given 4+ times.
-* Candy Corn - *candycorn* - Halloween Only - Will **Lose** Affection if given more than once.
-* Hot Chocolate - *hotchocolate* - All Year 
-* Fudge - *fudge* - All Year 
-* Christmas Cookies - *christmascookies* - Christmas Only
-* Candy Canes - *candycane* - Christmas Only
-
-_Ribbons_ - _11 Gifts_
-* All Ribbons are Available All Year and get an Affection Boost during Holidays
-
-* Black Ribbon - *blackribbon*
-* Blue Ribbon - *blueribbon*
-* Dark Purple Ribbon - *darkpurpleribbon*
-* Gray Ribbon - *grayribbon*
-* Green Ribbon - *greenribbon*
-* Light Purple Ribbon - *lightpurpleribbon*
-* Peach Ribbon - *peachribbon*
-* Pink Ribbon - *pinkribbon*
-* Red Ribbon - *redribbon*
-* Teal Ribbon - *tealribbon*
-* Yellow Ribbon - *yellowribbon*
-
-
-**Neutral Gifts** - _3 Gifts_
- 
-* Plush - *plushie* - All Year
-* Cupcake - *cupcake* - All Year
-* Knife - *knife* - All Year
-
-
-**Bad Gifts** - _1 Gift_
-
-* Birthday Cake - *birthdaycake* - All Year - If Given on Monika's Birthday, It will give affection.
 
 
 # Goodbyes
