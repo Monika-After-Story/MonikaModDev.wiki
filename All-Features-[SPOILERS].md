@@ -195,7 +195,9 @@ the remaining anniversaries are as follows:
 * Neutral Gifts will Give No Affection
 * Bad Gifts will Take Away Affection
 
-**Good Gifts** - _9 Gifts_ 
+**Total Gifts** - _31 Gifts_ 
+
+**Good Gifts** - _11 Gifts_ 
 
 **Gift Name - Gift ID - Availability - Bypasses - Labeled Good - Extra Conditions** 
 
