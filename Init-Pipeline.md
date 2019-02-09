@@ -7,25 +7,29 @@ In general:
 1. `Event` framework created in early.
 2. Logging can be done after -990.
 3. `persistent`s are backed up at -900.
-4. DelayedActions can be built after -880.
-5. Pre-adding DelayedActions can happen after -880.
-6. DelayedAction creation functions need to be defined before -875
-7. Historical data saving happens at -800.
-7. The lock db can be used after -500.
-8. Docking Station can be used after -45.
-7. Affection's numerical value can be loaded after -10.
-8. Monika images can be built after -5.
-9. All topics are created at 5.
-10. Update migration mapping is setup at 9.
-11. Update scripts run at 10.
-12. Affection functions can be used after 20.
-13. Selectable data is loaded from persistent at 200.
-14. Images are built at 500.
-15. Overlays can be hidden/shown/enabled/disabled after 501.
-16. Piano JSONS are loaded at 800.
-17. DelayedAction runtime map is loaded at 994.
-18. Init-stage DelayedActions are run at 995.
-19. Late update scripts are run at 999.
+4. Data migration can happen at -897.
+5. Data verification occurs at -895.
+6. DelayedActions can be built after -880.
+7. Pre-adding DelayedActions can happen after -880.
+8. DelayedAction creation functions need to be defined before -875
+9. Historical data saving happens at -800.
+10. The lock db can be used after -500.
+11. Docking Station can be used after -45.
+12. Affection's numerical value can be loaded after -10.
+13. Monika images can be built after -5.
+14. Databases are mapped to codes at 4.
+15. All topics are created at 5.
+16. EV functions can be used after 6.
+17. Update migration mapping is setup at 9.
+18. Update scripts run at 10.
+19. Affection functions can be used after 20.
+20. Selectable data is loaded from persistent at 200.
+21. Images are built at 500.
+22. Overlays can be hidden/shown/enabled/disabled after 501.
+23. Piano JSONS are loaded at 800.
+24. DelayedAction runtime map is loaded at 994.
+25. Init-stage DelayedActions are run at 995.
+26. Late update scripts are run at 999.
 
 
 # QUICKLINKS
@@ -36,6 +40,8 @@ In general:
 * [-999](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-999)
 * [-990](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-990)
 * [-900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-900)
+* [-897](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-897)
+* [-895](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-895)
 * [-880](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-880)
 * [-875](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-875)
 * [-876](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-876)
@@ -153,13 +159,6 @@ Core utility functions are defined here
 # -900
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## `mas_ev_data_ver` (event-handler)
-Verifies persistent event data
-
-### imports
-* `datetime`
-* `store`
-
 ## `mas_affection` (script-affection)
 Affection constants and core functions
 
@@ -194,6 +193,22 @@ Initializes image checksums and file maps for decoding images at runtime
 ### imports
 * `os`
 
+# -897
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## global (`zz_dm`)
+Data migration that happens after backup. Data versions should be set 
+
+# -895
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `mas_ev_data_ver` (event-handler)
+Verifies persistent event data
+
+### imports
+* `datetime`
+* `store`
+
 # -880
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -220,6 +235,7 @@ Declares a special function for adding `MASDelayedAction` ids early in the pipel
 
 ### functions
 * `_MDA_safeadd` - special function for early adding of `MASDelayedAction`. Normal users should use the approved add/remove functions instead of this.
+* `_MDA_saferm` - special function for early removing of `MASDelayedAction`. Normal users should use the approved add/remove functions instead of this.
 
 # -876
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -228,6 +244,9 @@ In general, all `MASDelayedAction` constructor functions are built here.
 
 ## `mas_delact` (`script-greetings`)
 Contains `MASDelayedAction` constructor functions for greetings
+
+## `mas_delact` (script-holidays)
+Contains `MASDelayedAction` constructor functions for holiday events
 
 ## `mas_delact` (`script-islands-event`)
 Contains `MASDelayedAction` constructor functions for the islands event
@@ -290,11 +309,14 @@ Declares public history saver functions and the main class
 # -815
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
+## `mas_history` (script-holidays)
+Where programming points for `MASHistorySaver` objects for holidays are defined.
+
 ## `mas_history` (`zz_history`)
 Where programming points for `MASHistorySaver` objects can be defined.
 
 ### imports
-* `_MDA_safeadd` from `mas_delact`
+* `_MDA_safeadd, _MDA_saferm` from `mas_delact`
 
 # -810
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -302,7 +324,7 @@ Where programming points for `MASHistorySaver` objects can be defined.
 Most `MASHistorySaver` objects are created here.
 
 ## `global` (`script-holidays`)
-Creates the `MASHistorySaver` object for o31, d25, and nye
+Creates the `MASHistorySaver` object for o31, d25, nye, player bday, f14
 
 ## `global` (`zz_history`)
 Creates the `MASHistorySaver` object for player model variables and bday.
@@ -441,6 +463,19 @@ Sets up the o31 event vars and image decoder
 * `isTTGreeting` - True if we have a greeting type associated with a Trick/Treat farewell
 * `spentO31` - True if user spent o31 with the player, False if not
 
+## global (script-holidays)
+1 function
+
+### functions
+* `mas_player_bday_curr` - sets date of current year bday, accounting for leap year
+
+## `mas_player_bday_event` (script-holidays)
+Image functions
+
+### functions
+* `show_player_bday_Visuals` - shows player bday visuals
+* `hide_player_bday_Visuals` - hides player bday visuals
+
 ## `mas_island_event` (`script-islands-event`)
 Sets up the island event image decoder function
 
@@ -474,6 +509,15 @@ All Date-related functions should be init'd here. Please move them here if not a
 ## global (script-affection)
 Declares affection loading/saving functions.
 
+## `mas_apology` (script-apologies)
+Apology database is initialized here
+
+## global (script-ch30)
+Initializtion of `mas_idle_mailbox` (the idle mailbox)
+
+### vars
+* `mas_idle_mailbox` - the idle mailbox
+
 ## global (script-holidays)
 Date checking functions for holidays
 
@@ -489,6 +533,8 @@ Date checking functions for holidays
 * `mas_isD25Outfit` - determines if given date is in range of days where Monika wears the santa outfit
 * `mas_isNYE` - determines if given date is nye
 * `mas_isNYD` - determines if given date is nyd
+* `mas_isplayer_bday` - determines if given date is player birthday
+* `mas_isF14` - determines if given date is f14
 
 ## global (script-islands-event)
 Decodes images.
@@ -701,10 +747,15 @@ Everything here is suitable only for the poemgame, so not going to mention them 
 ## `_mas_root` (definitions)
 contains very powerful functions. not for the faint of heart
 
+### imports
+* `store`
+* `datetime`
+
 ### functions
-* glitchtext - copy of the existing glitchtext function. This was before I knew about `store`
-* mangleFile - mangles a file by messing with its bytes
-* resetPlayerData - resets `persistent` data. pretty dangerous
+* `glitchtext` - copy of the existing glitchtext function. This was before I knew about `store`
+* `mangleFile` - mangles a file by messing with its bytes
+* `resetPlayerData` - resets `persistent` data. pretty dangerous
+* `initialSessionData` - resets session data to default
 
 ## global (definitions)
 basically 4 billion startup-related stuff. Mostly small things that dont go anywhere else.
@@ -732,6 +783,7 @@ Also is where some base keymap stuff is set (not custom keymaps).
 * `mas_isSunny` - checks if a time object is within sunrise to sunset
 * `mas_isNight` - checks if a time object is not within sunrise to sunset
 * `mas_cvToDHM` - converts miniutes into a displayable form of hour / minutes
+* `mas_getFirstSesh` - returns first session as a datetime. Always returns a datetime.
 * `get_pos` - gets position of currently playing music
 * `delete_all_saves` - deletes all saved games. (basically useless)
 * `delete_character` - deletes a character file. (basically useless)
@@ -765,19 +817,20 @@ Event menu constants and key functions. also contains some `Event` databases
 Initialzes static classes used for creating rule tuples for `Event`s
 
 ### imports
-* datetime
-* mas_utils
+* `datetime`
+* `mas_utils`
 
 ### constants
-* EV_RULE* - rule type identifiers for the rule dicts in Event objects
-* EV_NUM* - numerical repeat rule constants + list of them
+* `EV_RULE_...` - rule type identifiers for the rule dicts in Event objects
+* `EV_NUM_...` - numerical repeat rule constants + list of them
 
 ### classes
-* MASNumericalRepeatRule - creates / modifies / checks numerical repeat rules. aka repeat every x days/weeks/months/year
-* MASSelectiveRepeatRule - creates / modifies / checks selective repeat rules. aka repeat when today matches this date/time criteria
-* MASGreetingRule - creates / modifies / checks greeting rules. These are for deciding random chance of a greeting and/or should skip visuals
-* MASFarewellRule - creates / modifies / checks farewell rules. These are for deciding random chance of a farewell
-* MASAffectionRule - creates / modifies/ checks affection rules. These are used to determine if greetings/farewells should be shown **NOT UNLOCKED**
+* `MASNumericalRepeatRule` - creates / modifies / checks numerical repeat rules. aka repeat every x days/weeks/months/year
+* `MASSelectiveRepeatRule` - creates / modifies / checks selective repeat rules. aka repeat when today matches this date/time criteria
+* `MASGreetingRule` - creates / modifies / checks greeting rules. These are for deciding random chance of a greeting and/or should skip visuals
+* `MASFarewellRule` - creates / modifies / checks farewell rules. These are for deciding random chance of a farewell
+* `MASAffectionRule` - creates / modifies/ checks affection rules. These are used to determine if farewells should be shown **NOT UNLOCKED**
+* `MASPriorityRule` - gives Events priority values. Usage may vary.
 
 ## mas_pong (pong)
 Contains some label constants for pong. Nothing here would be useful outside of pong. These are mainly to help with label replacing API, but this is a bad idea for efficiency, so probably dont follow this paradigm. There is a renpy-native way of label mapping/replacing, so we should use that for api purposes.
@@ -841,14 +894,19 @@ Sets up the farewell selection function
 ### functions
 * selectFarewell - selects the farewell to use. This does a bunch of algorithm stuff.
 
-## mas_greetings (script-greetings)
+## `mas_greetings` (script-greetings)
 Sets up greeting types and the greeting selection function
 
+### imports
+* `store`
+* `datetime`
+* `random`
+
 ### constants
-* TYPE_* - greeting type constants
+* `TYPE_...` - greeting type constants
 
 ### functions
-* selectGreeting - selects a greeting to use. This does a bunch of algorithm stuff
+* `selectGreeting` - selects a greeting to use. This does a bunch of algorithm stuff
 
 ## global (script-introduction)
 Not sure why this is here.
@@ -915,9 +973,6 @@ functions core to the topic selection algorithm. Also seeds random.
 * `mas_buildEventLists` - builds the unseen / seen / most seen event lists
 * `mas_buildSeenEventLists` - builds the seen / most seen event lists
 * `mas_rebuildEventLists` - rebuilds the unseen / seen / most seen event lists
-
-## global (sprite-chart)
-initializes `MASAccessory`, `MASHair`, and `MASClothes` objects
 
 ## global (updater)
 Creates the custom displayable updater screen
@@ -1058,6 +1113,9 @@ Declares displayable for selectables
 ### classes
 * `MASSelectableImageButtonDisplayable` - displayable for an image button that is associated with selectable.
 
+## global (`zz_sprite_objects`)
+initializes `MASAccessory`, `MASHair`, and `MASClothes` objects
+
 ## global (`zz_weather`)
 Weather objects are declared here. We also load weather data.
 
@@ -1185,6 +1243,12 @@ affection state vars, the final farewell displayable, surprise text code
 ### classes
 * MASFinalNoteDisplayable - displayable for the final farewell poem
 
+## global (script-apology)
+just apology related functions
+
+### functions
+* `mas_checkApologies` - checks apologies and removes old ones
+
 ## global (script-ch30)
 Very wide variety of things. Kind of like definitions 2.
 Also retrieves currentuser, checks playername vars, checks for battery support, registers the background audio channel.
@@ -1218,6 +1282,7 @@ Only going to mention some of the stuff here.
 * `mas_shouldRain` - checks if it should rain based on current affection
 * `mas_forceRain` - forces rain art, sounds, and locks rain topics
 * `mas_lockHair` - locks hair topics
+* `mas_resetIdleMode` - resets idle mode vars
 
 ## gmr (script-greetings)
 Stuff related to the Listen option in the opendoor greeting
@@ -1340,7 +1405,7 @@ declars music-related functions
 * `mas_startup_song` - starts playing the `persistent`.current_track
 * `select_music` - runs the music selection menu
 
-## global (zz_shields)
+## global (`zz_shields`)
 defines shield functions
 
 ### functions
@@ -1350,8 +1415,13 @@ defines shield functions
 * `mas_RaiseShield_dlg` - disables dialogue-breaking interactions
 * `mas_DropShield_mumu` - enables music-menu-breaking interactions
 * `mas_RaiseShield_mumu` - disables music-menu-breaking interactions
+* `mas_DropShield_idle` - enables idle-breaking interactions
+* `mas_RaiseShield_idle` - disables idle-breaking interactions
 * `mas_MUMUDropShield` - enables the music menu
 * `mas_MUMURaiseShield` - disables the music menu
+* `mas_dlgToIdleShield` - transitions between dlg and idle mode
+* `mas_coreToIdleShield` - transitions between core and idle mode
+* `mas_mumuToIdleShield` - transitions between music menu and idle mode
 
 ## global (`zz_reactions`)
 Public versions of some key reaction functions
@@ -1414,6 +1484,9 @@ makes the `mas_randchat` store globally available
 ## `global` (`event-handler`)
 Maps event databases to codes
 
+## global (script-holidays)
+Poems are defined here
+
 ## `global` (`script-islands-event`)
 adjust islands flag if needed
 
@@ -1430,6 +1503,12 @@ declares helper functions for python tips
 
 ## global (updates)
 Runs pre-script topics update code. Not really used
+
+## `mas_calendar` (`zz_calendar`)
+calendar functions and season setting
+
+### functions
+* `addSeasonEvents` - adds seasons to calendar
 
 # 5
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1574,6 +1653,11 @@ Declares all the globally available affection functions
 * `mas_loseAffection` - decreases affection
 * `mas_setAffection` - sets affection to a value
 * `mas_checkAffection` - pushes an appropriate event based on affection level
+* `mas_setApologyReason` - enables an apology
+* `_mas_getAffection` - gets raw affection value
+* `_mas_getBadExp` - gets bad aff exp setting
+* `_mas_getGoodExp` - gets good aff exp setting
+* `_mas_getTodayExp` - gest today aff exp setting
 
 # 100
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
