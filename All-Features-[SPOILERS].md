@@ -203,7 +203,7 @@ the remaining anniversaries are as follows:
 | ------ | ------ | ------ | ------ | ------ | ------ |
 | Coffee | *coffee* | All Year | First time Given, then Special Days | True |
 | Quetzal Plushie | *quetzalplushie* | All Year | First Time Only | True |
-| Promise Ring | *promisering* | When given at 400+ Affection | True | Must have 400+ Affection to be Accepted |
+| Promise Ring | *promisering* | When given at 400+ Affection | True | True | Must have 400+ Affection to be Accepted |
 | Candy | *candy* | Halloween Only | First 3 times Given | True | Will **Lose** Affection if given 4+ times. |
 | Candy Corn | *candycorn* | Halloween Only | First time Given | False | Will **Lose** Affection if given more than once. |
 | Hot Chocolate | *hotchocolate* | All Year | True | True |
