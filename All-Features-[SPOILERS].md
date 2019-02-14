@@ -246,7 +246,7 @@ _Ribbons_ - _11 Gifts_
 | Birthday Cake | *birthdaycake* | All Year | True | True | If Given on Monika's Birthday, It will give affection. |
 
 
-# Gifting Guide
+# Gifting Guide:
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 ## On Windows:
