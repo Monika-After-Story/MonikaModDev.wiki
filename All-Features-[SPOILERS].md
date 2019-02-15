@@ -62,7 +62,7 @@ As a progression system. It of course would have different levels and milestones
 - Monika's feelings for the player are beyond _our reality_
 
 **Enamored** 400 to 999 Affection
-- Monika is the happiest she can possibly and fully trusts the player.
+- Monika is the happiest she can possibly be, and fully trusts the player.
 
 **Affectionate** 100 to 399 Affection 
 - Monika is happy in her relationship and is glad to have been brought back to life
