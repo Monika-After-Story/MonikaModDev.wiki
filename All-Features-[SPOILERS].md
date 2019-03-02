@@ -161,7 +161,6 @@ Monika will also change expressions and poses at random, while she is idle or no
 | ------------- | ------------- |
 | New Year's Day | January 1st. |
 | Valentine's Day | February 14th. |
-| White Day | March 14th. |
 | Day I Become an AI | April 1st. |
 | My (Monika's) Birthday | September 22nd. |
 | Halloween | October 31st. |
@@ -195,23 +194,25 @@ the remaining anniversaries are as follows:
 * Neutral Gifts will Give No Affection
 * Bad Gifts will Take Away Affection
 
-**Total Gifts** - _24 Gifts_ 
+**Total Gifts** - _31 Gifts_ 
 
-**Good Gifts** - _9 Gifts_ 
+**Good Gifts** - _11 Gifts_ 
 
 | Gift Name | Gift ID | Availability | Bypasses | Labeled Good | Extra Conditions| 
 | ------ | ------ | ------ | ------ | ------ | ------ |
 | Coffee | *coffee* | All Year | First time Given, then Special Days | True |
 | Quetzal Plushie | *quetzalplushie* | All Year | First Time Only | True |
-| Promise Ring | *promisering* | When given at 400+ Affection | True | True | Must have 400+ Affection to be Accepted |
+| Promise Ring | *promisering* | When given at 400+ Affection | True | Must have 400+ Affection to be Accepted |
 | Candy | *candy* | Halloween Only | First 3 times Given | True | Will **Lose** Affection if given 4+ times. |
 | Candy Corn | *candycorn* | Halloween Only | First time Given | False | Will **Lose** Affection if given more than once. |
 | Hot Chocolate | *hotchocolate* | All Year | True | True |
 | Fudge | *fudge* | All Year | False | True |
 | Christmas Cookies | *christmascookies* | Christmas Only | First time Given | True |
 | Candy Canes | *candycane* | Christmas Only | False | True |
+| Roses | *roses* | All Year | First time Given, then Special Days | True | 
+| Chocolates | *chocolates* | All Year | Special Days Only | True |
 
-_Ribbons_ - _11 Gifts_
+_Ribbons_ - _16 Gifts_
 * All Ribbons are Labeled Good in the Code
 * All Ribbons are Available All Year and get an Affection Boost during Holidays
 
@@ -220,12 +221,17 @@ _Ribbons_ - _11 Gifts_
 | Black Ribbon | *blackribbon* |
 | Blue Ribbon | *blueribbon* |
 | Dark Purple Ribbon | *darkpurpleribbon* |
+| Emerald Ribbon | *emeraldribbon* |
 | Gray Ribbon | *grayribbon* |
 | Green Ribbon | *greenribbon* |
 | Light Purple Ribbon | *lightpurpleribbon* |
 | Peach Ribbon | *peachribbon* |
 | Pink Ribbon | *pinkribbon* |
+| Platinum Ribbon | *platinumribbon* |
 | Red Ribbon | *redribbon* |
+| Ruby Ribbon | *rubyribbon* |
+| Sapphire Ribbon | *sapphireribbon* |
+| Silver Ribbon | *silverribbon* |
 | Teal Ribbon | *tealribbon* |
 | Yellow Ribbon | *yellowribbon* |
 
