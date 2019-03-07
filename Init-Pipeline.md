@@ -134,6 +134,14 @@ Also creates the log folder if it doesn't exist.
 ### imports
 * `os`
 
+## `_mas_dm_dm` (`zz_dm`)
+Contains all functions as well as the current data version for data migrations.
+All data migration functions should be here.
+
+### imports
+* `store`
+
+
 # -990
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -880,6 +888,8 @@ Meant to initalize globals. not really used though.
 * `lightning_chance` - 1 out of x chance that lightning will show during idle
 * `lightning_s_chance` - 1 out of x chance that the sayori lightning egg will show during idle
 * `show_s_light` - True if we show the sayori thunder egg, False if not
+* `text_speed_enabled` - True if text speed is enabled, False if not
+* `in_idle_mode` - True if in idle mode, False if not
 
 ## mas_compliments (script-compliments)
 initializes compliment menu constants, the compliment database, and compliment quips
@@ -949,11 +959,14 @@ Creates the console for python teaching
 * exec_command - executes the currently written command. like pressing Enter
 * get_last_line - gets last line from console history
 
-## mas_stories (script-stories)
+## `mas_stories` (script-stories)
 story constants and database
 
+### imports
+* `store`
+
 ### vars
-* story_database - `Event` database of stories
+* `story_database` - `Event` database of stories
 
 ## `global` (`script-topics`)
 functions core to the topic selection algorithm. Also seeds random.
@@ -1283,6 +1296,10 @@ Only going to mention some of the stuff here.
 * `mas_forceRain` - forces rain art, sounds, and locks rain topics
 * `mas_lockHair` - locks hair topics
 * `mas_resetIdleMode` - resets idle mode vars
+* `mas_enableTextSpeed` - enables text speed
+* `mas_disableTextSpeed` - disables text speed
+* `mas_restTextSpeed` - enables or disables text speed depending on environment vars
+* `mas_isTextSpeedEnabled` - returns True if text speed is enabled, False if not
 
 ## gmr (script-greetings)
 Stuff related to the Listen option in the opendoor greeting
