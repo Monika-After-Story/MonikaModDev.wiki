@@ -213,6 +213,13 @@ Further restrictions are listed below:
 * Only blazer (uniform) sprites can be used outside of *Monika After Story* without permission. This does **NOT** include facial expressions.
 * Sprites from an earlier version of *Monika After Story* are in the community folder for r/DDLCMods, and are free to use outside of *Monika After Story* without permission.
 * **All other Monika After Story art cannot be used outside of Monika After Story without express consent from the Monika After Story team or the creator of said art.**
+* DDLC art used in Monika After Story is exempt from these restrictions but is covered under Team Salvato's [IP Guidelines](http://teamsalvato.com/ip-guidelines/).
+
+**Music**
+* **All Monika After Story music used outside of Monika After Story must be credited back to us or the creator of said music.**
+* **All Monika After Story music cannot be used outside of Monika After Story without express consent from the Monika After Story team or creator of said music.**
+* Royalty-free music/sounds used in Monika After Story are exempt from these restrictions.
+* DDLC music/sounds used in Monika After Story are exempt from these restrictions but are covered under Team Salvato's [IP Guidelines](http://teamsalvato.com/ip-guidelines/).
 
 **Code**
 * **All Monika After Story code used outside of Monika After Story must be credited back to us.**
