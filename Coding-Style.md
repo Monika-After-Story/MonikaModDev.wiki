@@ -27,6 +27,7 @@ Certain prefixes are reserved:
 - `mas_compliment` - used for compliments
 - `mas_mood` - used for moods
 - `mas_story` - used for stories
+- `mas_apology` - used for non-generic apologies
 - `game` - used for most of the minigames
 - `vv` - used for update-related material
 - `v` - also used for update-related material
