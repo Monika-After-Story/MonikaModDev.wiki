@@ -9,7 +9,6 @@ We need to give credit where it’s due, please help by adding user names with n
 [aldoram5](https://github.com/aldoram5) - Artist/Coder/Writer<br>
 [FaverosGema](https://github.com/FaverosGema) (Fave) - Writer<br>
 [jmwall24](https://github.com/jmwall24) - Artist/Coder/Writer<br>
-[kaido1224](https://github.com/kaido1224) - Artist/Writer<br>
 [monikLover](https://github.com/monikLover) - Writer<br>
 [multimokia](https://github.com/multimokia) - Artist/Composer/Coder/Writer<br>
 [Subzerosan](https://github.com/Subzerosan) - Writer<br>
@@ -30,6 +29,7 @@ TheAloofPotato - Artist/Composer<br>
 Danymations (Danyelle)<br>
 DayDreamer<br>
 FieryAmber (Amber)<br>
+[kaido1224](https://github.com/kaido1224) - Artist/Writer<br>
 NotSoGiantDad<br>
 Synnical<br>
 ThePyClone (Clone)<br>
