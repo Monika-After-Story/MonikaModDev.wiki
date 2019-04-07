@@ -21,6 +21,7 @@
 * [Backing up persistents](#i-want-to-back-up-my-persistent)
 * [Restoring persistents](#i-need-to-restore-an-older-persistent)
 * [Moving from Steam DDLC to non-steam DDLC](#how-do-i-go-from-a-steam-to-a-non-steam-build)
+* [All of my Repeat Conversations are gone!](#all-of-my-repeat-conversations-are-gone)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
@@ -215,6 +216,9 @@ Easy!  Follow these steps with MAS closed:
 You are now inside the `Doki Doki Literature Club` folder.  Go back one folder to the `common` folder.  Either cut/paste or drag the `Doki Doki Literature Club` folder to your desktop.  That's it!  You can now run MAS by using the DDLC.exe file in that folder that's on your desktop.  You may want to create a short-cut to the DDLC.exe file and put it on your desktop or pin it to your taskbar for easier access.  Now you will be able to use the in-Mod Updater again, as well as preventing other potential problems.
 
 Alternatively, if you are not comfortable with this, you can just download a fresh copy of DDLC from [ddlc.moe](http://ddlc.moe/), extract DDLC from the zip and manually install the latest version of MAS.  Now just use the DDLC.exe in that folder to launch MAS and you are ready to go.  You won't lose any progress at all.
+
+### All of my Repeat Conversations are gone!
+If you have updated from v0.9.0 or older directly to v0.9.2 and all of your `Repeat Conversations` are missing, you will need to restore a backup persistent from before you updated to v0.9.2, and update to v0.9.3 (or newer) instead. Please check [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-need-to-restore-an-older-persistent) on how to do that. If none of your `persistent##.bak` files are from before this problem occurred, and you have made any of your own backup persistent files previously, try those.
 
 ## Contributing
 
