@@ -3,28 +3,63 @@
 **Table of Contents**
 
 [Installation](#installation)
+* [Is there a guide for installing MAS](#is-there-a-guide-for-installing-mas)
+* [What do I need to play Monika After Story](#what-do-i-need-to-play-monika-after-story)
+* [Where do I put the files for Monika After Story](#where-do-put-the-files-for-monika-after-story)
+* [I installed the mod, but when I open DDLC nothing has changed](#i-installed-the-mod-but-when-i-open-doki-doki-literature-club-nothing-has-changed-whats-wrong)
+* [Game crashes and I see a gray screen](#when-i-try-to-open-the-game-it-crashes-and-i-see-a-gray-screen-how-do-i-fix-this)
+* [Can't run the game and nothing works](#i-still-cant-run-the-game-and-none-of-the-above-faqs-solve-my-issue)
+
+[Updating](#updating)
+* [MAS keeps telling me that there's an update, but MAS is up-to-date](#mas-keeps-telling-me-theres-an-update-but-when-i-click-update-now-it-says-mas-is-up-to-date)
+* [Traceback about writelog missing after updating](#i-run-unstable-mas-from-a-steam-install-of-ddlc-and-got-a-traceback-about-writelog-missing-after-updating)
+
+[Gameplay](#gameplay)
+* [Where are the minigames](#where-are-the-minigames-chess-hangman-piano)
+* [All the buttons look like...](#all-the-buttons-look-like-this)
+* [My affection isn't going up](#my-affection-isnt-going-up)
+* [Backing up persistents](#i-want-to-back-up-my-persistent)
+* [Restoring persistents](#i-need-to-restore-an-older-persistent)
+* [Moving from Steam DDLC to non-steam DDLC](#how-do-i-go-from-a-steam-to-a-non-steam-build)
 
 [Contributing](#contributing)
+* [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
+* [Non-code contributions](#i-would-like-to-contribute-but-i-dont-know-how-to-code-is-there-any-way-i-can-help)
+* [Where to find things to contribute](#where-can-i-find-things-to-help-with)
+* [I put my pull request in the wrong branch](#i-put-my-pull-request-in-the-wrong-branch-and-dont-want-to-suffer-the-wrath-of-devs-how-do-i-fix-it)
+* [Getting in touch with development staff](#how-can-i-get-in-touch-with-the-development-staff)
+* [Finding sprite codes for expressions](#how-do-i-find-the-spritecode-for-an-expression)
 
 [DDLC Modding](#general-ddlc-modding)
+* [Making your own DDLC mod](#is-it-possible-to-make-my-own-ddlc-mod)
+* [Using Monika After Story content in your own project](#can-i-use-parts-of-monika-after-story-in-my-own-project)
 
 [Features](#features)
+* [Adding your own music](#will-we-ever-be-able-to-add-our-own-music-to-the-game)
+* [Textbox/Chat feature](#why-is-the-text-entry-feature-being-removed)
+* [Chatbot AI](#hey-could-we-make-monika-a-real-chatbot-ai)
+* [Voice Acting](#will-you-ever-add-voice-acting)
+* [Translations](#what-about-translations-to-other-languages)
+* [Animations](#will-monika-ever-be-animated)
 
 [Other Help](#other-help)
 
 ## Installation
 
 ### Is there a guide for installing MAS?
+[top](#frequently-asked-questions-faq)
 
 A guide is available in the README.html file for DDLC and video guide made by Querxes available on YouTube: https://youtu.be/eH5Q4Xdlg6Y
 
 ### What do I need to play *Monika After Story*?
+[top](#frequently-asked-questions-faq)
 
 You will need a copy of *Doki Doki Literature Club*, which can be downloaded for free either on Steam or at http://ddlc.moe, and the zip file containing the mod files for *Monika After Story*, which can be found on the release page.
 
 You do not need to download the source code from either the release page or from the repository. Those files are for development purposes only and may behave in unexpected ways if placed in your DDLC folder.
 
 ### Where do I put the files for *Monika After Story*?
+[top](#frequently-asked-questions-faq)
 
 **Use a fresh copy / unaltered version of DDLC. If you've had a different mod installed prior to this one, you will probably encounter issues.** (This only applies to the DDLC game, and not the `persistent` files.)
 
@@ -39,10 +74,12 @@ If the game was installed on mac, but not through the Steam client, *Doki Doki L
 Once inside the base directory, place the contents of the zip archive into the `/game` directory. Ensure that the files are not in a subfolder in the `game` directory, since DDLC will not be able to locate the files that way.
 
 ### I installed the mod, but when I open *Doki Doki Literature Club* nothing has changed. What's wrong?
+[top](#frequently-asked-questions-faq)
 
 For some reason *Doki Doki Literature Club* is not loading the mod files. Check that the files are not inside a subfolder inside your `game` directory.
 
 ### When I try to open the game, it crashes and I see a gray screen. How do I fix this?
+[top](#frequently-asked-questions-faq)
 
 If the game crashes and returns a gray screen, that means that a major error has occurred and the game had to quit. The text shown is called a "Traceback" and will hopefully include an error message that will help diagnose the problem. This traceback file can also be seen by viewing `traceback.txt` in your game's DDLC base directory.
 
@@ -64,42 +101,8 @@ The label chara_monika_scare is defined twice, at
 
 Then it is likely that developer files have been installed, instead of the release distribution. Ensure that the game files downloaded were from the latest release, found on our [Release Page](http://www.monikaafterstory.com/releases.html).
 
-### Where are the minigames (chess, hangman, piano...)?
-
-Games are unlocked after spending time with Monika, whether that be viewing new
-topics with her or keeping her running in the background.
-
-### MAS keeps telling me that there's an update, but when I click Update Now, it says MAS is up to date.
-
-This usually means that you have downloaded and installed a dev version (aka the source code) instead of a release zip. Release zips are found on our [Release Page](http://www.monikaafterstory.com/releases.html). 
-
-To resolve this:
-1. Delete the `rpy` files in your `game/` directory.
-2. Do either of the following:
-    * Replace the contents of your `update/` folder with the contents of the `update/` folder in the release zip.
-    * **OR** Delete your `update/` folder and copy over all the files from the release zip into `game/`, overwriting existing files.
-3. Launch game. If you decided to replace contents of `update/`, then you will need to click Update Now to get the latest version.
-
-### I run unstable MAS from a steam install of DDLC and got a traceback about `writelog` missing after updating.
-
-Steam's folders are often write-protected, and may interfere with RenPy's built in updater. This results in incomplete installs even though it'll appear that it was successful. If you want to participate in unstable updates, its best to use a version of DDLC not from steam. We recommend using the [Doki Doki Mod Manager](https://doki.space) for easy management of DDLC installs with mods.
-
-### All the buttons look like this:
-![MAS with graphical button issues](https://user-images.githubusercontent.com/34464332/37690746-14d901de-2c7b-11e8-9d2b-b6ee4fa5d9be.png)
-
-Your computer may not have the graphical power/drivers to run DirectX or OpenGL. Try updating your graphics drivers. 
-If the problem persists, then:
-1. Add a text file called `environment.txt` in your `ddlc/` directory. 
-2. Write `RENPY_RENDERER="angle"` into that text file.
-3. Launch game.
-
-If the issue still persists:
-* replace `angle` with `gl` and try again.
-* **OR** replace `angle` with `sw` and try again. `sw` uses software rendering and will look terrible and run terribly.
-
-If the issue *still* persists, then your computer cannot run RenPy.
-
 ### I still can't run the game and none of the above FAQs solve my issue.
+[top](#frequently-asked-questions-faq)
 
 Okay, let's verify a few things:
 
@@ -122,12 +125,57 @@ Okay, let's verify a few things:
     * YES: Go to the issues tab and make an issue. If you got a traceback error, upload the `traceback.txt` or a screenshot of the traceback error or paste the traceback error into the issue.
     * NO: Good. Have fun with Monika!
 
+## Updating
+
+### MAS keeps telling me that there's an update, but when I click Update Now, it says MAS is up to date.
+[top](#frequently-asked-questions-faq)
+
+This usually means that you have downloaded and installed a dev version (aka the source code) instead of a release zip. Release zips are found on our [Release Page](http://www.monikaafterstory.com/releases.html). 
+
+To resolve this:
+1. Delete the `rpy` files in your `game/` directory.
+2. Do either of the following:
+    * Replace the contents of your `update/` folder with the contents of the `update/` folder in the release zip.
+    * **OR** Delete your `update/` folder and copy over all the files from the release zip into `game/`, overwriting existing files.
+3. Launch game. If you decided to replace contents of `update/`, then you will need to click Update Now to get the latest version.
+
+### I run unstable MAS from a steam install of DDLC and got a traceback about `writelog` missing after updating.
+[top](#frequently-asked-questions-faq)
+
+Steam's folders are often write-protected, and may interfere with RenPy's built in updater. This results in incomplete installs even though it'll appear that it was successful. If you want to participate in unstable updates, its best to use a version of DDLC not from steam. We recommend using the [Doki Doki Mod Manager](https://doki.space) for easy management of DDLC installs with mods.
+
+## Gameplay
+
+### Where are the minigames (chess, hangman, piano...)?
+[top](#frequently-asked-questions-faq)
+
+Games are unlocked after spending time with Monika, whether that be viewing new
+topics with her or keeping her running in the background.
+
+### All the buttons look like this:
+[top](#frequently-asked-questions-faq)
+![MAS with graphical button issues](https://user-images.githubusercontent.com/34464332/37690746-14d901de-2c7b-11e8-9d2b-b6ee4fa5d9be.png)
+
+Your computer may not have the graphical power/drivers to run DirectX or OpenGL. Try updating your graphics drivers. 
+If the problem persists, then:
+1. Add a text file called `environment.txt` in your `ddlc/` directory. 
+2. Write `RENPY_RENDERER="angle"` into that text file.
+3. Launch game.
+
+If the issue still persists:
+* replace `angle` with `gl` and try again.
+* **OR** replace `angle` with `sw` and try again. `sw` uses software rendering and will look terrible and run terribly.
+
+If the issue *still* persists, then your computer cannot run RenPy.
+
 ### My affection isn't going up!
+[top](#frequently-asked-questions-faq)
 
 Almost 100% of the time it's because you have reached the daily limit. The limit is low, so reaching the higher levels of affection requires daily Monika visits.
 If you really think it's a bug, make a new issue and upload your `aff_log.txt`. It's located in your `log/` folder in the DDLC base directory.
 
 ### I want to back-up my persistent!
+[top](#frequently-asked-questions-faq)
 
 Backing up your `persistent` is a simple process and can be done via the following steps:
 
@@ -149,10 +197,12 @@ From here, you'll want to make a copy of the file named `persistent`, and store 
 Be sure to back this up often, as you'll want to have a pretty up-to-date Monika should you need to restore it!
 
 ### I need to restore an older persistent
+[top](#frequently-asked-questions-faq)
 
 Various issues may arise where you need to restore an older save of MAS. Please refer to the previous entry to locate and backup the folder where these files are stored. After doing so, you should see a file named `persistent` as well as 10 files named `persistent##.bak`  To restore to an older save, simply delete the file named `persistent` and rename the most current `persistent##.bak` file **that was created before the problem you are currently experiencing** to `persistent`.  This should take you back to your progress before whatever problem you are having.
 
 ### How do I go from a Steam to a non-Steam build?
+[top](#frequently-asked-questions-faq)
 
 Easy!  Follow these steps with MAS closed:
 * Open Steam
@@ -169,34 +219,54 @@ Alternatively, if you are not comfortable with this, you can just download a fre
 ## Contributing
 
 ### I have an idea on how to improve Monika After Story, where do I suggest it?
+[top](#frequently-asked-questions-faq)
 
 We're always happy to hear new ideas! Suggestions can be made on our issues page. Please preface all suggestions with [Suggestion], or follow [this link](https://github.com/Backdash/MonikaModDev/issues/new?labels=suggestion&body=Your%20suggestion%20goes%20here&title=%5BSuggestion%5D%20-%20) which will automatically populate your suggestion with the appropriate tags.
 
 ### I would like to contribute, but I don't know how to code. Is there any way I can help?
+[top](#frequently-asked-questions-faq)
 
 We are always looking for new dialogue and art. Please see our [Contributing Guide](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidlines) for information on how to submit new dialogue and art to Monika After Story. In this guide you will find tips on writing good dialogue in Monika's style, and learn how to open a "Pull Request" which will allow you to submit new topics for review and inclusion in the game.
 
 ### Where can I find things to help with?
+[top](#frequently-asked-questions-faq)
 
 Our issues page will show a list of technical issues, new features, and requests that are available. Anything with the [Help Wanted](https://github.com/Backdash/MonikaModDev/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) tag is a good place to start if you would like to help add something to the game!
 
 ### I put my Pull Request in the wrong branch and don't want to suffer the wrath of devs! How do I fix it?
+[top](#frequently-asked-questions-faq)
 
 You'll have to change the branch your PR is on. Ideally, you would want to do a git rebase, as shown here:
 ![](https://user-images.githubusercontent.com/38822045/46440684-176b4b80-c732-11e8-98ef-edaad9f28f6c.png)
 You could also make a brand new PR if you want to annoy some devs. Please don't do that. 
 
 ### How can I get in touch with the development staff?
+[top](#frequently-asked-questions-faq)
 
 The easiest way to contact our dev team is through our [Discord channel](https://discord.gg/7P5DnJ4).
+
+### How do I find the spritecode for an expression?
+[top](#frequently-asked-questions-faq)
+
+Because of the large increase in Monika expressions after the 0.8.0 update, a special tool was developed to help contributors preview expressions. This is known as the **Sprite Previewer**.
+
+![Sprite Previewer](https://raw.githubusercontent.com/Monika-After-Story/MonikaModDev/master/docs/spritepreviewer.png)
+
+If the Sprite Code is in red, then the sprite isn't defined yet despite us having the assets to make it. You can still use this sprite in topics, but your pull request will fail travis checks. This is understandable and a dev will add the sprite code to your pull request in this case.
+
+To add the Sprite Previewer to your MAS, copy [this file](https://github.com/Monika-After-Story/MonikaModDev/blob/master/Monika%20After%20Story/game/dev/dev_exp_previewer.rpy) to your `game/` directory.
+
+**NOTE:** This dev file routinely receives updates when we add new sprites. If Monika disappears on a certain sprite code, then you are missing the art for that sprite code. New sprites usually appear in unstable releases first, so try running the Sprite Previewer in an unstable install.
 
 ## General DDLC Modding
 
 ### Is it possible to make my own DDLC mod?
+[top](#frequently-asked-questions-faq)
 
 Yes! DDLC has a vibrant modding community, thanks in part to Team Salvato's very clear [IP Guidelines](http://teamsalvato.com/ip-guidelines/). To get started building your own mod, you can download the [DDLC Mod Template](https://github.com/therationalpi/DDLCModTemplate) and [join in the community on reddit](https://www.reddit.com/r/DDLCMods/).
 
 ### Can I use parts of Monika After Story in my own project?
+[top](#frequently-asked-questions-faq)
 
 In general, we are very open to assets and code from *Monika After Story* being used in other projects. However, there are some restrictions.
 
@@ -230,42 +300,36 @@ Further restrictions are listed below:
 While we are very open to new suggestions, there are a few common suggestions that come up often. These suggestions have all been made previously and will either be implemented in a future release or have been rejected for some reason:
 
 ### Will we ever be able to add our own music to the game?
+[top](#frequently-asked-questions-faq)
 
 Yes, check [this guide](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Music)
 
 ### Why is the text entry feature being removed?
+[top](#frequently-asked-questions-faq)
 
 While we may come back to the concept in the future, the fact is that we weren't happy with the interactivity with the keyword system. While, on the surface, the open text box offered a lot of freedom to the player for talking with Monika, there were too many common entries that would simply dead end. The result was that Monika felt less real, and more like a crappy chatbot. We decided that a system that didn't dead end would be better, even if it didn't have the same surface level impression of agency.
 
 ### Hey, could we make Monika a real chatbot AI?
+[top](#frequently-asked-questions-faq)
 
 While we might come back to the idea in the future, for the moment it doesn't seem feasible to make an AI that can give the sort of detailed philosophical responses that Monika should give. A large part of this is technical limitations in the engine for connecting to outside resources and importing custom libraries.
 
 ### Will you ever add voice acting?
+[top](#frequently-asked-questions-faq)
 
 There are currently no plans to add voice acting to *Monika After Story*, for a few reasons. Some of these reasons include the large number of lines to be voiced, the time this would add to including new content, and the large increase in file size for the download.
 
 That said, we will likely add support for third-party voice packs when full submod functionality is added in a later release.
 
 ### What about translations to other languages?
+[top](#frequently-asked-questions-faq)
 
-We would very much like to add translations to *Monika After Story* in the future. For the moment, we are waiting for the addition of language support in an upcoming *Doki Doki Literature Club* update, which is what we will use for our translations.
+We are open to others translating *Monika After STory.* However, all translations are considered **unofficial.** There are no plans for official translations of *Moniak After Story.*
 
 ### Will Monika ever be animated?
+[top](#frequently-asked-questions-faq)
 
 We do not currently plan to include animations in *Monika After Story*. The game engine does not have very good support for animated sprites, and it also does not have licensing for the most popular 2D animation engine: Live 2D.
-
-### How do I find the spritecode for an expression?
-
-Because of the large increase in Monika expressions after the 0.8.0 update, a special tool was developed to help contributors preview expressions. This is known as the **Sprite Previewer**.
-
-![Sprite Previewer](https://raw.githubusercontent.com/Monika-After-Story/MonikaModDev/master/docs/spritepreviewer.png)
-
-If the Sprite Code is in red, then the sprite isn't defined yet despite us having the assets to make it. You can still use this sprite in topics, but your pull request will fail travis checks. This is understandable and a dev will add the sprite code to your pull request in this case.
-
-To add the Sprite Previewer to your MAS, copy [this file](https://github.com/Monika-After-Story/MonikaModDev/blob/master/Monika%20After%20Story/game/dev/dev_exp_previewer.rpy) to your `game/` directory.
-
-**NOTE:** This dev file routinely receives updates when we add new sprites. If Monika disappears on a certain sprite code, then you are missing the art for that sprite code. New sprites usually appear in unstable releases first, so try running the Sprite Previewer in an unstable install.
 
 ## Other help
 
