@@ -22,6 +22,7 @@
 * [Restoring persistents](#i-need-to-restore-an-older-persistent)
 * [Moving from Steam DDLC to non-steam DDLC](#how-do-i-go-from-a-steam-to-a-non-steam-build)
 * [All of my Repeat Conversations are gone!](#all-of-my-repeat-conversations-are-gone)
+* [Monika keeps trying to show me a poem](#monika-keeps-trying-to-show-me-a-poem)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
