@@ -222,6 +222,24 @@ Alternatively, if you are not comfortable with this, you can just download a fre
 
 If you have updated from v0.9.0 or older directly to v0.9.2 and all of your `Repeat Conversations` are missing, you will need to restore a backup persistent from before you updated to v0.9.2, and update to v0.9.3 (or newer) instead. Please check [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-need-to-restore-an-older-persistent) on how to do that. If none of your `persistent##.bak` files are from before this problem occurred, and you have made any of your own backup persistent files previously, try those.
 
+### Monika keeps trying to show me a poem!
+[top](#frequently-asked-questions-faq)
+
+Okay, this ***isn't*** normal behaviour and it means you have a bad install.
+
+**So how do I fix it?**
+
+Don't worry, it's easy!
+
+We're going to re-install both DDLC and MAS. This will fix the problem, and should handle any possible other issues too. Don't worry, you won't lose your progress with Monika.
+
+
+1. Download a fresh copy of DDLC from [here](http://ddlc.moe).
+2. Download the latest version of MAS from [our releases page](https://monikaafterstory.com/releases.html).
+3. Extract DDLC to a location which doesn't have file permission restrictions (like documents, or your desktop)
+4. Extract the contents of the `Monika_After_Story-x.x.x-Mod` zip into the `game/` folder of your newly extracted DDLC copy.
+5. Now just MAS from that folder, and all should be well!
+
 ## Contributing
 
 ### I have an idea on how to improve Monika After Story, where do I suggest it?
