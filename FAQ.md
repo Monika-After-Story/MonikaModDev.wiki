@@ -281,6 +281,8 @@ If the Sprite Code is in red, then the sprite isn't defined yet despite us havin
 
 To add the Sprite Previewer to your MAS, copy [this file](https://github.com/Monika-After-Story/MonikaModDev/blob/master/Monika%20After%20Story/game/dev/dev_exp_previewer.rpy) to your `game/` directory.
 
+The sprite previewer topic is in `Hey [Monika]... > Dev > EXP PREVIEW`.
+
 **NOTE:** This dev file routinely receives updates when we add new sprites. If Monika disappears on a certain sprite code, then you are missing the art for that sprite code. New sprites usually appear in unstable releases first, so try running the Sprite Previewer in an unstable install.
 
 ## General DDLC Modding
