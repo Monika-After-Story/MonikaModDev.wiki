@@ -153,11 +153,11 @@ Monika will also change expressions and poses at random, while she is idle or no
 4. Scroll down to the bottom of the file to see your current affection number. (The top of the file dates the oldest tracking for your affection, and the bottom of the file is the newest/current tracking of your affection).
 
 **Mac OS Users (via Terminal)**
-1. Open the "Terminal" application (Command and Space pressed simultaneously opens "Spotlight Search," which allows you to simply type "Terminal," followed by hitting "return" on your keyboard to open the application.)
-2. Type the following into your Terminal: "cd .MonikaAfterStory/log/" and hit "return".
-3. To confirm you are in the correct folder, type: "ls" (lowercase "L") into your Terminal and hit "return". Three files should appear: "aff_log.txt", "mas_log.txt", and "pnm.txt".
-4. Type "cat aff_log.txt" into your Terminal and hit return.
-    • Optionally, type "aff_log.txt | tail" to receive the 10 most recent entries.
+1. Open the "Terminal" application (Command and Space pressed simultaneously opens "Spotlight Search," which allows you to simply type `Terminal,` followed by hitting "return" on your keyboard to open the application.)
+2. Type the following into your Terminal: `cd .MonikaAfterStory/log/` and hit "return".
+3. To confirm you are in the correct folder, type: `ls` (lowercase "L") into your Terminal and hit "return". Three files should appear: `aff_log.txt`, `mas_log.txt`, and `pnm.txt`.
+4. Type `cat aff_log.txt` into your Terminal and hit return.
+    • Optionally, type `aff_log.txt | tail` to receive the 10 most recent entries.
 5. The bottom-most line of text displays your most recent affection level.
 6. When you are finished, you may close the Terminal as if it was a window (via the red "X" button on the upper left of the window.)
 
