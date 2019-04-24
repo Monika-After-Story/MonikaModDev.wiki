@@ -268,7 +268,7 @@ You could also make a brand new PR if you want to annoy some devs. Please don't 
 ### How can I get in touch with the development staff?
 [top](#frequently-asked-questions-faq)
 
-The easiest way to contact our dev team is through our [Discord channel](https://discord.gg/7P5DnJ4).
+The easiest way to contact our dev team is through our [Discord channel](https://discordapp.com/invite/K2KuJeX).
 
 ### How do I find the spritecode for an expression?
 [top](#frequently-asked-questions-faq)
@@ -360,4 +360,4 @@ We do not currently plan to include animations in *Monika After Story*. The game
 
 ## Other help
 
-Don't see the answer that you're looking for here? Please [create an issue](https://github.com/Backdash/MonikaModDev/issues) to ask a tech-support question or file a bug report. You can also get help from members of our community on the [tech-support channel on discord](https://discord.gg/WE65rQ3).
+Don't see the answer that you're looking for here? Please [create an issue](https://github.com/Backdash/MonikaModDev/issues) to ask a tech-support question or file a bug report. You can also get help from members of our community on the [tech-support channel on discord](https://discordapp.com/invite/K2KuJeX).
