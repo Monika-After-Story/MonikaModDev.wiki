@@ -311,3 +311,32 @@ These properties are for Selectable objects (`select_info`)
 All sprite JSONs should be added to `game/mod_assets/monika/j/`. When MAS is launched, the `log/spj.txt` file will contain messages regarding the sprites, including warnings and errors encountered during parsing. Errors mean the sprite was **not** loaded. Warnings mean the sprite was loaded, but may have issues later on.
 
 Art files should go in the respective folders `game/mod_assets/monika/*/`, `game/mod_assets/thumbs/`. The `spj.txt` log file will contain warnings if the appropriate sprites are not found or not loadable.
+
+# Prog points
+
+JSON sprites can still be given prog points, however these are determined programmatically. Prog points should exist at init level -2 in the `mas_sprites` store with the following name format:
+* ACS:
+    * `_acs_name_entry`
+    * `_acs_name_exit`
+* HAIR:
+    * `_hair_name_entry`
+    * `_hair_name_exit`
+* CLOTHES:
+    * `_clothes_name_entry`
+    * `_clothes_name_exit`
+
+`Name` in the above formats are replaced with the `name` property from the JSON.
+
+Prog points are checked for existence and callability on startup, and logged in `log/spj.txt` regardless of `dryrun` status. Prog points can also be checked using a dev topic located in `dev/dev_sprites`. This tool is recommended for testing prog points as it catches exceptions and prevents crashes.
+
+# Gift reactions
+
+If `giftname` is filled out, the sprite is added to the reactions framework. This attempts to use explicit labels before falling back to generic ones. Reaction labels should have the following names:
+* ACS : `mas_reaction_gift_acs_name`
+* HAIR: `mas_reaction_gift_hair_name`
+* CLOTHES: `mas_reaction_gift_clothes_name`
+where `name` is replaced with the `name` property from JSON.
+
+The generic reaction label is `mas_reaction_gift_generic_sprite_json`. 
+
+All reaction labels **must** start with a call to `mas_getSpriteObjInfo` and end in a call to `mas_finishSpriteObjInfo` prior to the file deletion function call. See the generic reaction label for an example. See the appropriate functions in `zz_reactions` for more info.
