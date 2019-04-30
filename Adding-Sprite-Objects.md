@@ -305,3 +305,9 @@ These properties are for Selectable objects (`select_info`)
     * Expression is **not** adjustable per line. In general, `1eua` is used.
     * When the sprite has been "selected", Monika changes to wear the sprite.
     * Default: `None`
+
+# File locations
+
+All sprite JSONs should be added to `game/mod_assets/monika/j/`. When MAS is launched, the `log/spj.txt` file will contain messages regarding the sprites, including warnings and errors encountered during parsing. Errors mean the sprite was **not** loaded. Warnings mean the sprite was loaded, but may have issues later on.
+
+Art files should go in the respective folders `game/mod_assets/monika/*/`, `game/mod_assets/thumbs/`. The `spj.txt` log file will contain warnings if the appropriate sprites are not found or not loadable.
