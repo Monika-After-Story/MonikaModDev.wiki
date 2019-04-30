@@ -1,0 +1,307 @@
+Version 0.9.4 introduced adding sprites via JSON files.
+
+
+# The Formats
+
+## ACS
+```json
+{
+    "type": 0,
+    "name": "id-of-sprite",
+    "img_sit": "base_filename_without_extension",
+    "pose_map": {
+        "default": "0",
+        "l_default": "5",
+        "use_reg_for_l": false,
+        "p1": "1",
+        "p2": "2",
+        "p3": "3",
+        "p4": "4",
+        "p5": "5",
+        "p6": "6"
+    },
+    "stay_on_start": true,
+    "ex_props": {
+        "propname": "propvalue"
+    },
+    "select_info": {
+        "display_name": "User Friendly Name",
+        "thumb": "thumbnail_filename_without_extension",
+        "group": "id-of-selection-group",
+        "visible_when_locked": false,
+        "hover_dlg": [
+            "list of dialogue to show when hovered"
+        ],
+        "select_dlg": [
+            "list of dialogue to show when selected"
+        ],
+    },
+    "giftname": "gift_filename_without_extension",
+    "dryrun": false,
+    "rec_layer": 3,
+    "priority": 10,
+    "acs_type": "accessory-type",
+    "mux_type": [
+        "list-of-mutually-exclusive-types"
+    ]
+}
+```
+
+## Hair
+```json
+{
+    "type": 1,
+    "name": "id-of-sprite",
+    "img_sit": "base_filename_without_extension",
+    "pose_map": {
+        "default": true,
+        "l_default": false,
+        "use_reg_for_l": false,
+        "p1": true,
+        "p2": false,
+        "p3": true,
+        "p4": false,
+        "p5": true,
+        "p6": false
+    },
+    "stay_on_start": true,
+    "ex_props": {
+        "propname": "propvalue"
+    },
+    "select_info": {
+        "display_name": "User Friendly Name",
+        "thumb": "thumbnail_filename_without_extension",
+        "group": "id-of-selection-group",
+        "visible_when_locked": true,
+        "hover_dlg": [
+            "list of dialogue to show when hovered"
+        ],
+        "select_dlg": [
+            "list of dialogue to show when selected"
+        ],
+    },
+    "giftname": "gift_filename_without_extension",
+    "dryrun": false,
+    "fallback": false
+}
+```
+
+# Clothes
+```json
+{
+    "type": 2,
+    "name": "id-of-sprite",
+    "img_sit": "base_filename_without_extension",
+    "pose_map": {
+        "default": "steepling",
+        "l_default": "lean|def",
+        "use_reg_for_l": true,
+        "p1": "steepling",
+        "p2": "crossed",
+        "p3": "restleftpointright",
+        "p4": "pointright",
+        "p5": "steepling",
+        "p6": "down"
+    },
+    "stay_on_start": true,
+    "ex_props": {
+        "propname": "propvalue"
+    },
+    "select_info": {
+        "display_name": "User Friendly Name",
+        "thumb": "thumbnail_filename_without_extension",
+        "group": "id-of-selection-group",
+        "visible_when_locked": true,
+        "hover_dlg": [
+            "list of dialogue to show when hovered"
+        ],
+        "select_dlg": [
+            "list of dialogue to show when selected"
+        ],
+    },
+    "giftname": "gift_filename_without_extension",
+    "dryrun": false,
+    "fallback": true,
+    "hair_map": {
+        "all": "def",
+        "bun": "def"
+    }
+}
+```
+
+## Object Explanation:
+
+### Shared name/value pairs:
+These properties are for all sprite objects
+
+* `type`: (`int`) type of this sprite
+    * **required**
+    * Must be one of the following values:
+        * 0 - ACS
+        * 1 - Hair
+        * 2 - Clothes
+* `name`: (`string`) name of this sprite
+    * **required**
+    * **must be unique to sprite type**
+    * This is used as an identifier for this sprite.
+* `img_sit`: (`string`) filename for this sprite's sitting position
+    * **required**
+    * Do **not** include filename extension.
+    * Do **not** include file path.
+* `pose_map`: (`object`) [PoseMap object](#posemap-object)
+    * **required**
+    * usage varies depending on sprite type. See [here](#posemap-object) for more info.
+* `stay_on_start`: (`boolean`) determines if Monika should continue wearing the sprite object on a restart
+    * _optional_
+    * True allows Monika to continue wearing the sprite upon a restart. False will remove the sprite upon quitting.
+    * Default: `false`
+* `ex_props`: (`object`) dictionary of arbitrary properties
+    * _optional_
+    * Allows for arbitrary properties to be assigned to this sprite object.
+    * This is like giving the sprite object "tags".
+    * **Keys must be strings.**
+    * **Values must be strings/ints/bools**
+    * **NOTE:** Used extended props will be more publicly documented in the future.
+    * Default: `empty object`
+* `select_info`: (`object`) [Selectable object](#selectable-object)
+    * _optional_
+    * Allows the sprite object to be selectable via a selector. See [here](#selectable-object) for more info.
+    * Default: `empty object`
+* `giftname`: (`string`) filename for the sprite's associated gift
+    * _optional_
+    * Providing a giftname enables the sprite to be gifted to Monika.
+    * Do **not** include filename extension.
+    * Do **not** include file path.
+    * **If not provided, the sprite cannot be unlocked via gifting, and therefore not unlockable via the standard system.**    Sprites can stil be unlocked programmatically.
+    * Default: `None`
+* `dryrun`: (`any`) Meta key that enables dryrun mode
+    * _optional_
+    * If provided, the sprite object will **not** be formally added to the database, but will be checked for errors/warnings. (aka a "dry run")
+    * Value does not matter.
+
+### ACS specific
+These properites are for only ACS sprites
+
+* `rec_layer`: (`int`) recommended layer for this ACS
+    * _optional_
+    * Must be one of the following values:
+        * 0 - before body (`PRE_ACS`)
+        * 1 - between facial expressions and arms (`MID_ACS`)
+        * 2 - after arms (`PST_ACS`)
+        * 3 - between back hair and body (`BBH_ACS`)
+        * 4 - between body and front hair (`BFH_ACS`)
+        * 5 - between front hair and facial expressions (`AFH_ACS`)
+    * Default: `2` (`PST_ACS`)
+* `priority`: (`int`) render priority
+    * _optional_
+    * lower is rendered first
+    * Default: `10`
+* `acs_type`: (`string`) type of this ACS
+    * _optional_
+    * This is used with `mux_type` to automatically determine what ACS to remove when trying to wear this ACS.
+    * Generally, this should be used if you anticipate multiple versions of a similar ACS (ribbons, mugs).
+    * If you need something akin to "tags", use `ex_props` instead.
+    * Default: `None`
+* `mux_type`: (`list of strings`) list of ACS types that this ACS conflicts with
+    * _optional_
+    * This is used with `acs_type` to automatically determine what ACS to remove when trying to wear this ACS.
+    * ACS with types listed here will be **removed** when trying to wear this ACS.
+    * Default: `None`
+
+### Hair specific
+These properties are only for Hair sprites
+
+* `fallback`: (`boolean`) determines if the `pose_map` for this sprite is a fallback-based one or not
+    * _optional_
+    * True means the `pose_map` is in [fallback mode](#posemap-object). False means the `pose_map` is in normal mode.
+    * See the fallback section [here](#posemap-object) for more info.
+    * Default: `false`
+
+### Clothes specific
+These properties are only for Clothes sprites
+
+* `fallback`: (`boolean`) Same as `fallback` in [Hair sprites](#hair-specific)
+    * Same as `fallback` in [Hair sprites](#hair-specific)
+* `hair_map`: (`object`) dictionary mapping hairstyles to other hairstyles 
+    * _optional_
+    * Allows for overriding hairstyles with other hairstyles when wearing these Clothes.
+    * **Keys must be strings.** Keys should be IDs of hair sprites (Except `all`)
+    * **Values must be strings.** Values should be IDs of hair sprites.
+    * Using key **all** will establish a default hairstyle override. If this is not explicitly set, this will be set to `def` (the default ponytail hairstyle)
+    * **NOTE:** Dry running will **not** catch keys/values that **do not exist.** Instead, warnings are logged and properties altered to prevent crashes.
+    
+### PoseMap object
+These properties are for PoseMap objects
+
+* `default`: (`boolean | string`) value to use as default for all non-leaning poses
+    * _optional_
+    * Default: `None`
+* `l_default`: (`boolean | string`) value to use as default for all leaning poses
+    * _optional_
+    * Default: `None`
+* `use_reg_for_l`: (`boolean`) determines of the leaning defaults should use regular defaults instead
+    * _optional_
+    * True will use `default` instead of `l_default` in the appropriate situations. False will treat the two values separately.
+    * Default: `False`
+* `p1`: (`boolean | string`) value to use for pose 1 
+    * _optional_
+    * This is the "steepling" pose.
+    * Default: `None`
+* `p2`: (`boolean | string`) value to use for pose 2
+    * _optional_
+    * This is the "crossed" pose.
+    * Default: `None`
+* `p3`: (`boolean | string`) value to use for pose 3
+    * _optional_
+    * This is the "restleftpointright" pose.
+    * Default: `None`
+* `p4`: (`boolean | string`) value to use for pose 4
+    * _optional_
+    * This is the "pointright" pose.
+    * Default: `None`
+* `p5`: (`boolean | string`) value to use for pose 5
+    * _optional_
+    * This is the "lean|def" pose.
+    * Default: `None`
+* `p6`: (`boolean | string`) value to use for pose 6
+    * _optional_
+    * This is the "down" pose.
+    * Default: `None`
+
+Many of the values (except for `use_reg_for_l`) are different for each sprite type:
+* For ACS, values should be strings denoting the "code" to use when finding the appropraite file. This is inserted into the filename search at "code": `acs-mug-code.png`
+* For Hair:
+    * if `fallback` is True, values should be strings, denoting the pose to use instead of the selected pose.
+    * else `fallback is False, values should be booleans, denoting if a pose is enabled (True) or disabled (False) for this hair sprite. Disabled poses will default to the "steepling" pose.
+* For Clothes:
+    * Same rules as for Hair.
+
+### Selectable object
+These properties are for Selectable objects (`select_info`)
+
+* `display_name`: (`string`) User friendly name of this sprite
+    * **required**
+    * This is shown to the user via the selector menus.
+* `thumb`: (`string`) filename of thi sprite's thumbnail
+    * **required**
+    * This is shown to the user as the thumbnail in selector menus.
+* `group`: (`string`) ID of the group this selectable should be associated with
+    * **required**
+    * Used to group selectables so related sprites can be selected with the appropriate selector menu.
+* `visible_when_locked`: (`boolean`) determins if the sprite should be visible in the selector menu even when locked
+    * _optional_
+    * True will allow the sprite to appear in the selector menu when its locked. False will only allow this to appear when it is unlocked.
+    * Default: `True`
+* `hover_dlg`: (`list of strings`) list of lines Monika should say when the mouse hovers over this sprite
+    * _optional_
+    * Each string is treated as a separate message, picked randomly.
+    * There is support for substitutions (aka using square brackets), but its limited to global variables.
+    * Expression is **not** adjustable per line. In general, `1eua` is used.
+    * Default: `None`
+* `select_dlg`: (`list of strings`) list of lines Monika should say when this sprite has been selected
+    * _optional_
+    * Each string is treated as a separate message, picked randomly.
+    * There is support for substitutions (aka using square brackets), but its limited to global variables.
+    * Expression is **not** adjustable per line. In general, `1eua` is used.
+    * When the sprite has been "selected", Monika changes to wear the sprite.
+    * Default: `None`
