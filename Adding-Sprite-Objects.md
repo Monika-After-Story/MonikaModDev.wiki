@@ -80,7 +80,7 @@ Version 0.9.4 introduced adding sprites via JSON files.
             "list of dialogue to show when selected"
         ],
     },
-    "giftname": "gift_filename_without_extension",
+    "unlock": true,
     "dryrun": false,
     "fallback": false
 }
@@ -167,14 +167,6 @@ These properties are for all sprite objects
     * _optional_
     * Allows the sprite object to be selectable via a selector. See [here](#selectable-object) for more info.
     * Default: `empty object`
-* `giftname`: (`string`) filename for the sprite's associated gift
-    * _optional_
-    * Providing a giftname enables the sprite to be gifted to Monika.
-    * Do **not** include filename extension.
-    * Do **not** include file path.
-    * **If not provided, the sprite cannot be unlocked via gifting, and therefore not unlockable via the standard system.**    Sprites can stil be unlocked programmatically.
-    * **NOTE:** If the sprite is a hair sprite, then the value of `giftname` **does not matter.** The presence of this item will auto-unlock the hair sprite, while its absence will not.
-    * Default: `None`
 * `dryrun`: (`any`) Meta key that enables dryrun mode
     * _optional_
     * If provided, the sprite object will **not** be formally added to the database, but will be checked for errors/warnings. (aka a "dry run")
@@ -208,6 +200,13 @@ These properites are for only ACS sprites
     * This is used with `acs_type` to automatically determine what ACS to remove when trying to wear this ACS.
     * ACS with types listed here will be **removed** when trying to wear this ACS.
     * Default: `None`
+* `giftname`: (`string`) filename for the sprite's associated gift
+    * _optional_
+    * Providing a giftname enables the sprite to be gifted to Monika.
+    * Do **not** include filename extension.
+    * Do **not** include file path.
+    * **If not provided, the sprite cannot be unlocked via gifting, and therefore not unlockable via the standard system.**    Sprites can stil be unlocked programmatically.
+    * Default: `None`
 
 ### Hair specific
 These properties are only for Hair sprites
@@ -217,6 +216,11 @@ These properties are only for Hair sprites
     * True means the `pose_map` is in [fallback mode](#posemap-object). False means the `pose_map` is in normal mode.
     * See the fallback section [here](#posemap-object) for more info.
     * Default: `false`
+* `unlock`: (`boolean`) determines if this sprite should be unlocked automatically or not
+    * _optional_
+    * True means the hair sprite is unlocked automatically. False means the hair sprite will not be unlocked automatically.
+    * **If False, the sprite can only be unlocked programmatically.**
+    * Default: `true`
 
 ### Clothes specific
 These properties are only for Clothes sprites
@@ -230,6 +234,8 @@ These properties are only for Clothes sprites
     * **Values must be strings.** Values should be IDs of hair sprites.
     * Using key **all** will establish a default hairstyle override. If this is not explicitly set, this will be set to `def` (the default ponytail hairstyle)
     * **NOTE:** Dry running will **not** catch keys/values that **do not exist.** Instead, warnings are logged and properties altered to prevent crashes.
+* `giftname`: (`string`) Same as `giftname` in [ACS sprites](#acs-specific)
+    * Same as `giftname` in [ACS sprites](#acs-specific)
     
 ### PoseMap object
 These properties are for PoseMap objects
