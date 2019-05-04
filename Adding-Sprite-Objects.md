@@ -173,6 +173,7 @@ These properties are for all sprite objects
     * Do **not** include filename extension.
     * Do **not** include file path.
     * **If not provided, the sprite cannot be unlocked via gifting, and therefore not unlockable via the standard system.**    Sprites can stil be unlocked programmatically.
+    * **NOTE:** If the sprite is a hair sprite, then the value of `giftname` **does not matter.** The presence of this item will auto-unlock the hair sprite, while its absence will not.
     * Default: `None`
 * `dryrun`: (`any`) Meta key that enables dryrun mode
     * _optional_
