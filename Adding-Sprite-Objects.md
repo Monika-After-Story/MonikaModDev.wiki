@@ -347,3 +347,7 @@ where `name` is replaced with the `name` property from JSON.
 The generic reaction label is `mas_reaction_gift_generic_sprite_json`. 
 
 All reaction labels **must** start with a call to `mas_getSpriteObjInfo` and end in a call to `mas_finishSpriteObjInfo` prior to the file deletion function call. See the generic reaction label for an example. See the appropriate functions in `zz_reactions` for more info.
+
+# Installing Sprite Packs
+
+Installing these sprite packs into your mod will be done the same way you installed the mod/manually install updates. The sprite pack zip file will be available alongside our releases [here](https://github.com/Monika-After-Story/MonikaModDev/releases). The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install. This will correctly transfer the sprite pack files into the correct location for use in the mod. Repeat this for each sprite pack you wish to install.
