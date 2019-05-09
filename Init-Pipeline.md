@@ -6,30 +6,31 @@ Python early is even before -999, and happens before `persistent` is loaded.
 In general:
 1. `Event` framework created in early.
 2. Logging can be done after -990.
-3. `persistent`s are backed up at -900.
-4. Data migration can happen at -897.
-5. Data verification occurs at -895.
-6. DelayedActions can be built after -880.
-7. Pre-adding DelayedActions can happen after -880.
-8. DelayedAction creation functions need to be defined before -875
-9. Historical data saving happens at -800.
-10. The lock db can be used after -500.
-11. Docking Station can be used after -45.
-12. Affection's numerical value can be loaded after -10.
-13. Monika images can be built after -5.
-14. Databases are mapped to codes at 4.
-15. All topics are created at 5.
-16. EV functions can be used after 6.
-17. Update migration mapping is setup at 9.
-18. Update scripts run at 10.
-19. Affection functions can be used after 20.
-20. Selectable data is loaded from persistent at 200.
-21. Images are built at 500.
-22. Overlays can be hidden/shown/enabled/disabled after 501.
-23. Piano JSONS are loaded at 800.
-24. DelayedAction runtime map is loaded at 994.
-25. Init-stage DelayedActions are run at 995.
-26. Late update scripts are run at 999.
+3. Data verification functions can be used after -950.
+4. `persistent`s are backed up at -900. `persistent`s are also cleaned of useless data.
+5. Data migration can happen at -897.
+6. Data verification occurs at -895.
+7. DelayedActions can be built after -880.
+8. Pre-adding DelayedActions can happen after -880.
+9. DelayedAction creation functions need to be defined before -875
+10. Historical data saving happens at -800.
+11. The lock db can be used after -500.
+12. Docking Station can be used after -45.
+13. Affection's numerical value can be loaded after -10.
+14. Monika images can be built after -5.
+15. Databases are mapped to codes at 4.
+16. All topics are created at 5.
+17. EV functions can be used after 6.
+18. Update migration mapping is setup at 9.
+19. Update scripts run at 10.
+20. Affection functions can be used after 20.
+21. Selectable data is loaded from persistent at 200.
+22. Images are built at 500.
+23. Overlays can be hidden/shown/enabled/disabled after 501.
+24. Piano JSONS are loaded at 800.
+25. DelayedAction runtime map is loaded at 994.
+26. Init-stage DelayedActions are run at 995.
+27. Late update scripts are run at 999.
 
 
 # QUICKLINKS
@@ -39,6 +40,7 @@ In general:
 * [early](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#early)
 * [-999](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-999)
 * [-990](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-990)
+* [-950](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-950)
 * [-900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-900)
 * [-897](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-897)
 * [-895](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-895)
@@ -163,6 +165,17 @@ Core utility functions are defined here
 * `logrotate` - does a log rotation for a given log
 * `tryparsedt` - attempts to parse a string into a datetime
 * `trywrite` - attempts to write a file
+* `getMASLog` - gets the appropriate log file to use for logging
+
+# -950
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `mas_ev_data_ver` (event-handler)
+Declares all verification functions
+
+### imports
+* `datetime`
+* `store`
 
 # -900
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -212,10 +225,6 @@ Data migration that happens after backup. Data versions should be set
 
 ## `mas_ev_data_ver` (event-handler)
 Verifies persistent event data
-
-### imports
-* `datetime`
-* `store`
 
 # -880
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1298,8 +1307,10 @@ Only going to mention some of the stuff here.
 * `mas_resetIdleMode` - resets idle mode vars
 * `mas_enableTextSpeed` - enables text speed
 * `mas_disableTextSpeed` - disables text speed
-* `mas_restTextSpeed` - enables or disables text speed depending on environment vars
+* `mas_resetTextSpeed` - enables or disables text speed depending on environment vars
 * `mas_isTextSpeedEnabled` - returns True if text speed is enabled, False if not
+* `mas_isGameUnlocked` - checks if given game is unlocked
+* `mas_unlockGame` - unlocks the given game
 
 ## gmr (script-greetings)
 Stuff related to the Listen option in the opendoor greeting
