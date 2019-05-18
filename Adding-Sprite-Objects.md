@@ -2,14 +2,26 @@ Version 0.9.4 introduced adding sprites via JSON files.
 
 # TOC
 1. [Installing Sprite/Art Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#installing-sprite-packs)
-2. [JSON Formats](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#JSON-format)
-3. [File Locations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations)
-4. [Prog Points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#prog-points)
-5. [Gift Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#gift-reactions)
+2. [Creating Sprite/Art Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#creating-sprite-packs)
+3. [JSON Formats](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#JSON-format)
+4. [File Locations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations)
+5. [Prog Points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#prog-points)
+6. [Gift Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#gift-reactions)
 
 # Installing Sprite Packs
 
 Installing these sprite packs into your mod will be done the same way you installed the mod/manually install updates. The sprite pack zip file will be available alongside our releases [here](https://github.com/Monika-After-Story/MonikaModDev/releases). The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install. This will correctly transfer the sprite pack files into the correct location for use in the mod. Repeat this for each sprite pack you wish to install.
+
+# Creating Sprite Packs
+
+Creating sprite packs require only 2 things: Art and JSONs to describe the sprite.
+
+Art should be in the appropriate 1280x850 size (except the thumbnail). See [File Locations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations) for where to put the art.
+
+JSONs should follow the format below. Again, see [File Locations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations) for where to put the JSON.
+
+And don't forget, `log/spj.txt` is your friend.
+
 
 # JSON format
 
