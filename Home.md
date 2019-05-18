@@ -3,6 +3,7 @@
 The wiki contains the following:
 * [Adding Custom Music](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Music)
 * [Adding Custom Songs to Piano](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs)
+* [Adding Sprite Objects](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects)
 * [Code of Conduct](https://github.com/Monika-After-Story/MonikaModDev/wiki/Code-of-Conduct)
 * [Coding Style](https://github.com/Monika-After-Story/MonikaModDev/wiki/Coding-Style)
 * [Contributing Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidelines)
