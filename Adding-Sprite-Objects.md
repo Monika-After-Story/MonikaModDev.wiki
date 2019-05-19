@@ -2,15 +2,20 @@ Version 0.9.4 introduced adding sprites via JSON files.
 
 # TOC
 1. [Installing Sprite/Art Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#installing-sprite-packs)
-2. [Creating Sprite/Art Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#creating-sprite-packs)
-3. [JSON Formats](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#JSON-format)
-4. [File Locations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations)
-5. [Prog Points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#prog-points)
-6. [Gift Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#gift-reactions)
+2. [Using Sprite/Art Packs In-Game](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#using-sprite-packs-in-game)
+3. [Creating Sprite/Art Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#creating-sprite-packs)
+4. [JSON Formats](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#JSON-format)
+5. [File Locations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations)
+6. [Prog Points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#prog-points)
+7. [Gift Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#gift-reactions)
 
 # Installing Sprite Packs
 
 Installing these sprite packs into your mod will be done the same way you installed the mod/manually install updates. The sprite pack zip file will be available alongside our releases [here](https://github.com/Monika-After-Story/MonikaModDev/releases). The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install. This will correctly transfer the sprite pack files into the correct location for use in the mod. Repeat this for each sprite pack you wish to install.
+
+# Using Sprite Packs In Game
+
+Each sprite in a sprite pack has an associated giftname. These can be found in the readme.txt files located in the root directory of the sprite pack zip. Create a gift with that giftname to unlock the sprite. **NOTE: Not every sprite object may be unlocked this way.** 
 
 # Creating Sprite Packs
 
