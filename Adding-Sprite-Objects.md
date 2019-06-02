@@ -366,10 +366,11 @@ Prog points are checked for existence and callability on startup, and logged in 
 # Gift reactions
 
 If `giftname` is filled out, the sprite is added to the reactions framework. This attempts to use explicit labels before falling back to generic ones. Reaction labels should have the following names:
-* ACS : `mas_reaction_gift_acs_name`
-* HAIR: `mas_reaction_gift_hair_name`
-* CLOTHES: `mas_reaction_gift_clothes_name`
-where `name` is replaced with the `name` property from JSON.
+* ACS : `mas_reaction_gift_acs_<name>`
+* HAIR: `mas_reaction_gift_hair_<name>`
+* CLOTHES: `mas_reaction_gift_clothes_<name>`
+
+where `<name>` is replaced with the `name` property from JSON.
 
 The generic reaction label is `mas_reaction_gift_generic_sprite_json`. 
 
