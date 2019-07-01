@@ -22,8 +22,8 @@ Installing these sprite packs into your mod will be done the same way you instal
 2. Does `log/spj.txt` list the sprites you wanted to gift?
     1. **YES** - continue to step 3.
     2. **NO** - verify that you have installed the contents of a spritepack into `game/` correctly and retry **tomorrow**.
-3. Does `log/spj.txt` contain any lines with `ERROR`?
-    1. **YES** - verify that you have installed the contents of a spritepack into `game/` correctly and retry **tomorrow**. If you have already done this, and errors continue to show, go to step 8.
+3. Does `log/spj.txt` contain any lines with `ERROR`? If you have already done this and the sprites still don't appear in the log, go to step 8.
+    1. **YES** - verify that you have installed the contents of a spritepack into `game/` correctly and retry **tomorrow**. If you have already done this and errors continue to show, go to step 8.
     2. **NO** - continue to step 4.
 4. Are you adding a hairstyle spritepack?
     1. **YES** - Hairstyles are not giftable, they should already be unlocked unless the sprite pack creator is using custom code to unlock them. You can find unlocked hairstyles in `Say > Appearance > Can you change your hairstyle`
