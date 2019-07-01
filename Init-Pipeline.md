@@ -10,27 +10,29 @@ In general:
 4. `persistent`s are backed up at -900. `persistent`s are also cleaned of useless data.
 5. Data migration can happen at -897.
 6. Data verification occurs at -895.
-7. DelayedActions can be built after -880.
-8. Pre-adding DelayedActions can happen after -880.
-9. DelayedAction creation functions need to be defined before -875
-10. Historical data saving happens at -800.
-11. The lock db can be used after -500.
-12. Docking Station can be used after -45.
-13. Affection's numerical value can be loaded after -10.
-14. Monika images can be built after -5.
-15. Databases are mapped to codes at 4.
-16. All topics are created at 5.
-17. EV functions can be used after 6.
-18. Update migration mapping is setup at 9.
-19. Update scripts run at 10.
-20. Affection functions can be used after 20.
-21. Selectable data is loaded from persistent at 200.
-22. Images are built at 500.
-23. Overlays can be hidden/shown/enabled/disabled after 501.
-24. Piano JSONS are loaded at 800.
-25. DelayedAction runtime map is loaded at 994.
-26. Init-stage DelayedActions are run at 995.
-27. Late update scripts are run at 999.
+7. Bad update files from a failed update are cleaned at -894.
+8. DelayedActions can be built after -880.
+9. Pre-adding DelayedActions can happen after -880.
+10. DelayedAction creation functions need to be defined before -875
+11. Historical data saving happens at -800.
+12. The lock db can be used after -500.
+13. Docking Station can be used after -45.
+14. Affection's numerical value can be loaded after -10.
+15. Monika images can be built after -5.
+16. Databases are mapped to codes at 4.
+17. All topics are created at 5.
+18. EV functions can be used after 6.
+19. Update migration mapping is setup at 9.
+20. Update scripts run at 10.
+21. Affection functions can be used after 20.
+22. JSON-based sprites are loaded at 190.
+23. Selectable data is loaded from persistent at 200.
+24. Images are built at 500.
+25. Overlays can be hidden/shown/enabled/disabled after 501.
+26. Piano JSONS are loaded at 800.
+27. DelayedAction runtime map is loaded at 994.
+28. Init-stage DelayedActions are run at 995.
+29. Late update scripts are run at 999.
 
 
 # QUICKLINKS
@@ -44,6 +46,7 @@ In general:
 * [-900](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-900)
 * [-897](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-897)
 * [-895](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-895)
+* [-894](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-894)
 * [-880](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-880)
 * [-875](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-875)
 * [-876](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-876)
@@ -58,6 +61,7 @@ In general:
 * [-500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-500)
 * [-100](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-100)
 * [-45](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-45)
+* [-21](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-21)
 * [-20](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-20)
 * [-11](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-11)
 * [-10](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#-10)
@@ -78,6 +82,8 @@ In general:
 * [20](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#20)
 * [100](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#100)
 * [101](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#101)
+* [189](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#189)
+* [190](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#190)
 * [200](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#200)
 * [205](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#205)
 * [500](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#500)
@@ -225,6 +231,12 @@ Data migration that happens after backup. Data versions should be set
 
 ## `mas_ev_data_ver` (event-handler)
 Verifies persistent event data
+
+# -894
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `global` (`updater`)
+cleans bad update files
 
 # -880
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -420,6 +432,18 @@ Initializes utility functions, mainly ones not needed super early
 ## global (splash)
 checks if the DDLC archives are in the game folder.
 
+## `mas_selspr` (`zz_selector`)
+sets up prompt map
+
+### imports
+* `store`
+* `mas_utils`
+
+### functions
+* `get_prompt` - gets prompt for a selector topic via key
+* `in_prompt_map` - checks if a prompt selector exists for a key
+* `set_propmt` - sets prompt for a selector topic via key
+
 # -45
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -449,6 +473,11 @@ Declares selectable classes.
 ## `mas_weather` (`zz_weather`)
 Important weather data + weather programming points
 
+### imports
+* `random`
+* `datetime`
+* `store`
+
 ### constants
 * `WEATHER_MAP` - database of weather objects
 
@@ -456,6 +485,7 @@ Important weather data + weather programming points
 * `loadMWData` - loads weather data from persistent
 * `saveMWData` - saves weather data to persistentnt
 * `unlockedWeathers` - returns number of unlocked weather items
+* `weatherProgress` - changes weather for progressive weather if appropriate
 
 # -11
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -592,9 +622,10 @@ Declares selection screen constants and functions, and the selectable mailbox cl
 * `MB_DISP` - display text mailbox constant
 * `MB_DISP_DEF` - default display text mailbox constant
 * `MB_CONF` - confirm flag enable mailbox constant
-* `SELECT_ACS` - accessory selection type constant
-* `SELECT_HAIR` - hair selection type constant
-* `SELECT_CLOTH` - clothes selection type constant
+* `SELECT_ACS` - accessory selection type constant (pulled from sprite jsons)
+* `SELECT_HAIR` - hair selection type constant (pulled from sprite jsons)
+* `SELECT_CLOTH` - clothes selection type constant (pulled from sprite jsons)
+* `GRP_TOPIC_MAP` - maps selector group with its selector topic and number of items to have before unlocking
 
 ### vars
 * `ACS_SEL_MAP` - accessory selectables map
@@ -610,6 +641,7 @@ Declares selection screen constants and functions, and the selectable mailbox cl
 * `init_selectable_hair` - inits a selectable for hair
 * `save_selectables` - saves selectable data to persistent
 * `load_selectables` - loads selectable data from persistent
+* `get_sel` - gets a selectable for a sprite object
 * `get_sel_acs` - gets the selectable for an accessory
 * `get_sel_clothes` - gets the selectable for clothes
 * `get_sel_hair` - gets the selectable for hair
@@ -619,6 +651,8 @@ Declares selection screen constants and functions, and the selectable mailbox cl
 * `unlock_acs` - unlocks selectable for an accessory
 * `unlock_clothes` - unlocks selectable for clothes
 * `unlock_hair` - unlocks selectable for hair
+* `unlock_selector` - unlocks selector for a group
+* `json_sprite_unlock` - unlocks selectable and selector for a sprite object
 
 ### classes
 * `MASSelectableSpriteMailbox` - mailbox specific to selection screen mechanics
@@ -629,16 +663,27 @@ only one thing. the image existence checker
 ### functions
 * getCharacterImage - retrieves the Displayable of a character + expression
 
+## `mas_windowreacts` (`zz_windowreacts`)
+initial vars and database
+
+### vars
+* `can_show_notifs` - True if we can show notifs, False if we cannot
+
 # -5 
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
-## mas_sprites (sprite-chart)
+## `mas_sprites` (`sprite-chart`)
 Declares all the functions and constants used for DynamicDisplayable creation
 
 ### constants
 **NOTE:** There are lots of constants here. Only including the ones that might need to be changed often.
 * `POSES` - list of non-leaning poses
 * `L_POSES` - list of leaning poses
+* `SP_ACS` - sprite code for ACS (pulled from sprite jsons)
+* `SP_HAIR` - sprite code for HAIR (pulled from sprite jsons)
+* `SP_CLOTHES` - sprite code for CLOTHES (pulled from sprite jsons)
+* `EXPROP_TOPIC_MAP` - maps an exprop to list of related topics
+* `ACSTYPE_TOPIC_MAP` - maps asc type to its selector topic
 
 ### vars
 * `lean_acs_blacklist` - list of accessories that should disable leaning
@@ -650,6 +695,12 @@ Declares all the functions and constants used for DynamicDisplayable creation
 * `init_clothes_` - initializes clothes for later use. **required for all clothes**
 * `tryparsehair` - checks if the given hair string exists
 * `tryparseclothes` - checks if the given clothes string exists
+* `rm_acs` - removes an acs from the map
+* `lock_exprop_topics` - locks topics related to an exprop
+* `lock_acstype_topics` - locks topics related to an acs type
+* `unlock_exprop_topics` - unlocks topics related to an exprop
+* `unlock_acstype_topics` - unlocks topics related to an acs type
+* `get_sprite` - returns sprite object given sprite name and sprite type
 
 # -4
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -807,22 +858,23 @@ Also is where some base keymap stuff is set (not custom keymaps).
 * `pause` - seems to be a variant of pause? unsure of usage
 * `enumerate_steam` - returns installed Steam IDs from a steam install. Untested, unused, probably buggy
 
-## evhand (event-handler)
+## evhand (`event-handler`)
 Event menu constants and key functions. also contains some `Event` databases
 
 ### imports
-* store
-* namedtuple
-* datetime
+* `store`
+* `namedtuple`
+* `datetime`
 
 ### constants
-* LAST_SEEN_DELTA - time delta used for determining if a topic has been seen recently
-* RESTART_BLKLST - list of topics that should **NOT** be pushed to the event stack on a restart if they were interrupted.
+* `LAST_SEEN_DELTA` - time delta used for determining if a topic has been seen recently
+* `RESTART_BLKLST` - list of topics that should **NOT** be pushed to the event stack on a restart if they were interrupted.
+* `IDLE_WHITELIST` - list of labels that are allowed in idle
 
 ### vars
-* event_database - `Event` database of main topics (random + pool)
-* farewell_database - `Event` database of farewells
-* greeting_database - `Event` database of greetings
+* `event_database` - `Event` database of main topics (random + pool)
+* `farewell_database` - `Event` database of farewells
+* `greeting_database` - `Event` database of greetings
 
 ### functions
 * addIfNew - adds items to a list of they are not in there already
@@ -899,6 +951,7 @@ Meant to initalize globals. not really used though.
 * `show_s_light` - True if we show the sayori thunder egg, False if not
 * `text_speed_enabled` - True if text speed is enabled, False if not
 * `in_idle_mode` - True if in idle mode, False if not
+* `late_farewell` - True if a late farewell just happened
 
 ## mas_compliments (script-compliments)
 initializes compliment menu constants, the compliment database, and compliment quips
@@ -1069,15 +1122,17 @@ state vars for button enabling
 * play_enabled - True enables play button, False disables
 * movie_buttons_enabled - True enables play button, False disables (unused)
 
-## mas_hotkeys (zz_hotkeys)
+## `mas_hotkeys` (`zz_hotkeys`)
 state vars for hotkey enabling
 
 ### vars
-* talk_enabled - True enables talk hotkey, False disables
-* music_enabled - True enables music hotkey, False disables
-* play_enabled - True enables play hotkey, False disables
-* mu_stop_enabled - True enables music volume lowering / stopping hotkeys, False disables
-* no_window_hiding - True disables window hiding, False enables
+* `talk_enabled` - True enables talk hotkey, False disables
+* `music_enabled` - True enables music hotkey, False disables
+* `play_enabled` - True enables play hotkey, False disables
+* `derandom_enabled` - True enables derandoming, False disables
+* `bookmark_enabled` - True enables bookmarking, False disables
+* `mu_stop_enabled` - True enables music volume lowering / stopping hotkeys, False disables
+* `no_window_hiding` - True disables window hiding, False enables
 
 ## songs (zz_music_selector)
 sets up music functions and the music menu
@@ -1134,6 +1189,9 @@ Declares displayable for selectables
 
 ### classes
 * `MASSelectableImageButtonDisplayable` - displayable for an image button that is associated with selectable.
+
+### functions
+* `mas_filterUnlockGroup` - unlocks a selector for a group if it passes certain criteria
 
 ## global (`zz_sprite_objects`)
 initializes `MASAccessory`, `MASHair`, and `MASClothes` objects
@@ -1200,6 +1258,10 @@ inits import `Event` related functions
 * `mas_isRstBlk` - checks if the given label is part of the blacklist
 * `mas_cleanJustSeen*` - functions for cleaning an Event list of things that were seen recently
 * `mas_unlockPrompt` - attempts to unlock a Pool Event
+* `mas_findEVL` - gets index of an eventlabel in the event list
+* `mas_inEVL` - checks if an eventlabel is in the event list
+* `mas_rmEVL` - removes an event label from the event list
+* `mas_rmallEVL` - removes all occurrences of an event label from event list
 
 ## global (import_ddlc)
 1 function lol
@@ -1300,7 +1362,7 @@ Only going to mention some of the stuff here.
 * `mas_drawSpaceroomMasks` - draws the approrpriate window masks
 * `show_calendar` - shows the calendar. this is the callback for clicking the calendar button
 * `slow_dismiss` - callback for when Monika talks
-* `is_morning` - checks if it's currently morning
+* `mas_isMorning` - checks if it's currently morning
 * `mas_shouldRain` - checks if it should rain based on current affection
 * `mas_forceRain` - forces rain art, sounds, and locks rain topics
 * `mas_lockHair` - locks hair topics
@@ -1311,6 +1373,8 @@ Only going to mention some of the stuff here.
 * `mas_isTextSpeedEnabled` - returns True if text speed is enabled, False if not
 * `mas_isGameUnlocked` - checks if given game is unlocked
 * `mas_unlockGame` - unlocks the given game
+* `mas_shouldChangeTime` - checks if we should change to day or night
+* `mas_check_player_derand` - checks saved derandom prefs and derandoms those topics
 
 ## gmr (script-greetings)
 Stuff related to the Listen option in the opendoor greeting
@@ -1325,6 +1389,14 @@ Stuff related to the opendoor greeting
 ### constants
 * `MAX_DOOR` - I dont remember what this is for
 * `chance` - 1 out of x chance this greeting will appear
+
+## global (`script-topics`)
+bookmark and derandom functions
+
+### functions
+* `mas_derandom_topic` - derandoms a topic
+* `mas_bookmark_topic` - bookmarks a topic
+* `mas_hasBookmarks` - checks if we have bookmarked topics
 
 ## global (shake)
 We dont use this
@@ -1457,6 +1529,44 @@ Public versions of some key reaction functions
 ### functions
 * `addReaction` - adds file reactions
 * `mas_checkReactions` - checks file reactions
+* `mas_getSpriteObjInfo` - gets sprite info from sprite reactions list
+* `mas_finishSpriteObjInfo` - cleanup actions for sprite reactions
+
+## `global` (`zz_weather`)
+functions for rolling weather chances
+
+### functions
+* `shouldRainToday` - checks if it should rain today
+
+## `global` (`zz_windowreacts`)
+checks for window reactability
+
+### imports
+* `os`
+* `sys` - windows only
+* `win32gui` - windows only
+* `win32api` - windows only
+* `balloontip` - nix only
+
+### vars
+* `win_notif_quips` - notification quips for windows
+* `other_notif_quips` - notification quips for nix
+
+### functions
+* `mas_canCheckActiveWindow` - checks if we can check the active window
+* `mas_getActiveWindow` - gets the active window name
+* `mas_isFocused` - checks if MAS is currently focused
+* `mas_isInActiveWindow` - checks if keywords are in the active window name
+* `mas_clearNotifs` - clears notifications that we generated
+* `mas_checkforWindowReacts` - checks if a windowreaction should occur and queues it
+* `mas_resetWindowReacts` - unlocks window reactions in window react db
+* `mas_updateFilterDict` - updates filter dict
+* `mas_addBlacklistReact` 
+* `mas_removeBlacklistReact`
+* `mas_notifsEnabledforGroup` - checks if notifications are enabled for a group
+* `mas_unlockFailedWRS` - unlocks a window react if it failed to be shown
+* `mas_tryShowNotificationOSX` - trys to show a notification on mac
+* `mas_tryShowNotificationLinux` - trys to show a notification on linux
 
 # 1
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
@@ -1512,13 +1622,23 @@ makes the `mas_randchat` store globally available
 ## `global` (`event-handler`)
 Maps event databases to codes
 
+## `mas_gtod` (`script-grammar`)
+grammar tip helper functions
+
+### imports
+* `datetime`
+* `evhand`
+
+### functions
+* `has_day_past_tip` - checks if a tip has been seen and a day has past
+
 ## global (script-holidays)
 Poems are defined here
 
 ## `global` (`script-islands-event`)
 adjust islands flag if needed
 
-## mas_ptod (script-python)
+## `mas_ptod` (`script-python`)
 declares helper functions for python tips
 
 ### imports
@@ -1555,6 +1675,7 @@ Creates all event database, also key functions
 * `mas_getEVCL` - only for calendar use.
 * `mas_hideEVL` - hides an event, using a code to determine database
 * `mas_showEVL` - shows an event, using a code to determine database
+* `mas_stripEVL` - strips conditional and action from an event, also removes from event list
 * `mas_lockEVL` - locks an event, using a code to determine database
 * `mas_unlockEVL` - unlocks an event, using a code to determine database`
 
@@ -1641,6 +1762,31 @@ Also initializes the variying talk / play menu quips
 * `runAffPPs` - runs the affection state programming points
 * `runAffGPPs` - runs the affection state group programming points
 
+# 21
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `mas_sprites_json` (`zz_spritejsons`)
+Initializes key sprite json related constants
+
+### imports
+* `json` 
+* `store`
+* `mas_utils`
+
+### constants
+* `SP_ACS` - sprite type for ACS
+* `SP_HAIR` - sprite type for hair
+* `SP_CLOTHES` - sprite type for clothes
+* `SP_CONSTS` - tuple of all spriet types
+* `SP_STR` - sprite type to string name mapping (for debug use)
+* `SP_UF_STR` - sprite type user friendly string name mapping
+* `SP_PP` - sprite type to prog point format
+* `SP_RL` - sprite type to reaction label format
+
+### vars
+* `giftname_map` - maps giftnames to sprite type and name
+* `namegift_map` - maps sprite type and name to giftname
+
 # 20
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
 
@@ -1704,6 +1850,22 @@ declars a function for adjusting the conditional of the start date `Event`
 
 ## `global` (`script-holidays`)
 sets up holiday related start up stuff
+
+# 189
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `mas_sprites_json` (`zz_spritejsons`)
+json parsing functions
+
+### imports
+* `mas_sprites` as `sms`
+* `mas_selspr` as `sml`
+
+# 190
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
+
+## `mas_sprites_json` (`zz_spritejsons`)
+Checks for JSON sprites and adds them
 
 # 200
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Init-Pipeline#quicklinks)
