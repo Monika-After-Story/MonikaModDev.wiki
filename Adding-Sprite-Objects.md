@@ -15,26 +15,29 @@ Version 0.9.4 introduced adding sprites via JSON files.
 Installing these sprite packs into your mod will be done the same way you installed the mod/manually install updates. The sprite pack zip file will be available alongside our releases [here](https://github.com/Monika-After-Story/MonikaModDev/releases). The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install. This will correctly transfer the sprite pack files into the correct location for use in the mod. Repeat this for each sprite pack you wish to install.
 
 ## Troubleshooting Installation
-
-1. Are you adding a hairstyle spritepack?
-    1. **YES** - Hairstyles are not giftable, they should already be unlocked unless the sprite pack creator is using custom code to unlock them. You can find unlocked hairstyles in `Say > Appearance > Can you change your hairstyle`
+ 
+1. Did you copy the `mod_assets` folder of the spritepack you wanted to install into `game/`? Aka, there should **not** be a folder like `author-spritepackname` in `game/` nor `mod_assets/`.
+    1. **YES** - delete the `author-spritepackname` folder in your `game/` or `mod_assets/` and copy the `mod_assets` folder from the spritepack into your `game/` and retry gifting **tomorrow**.
     2. **NO** - continue to step 2.
-2. Did you try gifting the sprites before installing the spritepack?
-    1. **YES** - if a gift does not match a planned gift or spritepack gift, then it is considered generic. Generic gifts are limited to once per day per filename, so you will have to retry gifting **tomorrow**.
-    2. **NO** - continue to step 3.
-3. Does your gift end in `.gift`?
-    1. **YES** - continue to step 4.
-    2. **NO** - rename the gift so it ends in `.gift` and retry gifting.
-4. Does your computer hide file extensions?
-    1. **YES** - show file extensions, verify the gift actually ends in `.gift`, and retry gifting
-    2. **NO** - continue to step 5.
-5. Does `log/spj.txt` list the sprites you wanted to gift?
-    1. **YES** - continue to step 6.
+2. Does `log/spj.txt` list the sprites you wanted to gift?
+    1. **YES** - continue to step 3.
     2. **NO** - verify that you have installed the contents of a spritepack into `game/` correctly and retry **tomorrow**.
-6. Does `log/spj.txt` contain any lines with `ERROR`?
-    1. **YES** - verify that you have installed the contents of a spritepack into `game/` correctly and retry **tomorrow**. If you have already done this, and errors continue to show, continue to step 7.
-    2. **NO** - continue to step 7.
-7. Make an issue and include the following:
+3. Does `log/spj.txt` contain any lines with `ERROR`?
+    1. **YES** - verify that you have installed the contents of a spritepack into `game/` correctly and retry **tomorrow**. If you have already done this, and errors continue to show, go to step 8.
+    2. **NO** - continue to step 4.
+4. Are you adding a hairstyle spritepack?
+    1. **YES** - Hairstyles are not giftable, they should already be unlocked unless the sprite pack creator is using custom code to unlock them. You can find unlocked hairstyles in `Say > Appearance > Can you change your hairstyle`
+    2. **NO** - continue to step 5.
+5. Did you try gifting the sprites before installing the spritepack?
+    1. **YES** - if a gift does not match a planned gift or spritepack gift, then it is considered generic. Generic gifts are limited to once per day per filename, so you will have to retry gifting **tomorrow**.
+    2. **NO** - continue to step 6.
+6. Does your gift end in `.gift`?
+    1. **YES** - continue to step 7.
+    2. **NO** - rename the gift so it ends in `.gift` and retry gifting.
+7. Does your computer hide file extensions?
+    1. **YES** - show file extensions, verify the gift actually ends in `.gift`, and retry gifting
+    2. **NO** - continue to step 8.
+8. Make an issue and include the following:
     * name of the spritepack you are trying to install
     * name of the gift you are trying to gift
     * `log/spj.txt` 
