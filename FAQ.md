@@ -251,7 +251,7 @@ We're going to re-install both DDLC and MAS. This will fix the problem, and shou
 
 Gift files must end in a `.gift` extension. The actual contents do not matter, only the filename does. Your OS might hide file extensions, in which case you will need to show file extensions in your file explorer to be able to change the extension.
 
-For JSON-based sprites, see [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects/_edit#troubleshooting-installation).
+For JSON-based sprites, see [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#troubleshooting-installation).
 
 ## Contributing
 
