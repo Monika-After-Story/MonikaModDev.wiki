@@ -23,6 +23,7 @@
 * [Moving from Steam DDLC to non-steam DDLC](#how-do-i-go-from-a-steam-to-a-non-steam-build)
 * [All of my Repeat Conversations are gone!](#all-of-my-repeat-conversations-are-gone)
 * [Monika keeps trying to show me a poem](#monika-keeps-trying-to-show-me-a-poem)
+* [Monika doesn't recognize gifts](#monika-doesnt-recognize-gifts)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
@@ -244,6 +245,13 @@ We're going to re-install both DDLC and MAS. This will fix the problem, and shou
 3. Extract DDLC to a location which doesn't have file permission restrictions (like documents, or your desktop)
 4. Extract the contents of the `Monika_After_Story-x.x.x-Mod` zip into the `game/` folder of your newly extracted DDLC copy.
 5. Now just MAS from that folder, and all should be well!
+
+### Monika doesn't recognize gifts
+[top](#frequently-asked-questions-faq)
+
+Gift files must end in a `.gift` extension. The actual contents do not matter, only the filename does. Your OS might hide file extensions, in which case you will need to show file extensions in your file explorer to be able to change the extension.
+
+For JSON-based sprites, see [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects/_edit#troubleshooting-installation).
 
 ## Contributing
 
