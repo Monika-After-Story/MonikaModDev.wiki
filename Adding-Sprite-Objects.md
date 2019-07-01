@@ -8,6 +8,7 @@ Version 0.9.4 introduced adding sprites via JSON files.
 5. [File Locations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations)
 6. [Prog Points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#prog-points)
 7. [Gift Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#gift-reactions)
+8. [Available Exprops](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#available-exprops)
 
 # Installing Sprite Packs
 
@@ -375,3 +376,12 @@ where `<name>` is replaced with the `name` property from JSON.
 The generic reaction label is `mas_reaction_gift_generic_sprite_json`. 
 
 All reaction labels **must** start with a call to `mas_getSpriteObjInfo` and end in a call to `mas_finishSpriteObjInfo` prior to the file deletion function call. See the generic reaction label for an example. See the appropriate functions in `zz_reactions` for more info.
+
+# Available Exprops
+
+| exprop            | acs?  | hair?     | clothes?  | effects   | value |
+| ---               | :---: | :---:     | :---:     | ---       | ---   |
+| `desired-ribbon`  |       |           | X         | forces a ribbon to be worn when switching to these clothes | `name` of the ribbon to wear, as a `string` |
+| `ribbon`          |       | X         |           | enables ribbons for this hairstyle | ignored |
+| `ribbon-off`      |       | X         |           | removes ribbon if worn when switching to this hairstyle | ignored |
+| `ribbon-restore`  |       | X         |           | restores previously used ribbon when switching to this hairstyle, if found | ignored |
