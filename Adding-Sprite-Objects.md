@@ -217,7 +217,7 @@ These properties are for all sprite objects
     * This is like giving the sprite object "tags".
     * **Keys must be strings.**
     * **Values must be strings/ints/bools**
-    * **NOTE:** Used extended props will be more publicly documented in the future.
+    * [Available ex props](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#available-exprops)
     * Default: `empty object`
 * `select_info`: (`object`) [Selectable object](#selectable-object)
     * _optional_
