@@ -41,7 +41,7 @@ Your affection starts at 0, and there are certain interactions that will change 
 The amount of affection you gain or lose, will not only depend on what type of interaction occurred, but also depends on your current affection state. With holding 4 different affection groups that change the value gain and loss, for standard/normal events. These levels being:
 * **Good** 30+ Affection -> Gain +3, Loss -1
 * **Start** -29 to 29 Affection -> Gain +1, Loss -1
-* **Bad** -30 to -74 -> Gain +0.5, Loss -3
+* **Bad** -30 to -74 Affection -> Gain +0.5, Loss -3
 * **Shattered** -75 Affection -> Gain +0.5, Loss -5
 
 _Note:_ Once you change from **Start** to **Good** or **Bad**, you cannot return to Start, you will only change between **Good**, **Bad** and **Shattered**.
