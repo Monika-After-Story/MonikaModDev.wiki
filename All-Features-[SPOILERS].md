@@ -1,6 +1,6 @@
 # Intro
 
-Accepting features from version **0.9.1** and previous.
+Accepting features from version **0.9.4** and previous.
 
 **WARNING** everything in here consists of spoilers for this mod.
 
@@ -93,6 +93,8 @@ Monika will also change expressions and poses at random, while she is idle or no
 
 **Happy**
 - Allows you to hold Monika _only_ during the rain topic.
+- Allows for text speeds to be adjusted
+- Reverts nickname back to Monika if previously given one.
 
 **Affectionate**
 - Allows you to pick a nickname for Monika
@@ -114,25 +116,27 @@ Monika will also change expressions and poses at random, while she is idle or no
   can now be used any number of times
 - Monika can change her clothing, to ones
   that you have previously seen her wearing
-
+- When given the "surprise.txt" file from Monika. 
+  She will give you a full love poem.
+- Unlocks the "You're my hero!" compliment
 
 ### _Negative Affection:_
+
+**Normal**
+- Disables text speed adjustment
 
 **Upset**
 - You can no longer ask Monika to change her
   hairstyle
 - Most greetings become unpleasant and
   negative
-- The rain topic becomes locked and now rains
-  at random to portray her sadness
+- Monika's Idle expressions become frequently upset
 
 **Distressed**
 - Monika will no longer wear her promise ring
   if she has been gifted it before
-- Increase chance of random rain
 
 **Broken**
-- Always rains from Monika's sadness
 - At -115 affection or lower, you will get the
   _Final Farewell_ poem and Monika leaves you.
   **Never to be seen again.**
