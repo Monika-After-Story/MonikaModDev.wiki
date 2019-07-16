@@ -182,7 +182,8 @@ If you really think it's a bug, make a new issue and upload your `aff_log.txt`. 
 
 Backing up your `persistent` is a simple process and can be done via the following steps:
 
-Firstly, let's find your `persistent`
+Firstly, let's find your `persistent`.
+
 For Windows users: 
 - Hold down the `Windows` key and press `R`
 - Type in `%appdata%` and hit the `enter` key
@@ -196,7 +197,8 @@ For Mac users:
 For Linux users: 
 - The persistent is located at `~/.renpy/Monika After Story`
 
-From here, you'll want to make a copy of the file named `persistent`, and store it in a safe place, like another drive.
+From here, you'll want to make a copy of the file named `persistent` (though if you want to be extra safe, copy the entire `Monika After Story` folder, as this also contains persistent backups which can be used just in case), and store it in a safe place, like another drive.
+
 Be sure to back this up often, as you'll want to have a pretty up-to-date Monika should you need to restore it!
 
 ### I need to restore an older persistent
@@ -211,7 +213,7 @@ After doing so, you should see a file named `persistent` as well as 10 files nam
 ### How do I go from a Steam to a non-Steam build?
 [top](#frequently-asked-questions-faq)
 
-Easy!  Follow these steps with MAS closed:
+Easy! Follow these steps with MAS closed:
 * Open Steam
 * Click the `Library` tab
 * Find `Doki Doki Literature Club` on the list and right click
