@@ -56,6 +56,17 @@ JSONs should follow the format below. Again, see [File Locations](https://github
 
 And don't forget, `log/spj.txt` is your friend.
 
+## Submitting a sprite pack:
+Requirements for submissions:
+* Includes [JSONs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#JSON-format) for the sprites.
+* [Spritepack folder structure](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations) is correct.
+* One of the following **must** apply:
+    * the art was created by you
+    * the art was commissioned by you
+    * the art is owned by you
+    * the creator of the art has given you explicit permission for creating a spritepack
+
+**Sprite packs submitted to the spritepack issue (#3765) are not eligible for addition to the official spritepacks.** To submit something for the official spritepacks, make an issue. Note that we have final say regarding the usage of sprites included in the official spritepacks.
 
 # JSON format
 
