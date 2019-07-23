@@ -13,7 +13,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
 ## @zombiepigdragon
 * [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta.
 
-## Other
+## Others
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/submod)
 
 ## Submitting a submod:
@@ -53,5 +53,5 @@ See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite
 ## @kkrosie123
 * [#4483](https://github.com/Monika-After-Story/MonikaModDev/issues/4483) - Music Checklist (Contains links to others)
 
-## Other
+## Others
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/pianonotes)
