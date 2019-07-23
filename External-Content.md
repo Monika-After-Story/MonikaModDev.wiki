@@ -31,12 +31,12 @@ All submods, external development, translations, spritepacks, and pianonote pack
 * all translations are **unofficial**
 * install instructions may or may not be different than ours. Contact the issue creator for help within installing translations.
 
-### Languages
-* Portuguese (Brazil):
-    * [external link](https://www.dokidokitraducoes.com/mas)
-* Russian:
-    * [#3761](https://github.com/Monika-After-Story/MonikaModDev/issues/3761) - by @SuperRage1274
-    * [#3826 ](https://github.com/Monika-After-Story/MonikaModDev/issues/3826) - by @Neko-Monika
+## Languages
+### Portuguese (Brazil):
+* [external link](https://www.dokidokitraducoes.com/mas)
+### Russian:
+* [#3761](https://github.com/Monika-After-Story/MonikaModDev/issues/3761) - by @SuperRage1274
+* [#3826 ](https://github.com/Monika-After-Story/MonikaModDev/issues/3826) - by @Neko-Monika
 
 # Sprite Packs
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/spritepack)
