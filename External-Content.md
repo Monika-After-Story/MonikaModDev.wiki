@@ -2,7 +2,6 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 # TOC
 1. [Submods](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submods)
-   1. [Submitting a submod](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submitting-a-submod)
    2. [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
    3. [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
    4. [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
@@ -12,14 +11,10 @@ All submods, external development, translations, spritepacks, and pianonote pack
    1. [Portuguese (Brazil)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#portuguese-brazil)
    2. [Russian](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#russian)
 4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#sprite-packs)
-   1. [Creating a sprite pack](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#creating-a-sprite-json)
-   2. [Submitting a sprite pack](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submitting-a-sprite-pack)
 5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#piano-notes)
-   1. [Creating a Piano Note JSON](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#creating-a-piano-note-json)
-   2. [Submitting a Piano Note JSON](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submitting-a-piano-note-json)
-   3. [FluffyMuffinMeyer](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#fluffymuffinmeyer)
-   4. [kkrosie123](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#kkrosie123)
-   5. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others-1)
+   1. [FluffyMuffinMeyer](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#fluffymuffinmeyer)
+   2. [kkrosie123](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#kkrosie123)
+   3. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others-1)
 
 # Submods
 
@@ -36,13 +31,6 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 ## Others
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/submod)
-
-## Submitting a submod:
-1. Either create an issue or add a comment to this issue with the following information:
-   * Name of submod
-   * Link to submod
-   * short one-liner description of submod (the actual issue/the page that the link goes to can have more information)
-2. We will add this information to the submods list above, and add appropriate labels to an issue.
 
 # External
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/external)
@@ -62,12 +50,6 @@ All submods, external development, translations, spritepacks, and pianonote pack
 # Sprite Packs
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/spritepack)
 
-## Creating a sprite JSON
-See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#creating-sprite-packs)
-
-## Submitting a sprite pack
-See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#submitting-a-sprite-pack)
-
 # Piano Notes
 
 ## @FluffyMuffinMeyer
@@ -79,9 +61,3 @@ See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite
 
 ## Others
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/pianonotes)
-
-## Creating a Piano Note JSON
-See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs)
-
-## Submitting a Piano Note JSON
-See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs#submitting-piano-songs)
