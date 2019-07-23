@@ -2,10 +2,10 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 # TOC
 1. [Submods](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submods)
-   2. [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
-   3. [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
-   4. [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
-   5. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
+   1. [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
+   2. [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
+   3. [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
+   4. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
 2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external)
 3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations)
    1. [Portuguese (Brazil)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#portuguese-brazil)
