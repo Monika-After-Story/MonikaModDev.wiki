@@ -9,6 +9,7 @@ The wiki contains the following:
 * [Contributing Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidelines)
 * [Credits](https://github.com/Monika-After-Story/MonikaModDev/wiki/Credits)
 * [Dialogue Coding](https://github.com/Monika-After-Story/MonikaModDev/wiki/Dialogue-Coding)
+* [External Content](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content)
 * [FAQ](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ)
 * [Installation and Readme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-and-Readme)
 * [License and Team Salvato IP Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/License-and-Team-Salvato-Guidelines)
