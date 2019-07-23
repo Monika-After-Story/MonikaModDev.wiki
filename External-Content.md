@@ -1,5 +1,23 @@
 All submods, external development, translations, spritepacks, and pianonote packs are listed here.
 
+# TOC
+1. [Submods](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submods)
+   1. [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
+   2. [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
+   3. [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
+   4. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
+   5. [Submitting a submod](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submitting-a-submod)
+2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external)
+3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations)
+   1. [Portuguese (Brazil)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#portuguese-brazil)
+   2. [Russian](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#russian)
+4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#sprite-packs)
+   1. [Submitting a sprite pack](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submitting-a-sprite-pack)
+5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#piano-notes)
+   1. [FluffyMuffinMeyer](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#fluffymuffinmeyer)
+   2. [kkrosie123](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#kkrosie123)
+   3. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others-1)
+
 # Submods
 
 ## @CaptainHorse
