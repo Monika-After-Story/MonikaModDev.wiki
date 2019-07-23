@@ -1,5 +1,14 @@
 Version 0.8.4 added support for custom piano songs in the piano mini-game. 
 
+# TOC
+1. [JSON Format](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs#the-format)
+   1. [JSON Format description](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs#object-explanation)
+   2. [Piano Note-Key Map](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs#notes)
+2. [JSON Location](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs#location)
+3. [Troubleshooting JSONs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs#checking-for-correctness)
+4. [Known Issues](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs#known-issues)
+5. [Submitting Piano Songs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs#submitting-piano-songs)
+
 # The Format
 
 All Piano songs are stored in text files in [JSON](https://www.json.org) format.
