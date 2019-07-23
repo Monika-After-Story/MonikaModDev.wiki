@@ -59,7 +59,10 @@ All submods, external development, translations, spritepacks, and pianonote pack
 # Sprite Packs
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/spritepack)
 
-## Submitting a sprite pack:
+## Creating a sprite JSON
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#creating-sprite-packs)
+
+## Submitting a sprite pack
 See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#submitting-a-sprite-pack)
 
 # Piano Notes
@@ -73,3 +76,9 @@ See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite
 
 ## Others
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/pianonotes)
+
+## Creating a Piano Note JSON
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs)
+
+## Submitting a Piano Note JSON
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs#submitting-piano-songs)
