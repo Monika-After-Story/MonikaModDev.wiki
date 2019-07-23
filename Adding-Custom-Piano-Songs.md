@@ -145,3 +145,15 @@ Songs that failed to load properly are ignored.
 
 # Known Issues
 Song data regarding wins / passes / fails are stored internally and organized by song name. Once you've passed a song with a certain name, that song will always appear in play a song even if **the underlying JSON is not the same.** We are not planning to fix this since it would probably require a rewrite of how we store the data.
+
+# Submitting Piano Songs
+Made a song for Monika to sing when using the piano?
+
+Follow these instructions to submit them. Note that we most likely will **not** be adding anymore songs officially, but we will be compiling JSONs and releasing them in a pianonote pack. (Similar to spritepacks).
+
+To submit a piano song:
+1. Make an issue
+2. Attach the JSON to the issue. If the file is too large, then link it to the issue.
+3. Include the text `#3765` in the issue.
+
+You can also submit just the notes, however that will delay its inclusion into the piano notes packs.
