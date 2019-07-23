@@ -101,7 +101,7 @@ Requirements for submissions:
         ],
         "select_dlg": [
             "list of dialogue to show when selected"
-        ],
+        ]
     },
     "giftname": "gift_filename_without_extension",
     "dryrun": false,
@@ -145,7 +145,7 @@ Requirements for submissions:
         ],
         "select_dlg": [
             "list of dialogue to show when selected"
-        ],
+        ]
     },
     "unlock": true,
     "dryrun": false,
@@ -161,7 +161,7 @@ Requirements for submissions:
     "img_sit": "base_filename_without_extension",
     "pose_map": {
         "default": "steepling",
-        "l_default": "lean|def",
+        "l_default": "def|def",
         "use_reg_for_l": true,
         "p1": "steepling",
         "p2": "crossed",
@@ -349,6 +349,14 @@ Many of the values (except for `use_reg_for_l`) are different for each sprite ty
     * else `fallback is False, values should be booleans, denoting if a pose is enabled (True) or disabled (False) for this hair sprite. Disabled poses will default to the "steepling" pose.
 * For Clothes:
     * Same rules as for Hair.
+
+**Available Poses:**
+* `steepling` - stock pose from DDLC
+* `crossed` - crossed arms
+* `restleftpointright` - steepling, except right hand points right
+* `pointright` - left arm is down, right arm extends far right and points right
+* `down` - both arms down
+* `def|def` - default leaning with default arms
 
 ### Selectable object
 These properties are for Selectable objects (`select_info`)
