@@ -186,7 +186,7 @@ the day of meeting, will be noted with a heart.
 the remaining anniversaries are as follows:  
 1 Week, 1 Month, 3 Months, 6 Months, 1 Year, 2 Years, 3 Years, 4 Years, 5 Years, 10 Years, And 20 Years.
 
-* The player can also set their birthday on the Calendar by selecting the "I'm feeling... like a year older" dialog option, and selecting their birthday on the calendar, which will cause it to appear at the specified date.
+* The player's birthday will also appear on the calendar after Monika asks for you for your birthdate.
 
 # Chess
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
