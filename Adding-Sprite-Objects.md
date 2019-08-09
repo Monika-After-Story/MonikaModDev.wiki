@@ -12,7 +12,7 @@ Version 0.9.4 introduced adding sprites via JSON files.
 
 # Installing Sprite Packs
 
-Installing these sprite packs into your mod will be done the same way you installed the mod/manually install updates. The sprite pack zip file will be available alongside our releases [here](https://github.com/Monika-After-Story/MonikaModDev/releases). The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install. This will correctly transfer the sprite pack files into the correct location for use in the mod. Repeat this for each sprite pack you wish to install.
+Installing these sprite packs into your mod will be done the same way you installed the mod/manually install updates. The sprite pack zip file will be available alongside our releases [here](http://www.monikaafterstory.com/releases.html). The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install. This will correctly transfer the sprite pack files into the correct location for use in the mod. Repeat this for each sprite pack you wish to install.
 
 ## Troubleshooting Installation
  
