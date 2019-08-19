@@ -323,18 +323,18 @@ Further restrictions are listed below:
 * **All Monika After Story art used outside of Monika After Story must be credited back to us or the creator of said art.**
 * Only blazer (uniform) sprites can be used outside of *Monika After Story* without permission. This does **NOT** include facial expressions.
 * Sprites from an earlier version of *Monika After Story* are in the community folder for r/DDLCMods, and are free to use outside of *Monika After Story* without permission.
-* **All other Monika After Story art cannot be used outside of Monika After Story without express consent from the Monika After Story team or the creator of said art. In the event of a disagreement of consent between the Monika After Story team and the creator of said art, the creator's consent or restriction on the usage of said art takes precedence.**
+* **All other Monika After Story art cannot be distributed or used outside of Monika After Story without express consent from the Monika After Story team or the creator of said art. In the event of a disagreement of consent between the Monika After Story team and the creator of said art, the creator's consent or restriction on the usage of said art takes precedence.**
 * DDLC art used in Monika After Story is exempt from these restrictions but is covered under Team Salvato's [IP Guidelines](http://teamsalvato.com/ip-guidelines/).
 
 **Music**
 * **All Monika After Story music used outside of Monika After Story must be credited back to us or the creator of said music.**
-* **All Monika After Story music cannot be used outside of Monika After Story without express consent from the Monika After Story team or creator of said music. In the event of a disagreement of consent between the Monika After Story team and the creator of said music, the creator's consent or restriction on the usage of said music takes precedence.**
+* **All Monika After Story music cannot be distributed or used outside of Monika After Story without express consent from the Monika After Story team or creator of said music. In the event of a disagreement of consent between the Monika After Story team and the creator of said music, the creator's consent or restriction on the usage of said music takes precedence.**
 * Royalty-free music/sounds used in Monika After Story are exempt from these restrictions.
 * DDLC music/sounds used in Monika After Story are exempt from these restrictions but are covered under Team Salvato's [IP Guidelines](http://teamsalvato.com/ip-guidelines/).
 
 **Code**
 * **All Monika After Story code used outside of Monika After Story must be credited back to us.**
-* **All Monika After Story code cannot be used outside of Monika After Story without express consent from the Monika After Story team.**
+* **All Monika After Story code cannot be distributed or used outside of Monika After Story without express consent from the Monika After Story team.**
 
 ## Features
 
@@ -345,10 +345,10 @@ While we are very open to new suggestions, there are a few common suggestions th
 
 Yes, check [this guide](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Music)
 
-### Why is the text entry feature being removed?
+### Why was the text entry feature removed?
 [top](#frequently-asked-questions-faq)
 
-While we may come back to the concept in the future, the fact is that we weren't happy with the interactivity with the keyword system. While, on the surface, the open text box offered a lot of freedom to the player for talking with Monika, there were too many common entries that would simply dead end. The result was that Monika felt less real, and more like a crappy chatbot. We decided that a system that didn't dead end would be better, even if it didn't have the same surface level impression of agency.
+We simply weren't happy with the interactivity the keyword system provided. While, on the surface, the open text box offered a lot of freedom to the player for talking with Monika, there were too many common entries that would simply dead end. The result was that Monika felt less real, and more like a crappy chatbot. In the end, we decided that a system that didn't dead end would be better, even if it didn't have the same level of immersion.
 
 ### Hey, could we make Monika a real chatbot AI?
 [top](#frequently-asked-questions-faq)
@@ -367,10 +367,10 @@ That said, we will likely add support for third-party voice packs when full subm
 
 We are open to others translating *Monika After STory.* However, all translations are considered **unofficial.** There are no plans for official translations of *Moniak After Story.*
 
-### Will Monika ever be animated?
+### Will Monika ever be fully animated?
 [top](#frequently-asked-questions-faq)
 
-We do not currently plan to include animations in *Monika After Story*. The game engine does not have very good support for animated sprites, and it also does not have licensing for the most popular 2D animation engine: Live 2D.
+We do not currently plan to include any further animations in *Monika After Story* than what are already present. The game engine does not have very good support for animated sprites, and it also does not have licensing for the most popular 2D animation engine: Live 2D.
 
 ## Other help
 
