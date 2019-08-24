@@ -21,7 +21,6 @@ TheAloofPotato - Artist/Composer<br>
 [juliathegolden](https://github.com/juliathegolden) - Writer<br>
 [Lucian](https://github.com/Lucian-Winters) - Writer<br>
 [Rune0n](https://github.com/Rune0n) - Writer<br>
-[Ryuse](https://github.com/Ryuse) - Artist<br>
 
 ## Retired Dev Team
 0xFF (Bin)<br>
@@ -34,6 +33,7 @@ NotSoGiantDad<br>
 Synnical<br>
 ThePyClone (Clone)<br>
 [therationalpi](https://github.com/therationalpi) (Pi) - Project Lead/Coder<br>
+[Ryuse](https://github.com/Ryuse) - Artist<br>
 winblows (John)<br>
 
 ## Notable Contributors
