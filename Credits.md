@@ -61,6 +61,11 @@ Hal harrison - Doki Doki Theme 80s version<br>
 [multimokia](https://www.youtube.com/channel/UCqErOIbFUL0KLSHAJn5jSxw) - Monika's Lullaby<br>
 [Rune0n](https://github.com/Rune0n) - Your Reality Piano Cover
 
+### MASC Artists
+[Velius](https://github.com/Velius94)<br>
+[Orcaramelo](https://github.com/Orcaramelo)<br>
+[Professor-JMO](https://github.com/Professor-JMO)<br>
+
 ### Art Donors - Thanks for your generous contributions!<br>
 [Difu](https://github.com/B-Difu)<br>
 [Finale](https://github.com/Olliesama)<br>
