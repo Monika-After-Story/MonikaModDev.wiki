@@ -7,20 +7,20 @@ We need to give credit where it’s due, please help by adding user names with n
 ### Active
 
 [aldoram5](https://github.com/aldoram5) - Artist/Coder/Writer<br>
-[FaverosGema](https://github.com/FaverosGema) (Fave) - Writer<br>
 [jmwall24](https://github.com/jmwall24) - Artist/Coder/Writer<br>
-[monikLover](https://github.com/monikLover) - Writer<br>
 [multimokia](https://github.com/multimokia) - Artist/Composer/Coder/Writer<br>
-[Subzerosan](https://github.com/Subzerosan) - Writer<br>
-TheAloofPotato - Artist/Composer<br>
 [ThePotatoGuy](https://github.com/ThePotatoGuy) - Project Lead/Coder/Writer<br>
 
 ### Inactive
 
 [Aya Shameimaru](https://github.com/ashameimaru) - Writer<br>
+TheAloofPotato - Artist/Composer<br>
+[FaverosGema](https://github.com/FaverosGema) (Fave) - Writer<br>
 [juliathegolden](https://github.com/juliathegolden) - Writer<br>
 [Lucian](https://github.com/Lucian-Winters) - Writer<br>
+[monikLover](https://github.com/monikLover) - Writer<br>
 [Rune0n](https://github.com/Rune0n) - Writer<br>
+[Subzerosan](https://github.com/Subzerosan) - Writer<br>
 
 ## Retired Dev Team
 0xFF (Bin)<br>
