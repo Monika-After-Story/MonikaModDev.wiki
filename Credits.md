@@ -58,6 +58,7 @@ Yuro Foxclaw
 
 ### Music<br>
 Hal harrison - Doki Doki Theme 80s version<br>
+[multimokia](https://www.youtube.com/channel/UCqErOIbFUL0KLSHAJn5jSxw) - Monika's Lullaby<br>
 [Rune0n](https://github.com/Rune0n) - Your Reality Piano Cover
 
 ### Art Donors - Thanks for your generous contributions!<br>
