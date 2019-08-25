@@ -58,6 +58,7 @@ EntonyEscX<br>
 Iron-707 - Natsuki art / Monika sprites<br>
 ShiNasty - islands art<br>
 SovietSpartan - Halloween outfits and cgs<br>
+[Trilasent](https://github.com/Trilasent)<br>
 Yuro Foxclaw
 
 ### Music<br>
