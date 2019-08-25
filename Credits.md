@@ -35,7 +35,7 @@ ThePyClone (Clone)<br>
 [therationalpi](https://github.com/therationalpi) (Pi) - Project Lead/Coder<br>
 [Ryuse](https://github.com/Ryuse) - Artist<br>
 winblows (John)<br>
-Entr0py(https://github.com/Sn0wFX) (in memoriam)
+[Entr0py/Sn0wFX](https://github.com/Sn0wFX) (in memoriam)
 
 ## Notable Contributors
 
