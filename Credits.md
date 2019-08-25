@@ -47,10 +47,10 @@ AvocadianMage<br>
 Haloff1 - Scrollable menu and mod template<br>
 Kadava - Chess<br>
 Ohxeighty - Steam library detection<br>
-TDmarab2 - Pong
-[Rai99](https://github.com/Rai99)
-[Legendkiller21](https://github.com/Legendkiller21)
-[MisterSimple](https://github.com/MisterSimple)
+TDmarab2 - Pong<br>
+[Rai99](https://github.com/Rai99)<br>
+[Legendkiller21](https://github.com/Legendkiller21)<br>
+[MisterSimple](https://github.com/MisterSimple)<br>
 
 ### Art<br>
 EntonyEscX<br>
