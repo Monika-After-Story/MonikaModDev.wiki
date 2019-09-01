@@ -12,7 +12,7 @@ Version 0.9.4 introduced adding sprites via JSON files.
 6. [Prog Points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#prog-points)
 7. [Gift Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#gift-reactions)
 8. [Available Exprops](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#available-exprops)
-9. [Version History]https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#version-history)
+9. [Version History](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#version-history)
 
 # Installing Sprite Packs
 
