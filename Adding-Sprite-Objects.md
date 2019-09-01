@@ -1,3 +1,6 @@
+# UPDATE
+Recent development will change some of the required/available properties in the sprite JSONs. It is recommended to wait until the next official release before making sprite JSONs.
+
 Version 0.9.4 introduced adding sprites via JSON files.
 
 # TOC
@@ -9,6 +12,7 @@ Version 0.9.4 introduced adding sprites via JSON files.
 6. [Prog Points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#prog-points)
 7. [Gift Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#gift-reactions)
 8. [Available Exprops](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#available-exprops)
+9. [Version History]https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#version-history)
 
 # Installing Sprite Packs
 
@@ -432,3 +436,7 @@ All reaction labels **must** start with a call to `mas_getSpriteObjInfo` and end
 | `ribbon`          |       | X         |           | enables ribbons for this hairstyle | ignored |
 | `ribbon-off`      |       | X         |           | removes ribbon if worn when switching to this hairstyle | ignored |
 | `ribbon-restore`  |       | X         |           | restores previously used ribbon when switching to this hairstyle, if found | ignored |
+
+# Version History
+
+* 0.9.4 - Created
