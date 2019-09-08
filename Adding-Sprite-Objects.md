@@ -1,6 +1,3 @@
-# UPDATE
-Recent development will change some of the required/available properties in the sprite JSONs. It is recommended to wait until the next official release before making sprite JSONs.
-
 Version 0.9.4 introduced adding sprites via JSON files.
 
 # TOC
@@ -77,6 +74,7 @@ Requirements for submissions:
 ## ACS
 ```json
 {
+    "version": 2,
     "type": 0,
     "name": "id-of-sprite",
     "img_sit": "base_filename_without_extension",
@@ -114,17 +112,30 @@ Requirements for submissions:
     "acs_type": "accessory-type",
     "mux_type": [
         "list-of-mutually-exclusive-types"
-    ]
+    ],
+    "arm_split": {
+        "default": "0",
+        "l_default": "1",
+        "use_reg_for_l": true,
+        "p1": "*",
+        "p2": "",
+        "p3": "1",
+        "p4": "0",
+        "p5": "*",
+        "p6": "1"
+    }
 }
 ```
 
 ## Hair
 ```json
 {
+    "version": 2,
     "type": 1,
     "name": "id-of-sprite",
     "img_sit": "base_filename_without_extension",
     "pose_map": {
+        "mpm_type": 0,
         "default": true,
         "l_default": false,
         "use_reg_for_l": false,
@@ -153,17 +164,18 @@ Requirements for submissions:
     },
     "unlock": true,
     "dryrun": false,
-    "fallback": false
 }
 ```
 
 # Clothes
 ```json
 {
+    "version": 2,
     "type": 2,
     "name": "id-of-sprite",
     "img_sit": "base_filename_without_extension",
     "pose_map": {
+        "mpm_type": 1,
         "default": "steepling",
         "l_default": "def|def",
         "use_reg_for_l": true,
@@ -192,10 +204,64 @@ Requirements for submissions:
     },
     "giftname": "gift_filename_without_extension",
     "dryrun": false,
-    "fallback": true,
     "hair_map": {
         "all": "def",
         "bun": "def"
+    },
+    "pose_arms": {
+        "default": {
+            "both": "steepling",
+            "bback": false,
+            "bfront": true
+        },
+        "l_default": {
+            "both": "steepling",
+            "bback": false,
+            "bfront": true
+        },
+        "use_reg_for_l": false,
+        "p1": {
+            "both": "steepling",
+            "bback": false,
+            "bfront": true
+        },
+        "p2": {
+            "both": "crossed",
+            "bback": true,
+            "bfront": true
+        },
+        "p3": {
+            "left": "rest",
+            "lback": false,
+            "lfront": true,
+            "right": "restpoint",
+            "rback": false,
+            "rfront": true
+        },
+        "p4": {
+            "left": "down",
+            "lback": false,
+            "lfront": true,
+            "right": "pointright",
+            "rback": false,
+            "rfront": true
+        },
+        "p5": {
+            "left": "def",
+            "lback": false,
+            "lfront": true,
+            "right": "def",
+            "rback": true,
+            "rfront": true
+        },
+        "p6": {
+            "left": "down",
+            "lback": true,
+            "lfront": false,
+            "right": "down",
+            "rback": true,
+            "rfront": false
+        }
     }
 }
 ```
@@ -205,6 +271,9 @@ Requirements for submissions:
 ### Shared name/value pairs:
 These properties are for all sprite objects
 
+* `version`: (`int`) version of this sprite
+    * **required**
+    * as of 0.10.0, this should be set to 2
 * `type`: (`int`) type of this sprite
     * **required**
     * Must be one of the following values:
@@ -246,7 +315,7 @@ These properties are for all sprite objects
 ### ACS specific
 These properites are for only ACS sprites
 
-* `rec_layer`: (`int`) recommended layer for this ACS
+* `rec_layer`: (`int`) desired layer for this ACS
     * _optional_
     * Must be one of the following values:
         * 0 - before body (`PRE_ACS`)
@@ -255,6 +324,11 @@ These properites are for only ACS sprites
         * 3 - between back hair and body (`BBH_ACS`)
         * 4 - between body and front hair (`BFH_ACS`)
         * 5 - between front hair and facial expressions (`AFH_ACS`)
+        * 6 - between body and back arms (`BBA_ACS`)
+        * 7 - between back arms and boobs (`BAB_ACS`)
+        * 8 - between base body and clothes (`BSE_ACS`)
+        * 9 - between base arms and clothes (`ASE_ACS`)
+    * This will force the ACS to only be rendered in this layer.
     * Default: `2` (`PST_ACS`)
 * `priority`: (`int`) render priority
     * _optional_
@@ -278,15 +352,13 @@ These properites are for only ACS sprites
     * Do **not** include file path.
     * **If not provided, the sprite cannot be unlocked via gifting, and therefore not unlockable via the standard system.**    Sprites can stil be unlocked programmatically.
     * Default: `None`
+* `arm_split`: (`object`) [PoseMap object](#posemap-object)
+    * **required** if `rec_layer` is 8 (BSE) or 9 (ASE). ignored otherwise
+    * each value should be a string. See [PoseMap object](#posemap-object) for more info.
 
 ### Hair specific
 These properties are only for Hair sprites
 
-* `fallback`: (`boolean`) determines if the `pose_map` for this sprite is a fallback-based one or not
-    * _optional_
-    * True means the `pose_map` is in [fallback mode](#posemap-object). False means the `pose_map` is in normal mode.
-    * See the fallback section [here](#posemap-object) for more info.
-    * Default: `false`
 * `unlock`: (`boolean`) determines if this sprite should be unlocked automatically or not
     * _optional_
     * True means the hair sprite is unlocked automatically. False means the hair sprite will not be unlocked automatically.
@@ -296,8 +368,6 @@ These properties are only for Hair sprites
 ### Clothes specific
 These properties are only for Clothes sprites
 
-* `fallback`: (`boolean`) Same as `fallback` in [Hair sprites](#hair-specific)
-    * Same as `fallback` in [Hair sprites](#hair-specific)
 * `hair_map`: (`object`) dictionary mapping hairstyles to other hairstyles 
     * _optional_
     * Allows for overriding hairstyles with other hairstyles when wearing these Clothes.
@@ -307,52 +377,73 @@ These properties are only for Clothes sprites
     * **NOTE:** Dry running will **not** catch keys/values that **do not exist.** Instead, warnings are logged and properties altered to prevent crashes.
 * `giftname`: (`string`) Same as `giftname` in [ACS sprites](#acs-specific)
     * Same as `giftname` in [ACS sprites](#acs-specific)
+* `pose_arms`: (`object`) [PoseMap object[(#posemap-object)
+    * _optional_
+    * See [PoseMap object](#posemap-object) for more info.
+    * If not provided, then we use the internally defined `pose_arms` that follow the base sprites.
     
 ### PoseMap object
 These properties are for PoseMap objects
 
-* `default`: (`boolean | string`) value to use as default for all non-leaning poses
+* `mpm_type`: (`int`) type of this pose map
+    * **required** for `pose_map` for Hair and Clothes
+    * _optional_ for other properties
+    * For `pose_map` in Hair and Clothes, this should be set to one of the following:
+        * 0 - if the `pose_map` should be treated as enable / disable mode
+        * 1 - if the `pose_map` should be treated as fallback mode
+    * For ACS and all other properties, this will be overwritten internally with the correct type.
+    * Default: Internally-defined
+* `default`: (`boolean | string | object`) value to use as default for all non-leaning poses
     * _optional_
     * Default: `None`
-* `l_default`: (`boolean | string`) value to use as default for all leaning poses
+* `l_default`: (`boolean | string | object`) value to use as default for all leaning poses
     * _optional_
     * Default: `None`
 * `use_reg_for_l`: (`boolean`) determines of the leaning defaults should use regular defaults instead
     * _optional_
     * True will use `default` instead of `l_default` in the appropriate situations. False will treat the two values separately.
     * Default: `False`
-* `p1`: (`boolean | string`) value to use for pose 1 
+* `p1`: (`boolean | string | object`) value to use for pose 1 
     * _optional_
     * This is the "steepling" pose.
     * Default: `None`
-* `p2`: (`boolean | string`) value to use for pose 2
+* `p2`: (`boolean | string | object`) value to use for pose 2
     * _optional_
     * This is the "crossed" pose.
     * Default: `None`
-* `p3`: (`boolean | string`) value to use for pose 3
+* `p3`: (`boolean | string | object`) value to use for pose 3
     * _optional_
     * This is the "restleftpointright" pose.
     * Default: `None`
-* `p4`: (`boolean | string`) value to use for pose 4
+* `p4`: (`boolean | string | object`) value to use for pose 4
     * _optional_
     * This is the "pointright" pose.
     * Default: `None`
-* `p5`: (`boolean | string`) value to use for pose 5
+* `p5`: (`boolean | string | object`) value to use for pose 5
     * _optional_
     * This is the "lean|def" pose.
     * Default: `None`
-* `p6`: (`boolean | string`) value to use for pose 6
+* `p6`: (`boolean | string | object`) value to use for pose 6
     * _optional_
     * This is the "down" pose.
     * Default: `None`
 
 Many of the values (except for `use_reg_for_l`) are different for each sprite type:
-* For ACS, values should be strings denoting the "code" to use when finding the appropraite file. This is inserted into the filename search at "code": `acs-mug-code.png`
-* For Hair:
-    * if `fallback` is True, values should be strings, denoting the pose to use instead of the selected pose.
-    * else `fallback is False, values should be booleans, denoting if a pose is enabled (True) or disabled (False) for this hair sprite. Disabled poses will default to the "steepling" pose.
-* For Clothes:
-    * Same rules as for Hair.
+* ACS:
+    * `pose_map` - each value should be a string denoting an image code to use. For example, if set to "0", then the ACS is assumed to have an image like `acs-mug-0.png`
+    * `arm_split` - only used if the ACS's `rec_layer` is ASE or BSE. Each value should be one of the following strings (or the property can be omitted):
+        * "0" - this ACS has a back layer (`acs-mug-0-0.png`) for this pose
+        * "1" - this ACS has a front layer (`acs-mug-0-1.png`) for this pose
+        * "" - this ACS has no layers for this pose (it is not rendered)
+        * "*" - this ACS has both back and front layers for this pose
+* Hair:
+    * `pose_map` - each value should be either a boolean or a string, depending on the `mpm_type`
+        * if `mpm_type` is 0, then each value should be a boolean. True denotes that the pose should be enabled, False means the pose should be disabled.
+        * if `mpm_type` is 1, then each value should be a pose, as a string (see below). This pose is used instead of the actual pose.
+* Clothes:
+    * `pose_map` - Same rules as Hair.
+    * `pose_arms` - each value should be a [MASPoseArms object](#masposearms-object)
+        * None/null values denote that no layers should be shown for this outfit in this pose.
 
 **Available Poses:**
 * `steepling` - stock pose from DDLC
@@ -391,6 +482,42 @@ These properties are for Selectable objects (`select_info`)
     * Expression is **not** adjustable per line. In general, `1eua` is used.
     * When the sprite has been "selected", Monika changes to wear the sprite.
     * Default: `None`
+    
+### MASPoseArms object
+These properties are for MASPoseArms objects
+
+* `both`: (`string`) name of the double arms to use for this pose
+    * _optional_
+    * this should be set if arms for this pose are baked into the same image
+    * This is used in the sprite string like: `arms-<both>-0.png`
+* `bboth`: (`boolean`) determines if the `both` image has a back layer 
+    * _optional_
+    * True denotes that `both` has a back layer. (`arms-<both>-0.png`)
+* `bfront`: (`boolean`) determines if the `both` image has a front layer
+    * _optional_
+    * True denotes that `both` has a front layer. (`arms-<both>-1.png`)
+* `left`: (`string`) name of the left arm to use for this pose
+    * _optional_
+    * this should be set if the arms for this pose are separated into 2 images
+    * This is used in the sprite string like: `arms-left-<left>-0.png`
+* `lback`: (`boolean`) determines if the `left` image has a back layer
+    * _optional_
+    * True denotes that `left` has a back layer. (`arms-left-<left>-0.png`)
+* `lfront`: (`boolean`) determines if the `left` image has a front layer
+    * _optional_
+    * True denotes that `left` has a front layer. (`arms-left-<left>-1.png`)
+* `right`: (`string`) name of the right arm to use for this pose
+    * _optional_
+    * this should be set if the arms for this pose are separated into 2 images
+    * This is used in the sprite string like: `arms-right-<right>-0.png`
+* `rback`: (`boolean`) determines if the `right` image has a back layer
+    * _optional_
+    * True denotes that `right` has a back layer. (`arms-right-<right>-0.png`)
+* `rfront`: (`boolean`) determines if the `right` image has a front layer
+    * _optional_
+    * True denotes that `right` has a front layer. (`arms-right-<right>-1.png`)
+
+If `both` is provided, `left` and `right` are ignored. If `both` is **not** provided, `left` and `right` are used. Warnings are logged if none of the strings are provided (`both`, `left`, `right`)
 
 # File locations
 
@@ -439,4 +566,5 @@ All reaction labels **must** start with a call to `mas_getSpriteObjInfo` and end
 
 # Version History
 
+* 0.10.0 - Updated to work with the new split-base system
 * 0.9.4 - Created
