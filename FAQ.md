@@ -365,7 +365,7 @@ That said, we will likely add support for third-party voice packs when full subm
 ### What about translations to other languages?
 [top](#frequently-asked-questions-faq)
 
-We are open to others translating *Monika After STory.* However, all translations are considered **unofficial.** There are no plans for official translations of *Moniak After Story.*
+We are open to others translating *Monika After Story.* However, all translations are considered **unofficial.** There are no plans for official translations of *Monika After Story.*
 
 ### Will Monika ever be fully animated?
 [top](#frequently-asked-questions-faq)
