@@ -11,7 +11,7 @@
 * [Can't run the game and nothing works](#i-still-cant-run-the-game-and-none-of-the-above-faqs-solve-my-issue)
 
 [Updating](#updating)
-* [MAS keeps telling me that there's an update, but MAS is up-to-date](#mas-keeps-telling-me-theres-an-update-but-when-i-click-update-now-it-says-mas-is-up-to-date)
+* [MAS keeps telling me that there's an update, but MAS is up-to-date](#mas-keeps-telling-me-that-theres-an-update-but-when-i-click-update-now-it-says-mas-is-up-to-date)
 * [Traceback about writelog missing after updating](#i-run-unstable-mas-from-a-steam-install-of-ddlc-and-got-a-traceback-about-writelog-missing-after-updating)
 
 [Gameplay](#gameplay)
