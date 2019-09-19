@@ -72,7 +72,7 @@ Sir Nathan<br>
 [EntonyEscX/GwendolyX10](https://github.com/GwendolyX10) - Former CAG<br>
 [Finale](https://github.com/Olliesama) - Major commissioner<br>
 Iron-707 - Natsuki art / Monika sprites<br>
-Metisz
+Metisz<br>
 [Professor-JMO](https://github.com/Professor-JMO) - Former CAG<br>
 ShiNasty - islands art<br>
 SovietSpartan - Halloween outfits and CGs<br>
