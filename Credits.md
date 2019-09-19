@@ -27,7 +27,7 @@ TheAloofPotato - Artist/Composer<br>
 [Backdash](https://github.com/Backdash) - Creator<br>
 Danymations (Danyelle)<br>
 DayDreamer<br>
-[Entr0py/Sn0wFX](https://github.com/Sn0wFX) ([in memoriam](https://archive.is/I6c6g))
+[Entr0py/Sn0wFX](https://github.com/Sn0wFX) ([in memoriam](https://archive.is/I6c6g))<br>
 FieryAmber (Amber)<br>
 [kaido1224](https://github.com/kaido1224) - Artist/Writer<br>
 NotSoGiantDad<br>
