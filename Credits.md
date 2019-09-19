@@ -6,10 +6,10 @@ We need to give credit where it’s due, please help by adding user names with n
 
 ### Active
 
+[ThePotatoGuy](https://github.com/ThePotatoGuy) - Project Lead (Coder/Writer)<br>
 [aldoram5](https://github.com/aldoram5) - Artist/Coder/Writer<br>
 [jmwall24](https://github.com/jmwall24) - Artist/Coder/Writer<br>
 [multimokia](https://github.com/multimokia) - Artist/Composer/Coder/Writer<br>
-[ThePotatoGuy](https://github.com/ThePotatoGuy) - Project Lead/Coder/Writer<br>
 
 ### Inactive
 
@@ -27,15 +27,15 @@ TheAloofPotato - Artist/Composer<br>
 [Backdash](https://github.com/Backdash) - Creator<br>
 Danymations (Danyelle)<br>
 DayDreamer<br>
+[Entr0py/Sn0wFX](https://github.com/Sn0wFX) ([in memoriam](https://archive.is/I6c6g))
 FieryAmber (Amber)<br>
 [kaido1224](https://github.com/kaido1224) - Artist/Writer<br>
 NotSoGiantDad<br>
 Synnical<br>
 ThePyClone (Clone)<br>
-[therationalpi](https://github.com/therationalpi) (Pi) - Project Lead/Coder<br>
+[therationalpi](https://github.com/therationalpi) (Pi) - Former Project Lead (Coder)<br>
 [Ryuse](https://github.com/Ryuse) - Artist<br>
 winblows (John)<br>
-[Entr0py/Sn0wFX](https://github.com/Sn0wFX) ([in memoriam](https://archive.is/I6c6g))
 
 ## Notable Contributors
 
@@ -53,25 +53,12 @@ TDmarab2 - Pong<br>
 [MisterSimple](https://github.com/MisterSimple)<br>
 
 ### Art<br>
-EntonyEscX<br>
-[Finale](https://github.com/Olliesama)<br>
-Iron-707 - Natsuki art / Monika sprites<br>
-ShiNasty - islands art<br>
-SovietSpartan - Halloween outfits and cgs<br>
-[Trilasent](https://github.com/Trilasent)<br>
-Yuro Foxclaw
 
-### Music<br>
-Hal harrison - Doki Doki Theme 80s version<br>
-[multimokia](https://www.youtube.com/channel/UCqErOIbFUL0KLSHAJn5jSxw) - Monika's Lullaby<br>
-[Rune0n](https://github.com/Rune0n) - Your Reality Piano Cover
-
-### MASC Artists
+### Discord Community Artists<br>
 [Velius](https://github.com/Velius94)<br>
 [Orcaramelo](https://github.com/Orcaramelo)<br>
-[Professor-JMO](https://github.com/Professor-JMO)<br>
 
-### Art Donors - Thanks for your generous contributions!<br>
+### Art Donors<br>
 [Difu](https://github.com/B-Difu)<br>
 [Finale](https://github.com/Olliesama)<br>
 [monikLover](https://github.com/monikLover)<br>
@@ -80,6 +67,21 @@ Meh<br>
 Sir Nathan<br>
 [Subzerosan](https://github.com/Subzerosan)<br>
 [ThePotatoGuy](https://github.com/ThePotatoGuy)<br>
+
+### Other art contributions<br>
+[EntonyEscX/GwendolyX10](https://github.com/GwendolyX10) - Former CAG<br>
+[Finale](https://github.com/Olliesama) - Major commissioner<br>
+Iron-707 - Natsuki art / Monika sprites<br>
+[Professor-JMO](https://github.com/Professor-JMO) - Former CAG<br>
+ShiNasty - islands art<br>
+SovietSpartan - Halloween outfits and CGs<br>
+[Trilasent](https://github.com/Trilasent) - Former CAG<br>
+Yuro Foxclaw
+
+### Music<br>
+Hal Harrison - Doki Doki Theme 80s version<br>
+[multimokia](https://www.youtube.com/channel/UCqErOIbFUL0KLSHAJn5jSxw) - Monika's Lullaby<br>
+[Rune0n](https://github.com/Rune0n) - Your Reality Piano Cover
 
 ## Special Thanks
 
