@@ -205,7 +205,6 @@ the remaining anniversaries are as follows:
 
 * Good Gifts will Give Affection 
 * Neutral Gifts will Give No Affection
-* Bad Gifts will Take Away Affection
 
 **Total Gifts** - _31 Gifts_ 
 
@@ -249,20 +248,11 @@ _Ribbons_ - _16 Gifts_
 | Yellow Ribbon | *yellowribbon* |
 
 
-**Neutral Gifts** - _3 Gifts_
+**Neutral Gifts**
 
 | Gift Name | Gift ID | Availability | Bypasses | Labeled Good | Extra Conditions| 
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| Plush | *plushie* | All Year | False | True |
 | Cupcake | *cupcake* | All Year | False | True |
-| Knife | *knife* | All Year | False | False |
-
-
-**Bad Gifts** - _1 Gift_
-
-| Gift Name | Gift ID | Availability | Bypasses | Labeled Good | Extra Conditions| 
-| ------ | ------ | ------ | ------ | ------ | ------ | 
-| Birthday Cake | *birthdaycake* | All Year | True | True | If Given on Monika's Birthday, It will give affection. |
 
 
 # Gifting Guide:
