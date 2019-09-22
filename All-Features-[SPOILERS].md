@@ -206,7 +206,7 @@ the remaining anniversaries are as follows:
 * Good Gifts will Give Affection 
 * Neutral Gifts will Give No Affection
 
-**Total Gifts** - _31 Gifts_ 
+**Total Gifts** - _29 Gifts_ 
 
 **Good Gifts** - _11 Gifts_ 
 
