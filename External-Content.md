@@ -22,9 +22,9 @@ All submods, external development, translations, spritepacks, and pianonote pack
 * [MAS-Additions](https://github.com/CaptainHorse/MAS-Additions) - Adds various feature to MAS, such as MIDI support, facial detection and more.
 
 ## @multimokia 
-* [Auto Hair Change](https://github.com/multimokia/MAS-Submods/blob/master/Auto%20Hair%20Change/auto_hair_change.rpy) - Monika ties her hair up during the day, lets it down during the night on her own.
-* [Font Change](https://github.com/multimokia/MAS-Submods/tree/master/Font%20Change) - Changes Monika's text into her poem font, along with the history text.
-* [Nightmusic](https://github.com/multimokia/MAS-Submods/blob/master/Night%20Music/nightmusic.rpy) - Allows Monika to play a song in the evening while you spend time together. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/master/Night%20Music/README.md))
+* [Auto Hair Change](https://github.com/multimokia/MAS-Submods/releases/tag/AHC_2.0) - Monika ties her hair up during the day, lets it down during the night on her own.
+* [Font Change](https://github.com/multimokia/MAS-Submods/releases/tag/FC_1.0) - Changes Monika's text into her poem font, along with the history text.
+* [Nightmusic](https://github.com/multimokia/MAS-Submods/releases/tag/NM_1.1) - Allows Monika to play a song in the evening while you spend time together. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/NightMusic/Night%20Music/README.md))
 
 ## @zombiepigdragon
 * [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta.
