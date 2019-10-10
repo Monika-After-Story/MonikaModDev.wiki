@@ -50,7 +50,6 @@ Kadava - Chess<br>
 Ohxeighty - Steam library detection<br>
 TDmarab2 - Pong<br>
 [Rai99](https://github.com/Rai99)<br>
-[Legendkiller21](https://github.com/Legendkiller21)<br>
 [MisterSimple](https://github.com/MisterSimple)<br>
 
 ### Art<br>
