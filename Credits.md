@@ -11,7 +11,7 @@ We need to give credit where it’s due, please help by adding user names with n
 [jmwall24](https://github.com/jmwall24) - Artist/Coder/Writer<br>
 [multimokia](https://github.com/multimokia) - Artist/Composer/Coder/Writer<br>
 [Legendkiller21](https://github.com/Legendkiller21) - Coder<br>
-[MisterSimple](https://github.com/MisterSimple) - Coder/Writer<br>
+[MisterSimple](https://github.com/MisterSimple) - Writer<br>
 
 ### Inactive
 
@@ -20,8 +20,6 @@ TheAloofPotato - Artist/Composer<br>
 [FaverosGema](https://github.com/FaverosGema) (Fave) - Writer<br>
 [juliathegolden](https://github.com/juliathegolden) - Writer<br>
 [Lucian](https://github.com/Lucian-Winters) - Writer<br>
-[monikLover](https://github.com/monikLover) - Writer<br>
-[Rune0n](https://github.com/Rune0n) - Writer<br>
 [Subzerosan](https://github.com/Subzerosan) - Writer<br>
 
 ## Retired Dev Team
@@ -37,6 +35,8 @@ Synnical<br>
 ThePyClone (Clone)<br>
 [therationalpi](https://github.com/therationalpi) (Pi) - Former Project Lead (Coder)<br>
 [Ryuse](https://github.com/Ryuse) - Artist<br>
+[monikLover](https://github.com/monikLover) - Writer<br>
+[Rune0n](https://github.com/Rune0n) - Writer<br>
 winblows (John)<br>
 
 ## Notable Contributors
