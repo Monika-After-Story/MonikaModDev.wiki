@@ -67,6 +67,7 @@ Currently vacant<br>
 Meh<br>
 Sir Nathan<br>
 [Subzerosan](https://github.com/Subzerosan)<br>
+[Professor-JMO](https://github.com/Professor-JMO)<br>
 [ThePotatoGuy](https://github.com/ThePotatoGuy)<br>
 
 ### Other art contributions<br>
