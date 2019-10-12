@@ -13,7 +13,7 @@ We need to give credit where it’s due, please help by adding user names with n
 [Legendkiller21](https://github.com/Legendkiller21) - Intern Coder<br>
 [MisterSimple](https://github.com/MisterSimple) - Writer<br>
 [Rai99](https://github.com/Rai99) - Writer<br>
-[Velius](https://github.com/Velius94) - Artist<br>
+[Velius94](https://github.com/Velius94) - Artist<br>
 [Orcaramelo](https://github.com/Orcaramelo) - Artist<br>
 
 ### Inactive
