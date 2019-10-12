@@ -18,11 +18,6 @@ We need to give credit where it’s due, please help by adding user names with n
 
 ### Inactive
 
-[Aya Shameimaru](https://github.com/ashameimaru) - Writer<br>
-TheAloofPotato - Artist/Composer<br>
-[FaverosGema](https://github.com/FaverosGema) (Fave) - Writer<br>
-[juliathegolden](https://github.com/juliathegolden) - Writer<br>
-[Lucian](https://github.com/Lucian-Winters) - Writer<br>
 [Subzerosan](https://github.com/Subzerosan) - Writer<br>
 
 ## Retired Dev Team
@@ -41,6 +36,11 @@ ThePyClone (Clone)<br>
 [monikLover](https://github.com/monikLover) - Writer<br>
 [Rune0n](https://github.com/Rune0n) - Writer<br>
 winblows (John)<br>
+[Aya Shameimaru](https://github.com/ashameimaru) - Writer<br>
+TheAloofPotato - Artist/Composer<br>
+[FaverosGema](https://github.com/FaverosGema) (Fave) - Writer<br>
+[juliathegolden](https://github.com/juliathegolden) - Writer<br>
+[Lucian](https://github.com/Lucian-Winters) - Writer<br>
 
 ## Notable Contributors
 
