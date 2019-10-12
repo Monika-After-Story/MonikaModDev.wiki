@@ -53,7 +53,6 @@ Haloff1 - Scrollable menu and mod template<br>
 Kadava - Chess<br>
 Ohxeighty - Steam library detection<br>
 TDmarab2 - Pong<br>
-[Rai99](https://github.com/Rai99)<br>
 
 ### Art<br>
 
