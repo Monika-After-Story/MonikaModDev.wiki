@@ -10,8 +10,11 @@ We need to give credit where it’s due, please help by adding user names with n
 [aldoram5](https://github.com/aldoram5) - Artist/Coder/Writer<br>
 [jmwall24](https://github.com/jmwall24) - Artist/Coder/Writer<br>
 [multimokia](https://github.com/multimokia) - Artist/Composer/Coder/Writer<br>
-[Legendkiller21](https://github.com/Legendkiller21) - Coder<br>
+[Legendkiller21](https://github.com/Legendkiller21) - Intern Coder<br>
 [MisterSimple](https://github.com/MisterSimple) - Writer<br>
+[Rai99](https://github.com/Rai99) - Writer<br>
+[Velius](https://github.com/Velius94) - Artist<br>
+[Orcaramelo](https://github.com/Orcaramelo) - Artist<br>
 
 ### Inactive
 
@@ -55,8 +58,7 @@ TDmarab2 - Pong<br>
 ### Art<br>
 
 ### Discord Community Artists<br>
-[Velius](https://github.com/Velius94)<br>
-[Orcaramelo](https://github.com/Orcaramelo)<br>
+Currently vacant<br>
 
 ### Art Donors<br>
 [Difu](https://github.com/B-Difu)<br>
