@@ -7,7 +7,6 @@ We need to give credit where it’s due, please help by adding user names with n
 ### Active
 
 [ThePotatoGuy](https://github.com/ThePotatoGuy) - Project Lead (Coder/Writer)<br>
-[aldoram5](https://github.com/aldoram5) - Artist/Coder/Writer<br>
 [jmwall24](https://github.com/jmwall24) - Artist/Coder/Writer<br>
 [multimokia](https://github.com/multimokia) - Artist/Composer/Coder/Writer<br>
 [Legendkiller21](https://github.com/Legendkiller21) - Coder<br>
@@ -18,6 +17,7 @@ We need to give credit where it’s due, please help by adding user names with n
 
 ### Inactive
 
+[aldoram5](https://github.com/aldoram5) - Artist/Coder/Writer<br>
 [Subzerosan](https://github.com/Subzerosan) - Writer<br>
 
 ## Retired Dev Team
