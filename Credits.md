@@ -7,7 +7,7 @@ We need to give credit where it’s due, please help by adding user names with n
 ### Active
 
 [ThePotatoGuy](https://github.com/ThePotatoGuy) - Project Lead (Coder/Writer)<br>
-[jmwall24](https://github.com/jmwall24) - Artist/Coder/Writer<br>
+[jmwall24](https://github.com/jmwall24) - Coder/Writer<br>
 [multimokia](https://github.com/multimokia) - Artist/Composer/Coder/Writer<br>
 [Legendkiller21](https://github.com/Legendkiller21) - Coder<br>
 [MisterSimple](https://github.com/MisterSimple) - Writer<br>
