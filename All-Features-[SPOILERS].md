@@ -116,8 +116,7 @@ Monika will also change expressions and poses at random, while she is idle or no
   can now be used any number of times
 - Monika can change her clothing, to ones
   that you have previously seen her wearing
-- When given the "surprise.txt" file from Monika. 
-  She will give you a full love poem.
+- Monika's "surprise.txt" file is now a full love poem.
 - Unlocks the "You're my hero!" compliment
 
 ### _Negative Affection:_
