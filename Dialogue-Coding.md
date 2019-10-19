@@ -66,7 +66,7 @@ Dialogue is standard renpy dialogue code. The general format is:
 m spritecode "Dialogue"
 ```
 
-For spritecodes, use the [Sprite Previewer](https://github.com/Monika-After-Story/MonikaModDev/blob/master/FAQ.md#how-do-i-find-the-spritecode-for-an-expression)
+For spritecodes, use the [Sprite Previewer](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-do-i-find-the-spritecode-for-an-expression)
 
 ## Making Dialogue With Menus
 
