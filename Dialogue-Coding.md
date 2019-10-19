@@ -1,3 +1,73 @@
+# Dialogue Structure
+
+```python
+init 5 python:
+    addEvent(
+        Event(
+            persistent.event_database,
+            eventlabel="monika_twitter",
+            category=['monika'],
+            prompt="Twitter",
+            random=True
+        )
+    )
+
+label monika_twitter:
+    m 1eud "Did you know I'm on Twitter?"
+    # ...
+    return
+```
+
+Standard dialogue (dialogue that is brought up randomly or is trigger by the player using the "Say/Hey Monika" option) known as a "topic". Topic creation consists of two parts: the `init 5 block` and the actual dialogue. The `init 5 block` assigns properties to the topic, which can change how the topic can be seen and where it can be found.
+
+## `Init 5 block`
+
+While "Topic" is used to refer to standard dialogue, the structure behind a topic is an "Event". The `init 5 block` is used to assign properties to these `Event`s as well as tell the system that an `Event` exists. 
+
+The `init 5 block` can accept several properties, the most commonly used are shown here:
+```python
+init 5 python:
+    addEvent(
+        Event(
+            persistent.event_database,
+            eventlabel="monika_topic_name",
+            category=["category name", "another category name"],
+            prompt="Prompt Name",
+            random=True,
+            pool=True,
+            aff_range=(mas_aff.NORMAL, None)
+        )
+    )
+```
+
+Properties:
+* `eventlabel` - the label of your topic. This should correspond to the label used for the actual dialogue. Standard topics should use a label prefix of `monika_`. **This is required.**
+* `category` - category names this topic should belong to. This is used when viewing the topic in "Repeat Conversation" or "Say/Hey Monika"
+* `prompt` - text shown on the button that will trigger this topic. This is used when viewing the topic anywhere in the "Talk Menu"
+* `random` - True will allow this topic to be shown randomly. This should be used for topics where Monika initiates the conversation.
+* `pool` - True will allow this topic to appear in the Unseen menu as well as the "Say/Hey Monika" menu. This should be used for topics where the player initiates the conversation.
+* `aff_range` - this limits the availability of the topic based on Monika's current affection. Using `None` will specify unlimited range, so using `(mas_aff.NORMAL, None)` means that the topic is available from NORMAL affection and above. Available affection levels:
+    * `BROKEN` - Monika appears broken
+    * `DISTRESSED` - Monika looks sad
+    * `UPSET` - Monika shows a neutral, uninterested expression. **This does not mean the literal meaning of upset**
+    * `NORMAL` - standard affection. Monika has the standard smile (1eua)
+    * `HAPPY` - Monika shows happier expressions
+    * `AFFECTIONATE` - Monika is affectionate
+    * `ENAMORED` - Monika is enamored with the player
+    * `LOVE` - Monika is completely comfortable with the player
+
+See `definitions.rpy` for the full list of properties. Many of these properties are specific to certain types of events and are **not for standard dialogue usage**.
+
+## Dialogue
+
+Dialogue is standard renpy dialogue code. The general format is:
+
+```
+m spritecode "Dialogue"
+```
+
+For spritecodes, use the [Sprite Previewer](https://github.com/Monika-After-Story/MonikaModDev/blob/master/FAQ.md#how-do-i-find-the-spritecode-for-an-expression)
+
 ## Making Dialogue With Menus
 
 ![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/writing-guide3.png)
