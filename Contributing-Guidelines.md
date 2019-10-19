@@ -6,7 +6,7 @@ First off, thank you for considering contributing to Monika After Story. This mo
 
 ### About these guidelines
 
-More than anything, these guidelines are here to save you time and make contributing to this project as easy as possible. By reading this you will learn what tools you need to contribute, what you can do to help, and how to make your contributions in a way that makes them very likely to be accepted. 
+More than anything, these guidelines are here to save you time and make contributing to this project as easy as possible. By reading this you will learn what tools you need to contribute, what you can do to help, and how to make your contributions in a way that makes them very likely to be accepted.
 
 [These guidelines are based on a template from [Hoodie](https://github.com/hoodiehq/hoodie/blob/master/CONTRIBUTING.md)]
 
@@ -29,13 +29,12 @@ For new game art or music, please open a ticket on [issues](https://github.com/B
 ### Bug fixes and New Software Features
  Making changes to the code for the game is a bit more involved. Here are a few steps you should take:
 
-1. Download and install the [Ren'Py SDK version 6.99.12](https://www.renpy.org/release/6.99.12). *(NOTE: The current version of DDLC is not compatible with .rpyc files generated with other versions of the Renpy SDK)*
+1. Make a second install of DDLC and MAS (and make your persistent local to that install. See instructions [here](https://www.reddit.com/r/DDLCMods/comments/9i8rh1/method_to_port_ddlc_to_a_flash_drive/))
 2. Fork this repository or make a local git clone by clicking the button labeled "Clone or Download" above.
-3. Place the files in the Ren'py working directory (chosen during installation).
-4. Download the DDLC files (available for free at http://ddlc.moe) & drop the .rpa files from it into the /game directory.
-5. Launch the project in Ren'Py. It should compile & run.
-6. Consult the [open issues](https://github.com/Backdash/MonikaModDev/issues) and/or[visit our development Discord channel](https://discord.gg/MRKPk4) to find things to work on.
-7. Submit any changes as pull requests to the appropriate branch.
+3. Make your changes to the code in your working directory using a code editor of your choice (Visual Studio Code is a good and lightweight editor).
+4. Copy the files you edited into the `/game` folder of the new MAS install and launch it. They will automatically be compiled and be ready to test when MAS loads.
+5. Consult the [open issues](https://github.com/Monika-After-Story/MonikaModDev/issues) and/or [visit our community Discord server](https://discord.gg/K2KuJeX) to find things to work on.
+6. Submit any changes as pull requests to the appropriate branch.
 
 All bug fixes and small typofixes should be based to `enhancement`. If a code change includes **any** sort of dialogue/art change, or changes to dialogue/art systems that would require adjustment of existing dialogue/art (**except for typo fixes**), then **base to `content`**.
 
@@ -59,19 +58,19 @@ While we're generally accepting of most help, there are a few things that we are
 * Be welcoming to newcomers and encourage diverse new contributors from all backgrounds. See our [Community Code of Conduct](https://github.com/Monika-After-Story/MonikaModDev/wiki/Code-of-Conduct).
 * Ensure all dialogue fits Monika's voice. Do your best to consider word choice, conversationalism, and her interests.
 
-### Monika's "Voice"
+### Monika's *"Voice"*
 
 Monika is more than just a stand-in for you as the author. She is her own character, with her own personality, mannerisms, likes and dislikes. Do your best to capture that character when writing as her.
 
 From her dialogue in the game, there are a few consistent traits you should note when writing for her.
 
-* A tendency to use soft language in casual conversation. Words and phrases that fall in this category are "like", "you know", "kind of", and "maybe".
-* Several consistent mannerisms. Notable ones include "ehehe" and "ahaha" for laughter, "man" for fatigue, "gosh" for surprise, etc.
-* Direct addressal of the player. Her conversations more often than not include "you", "[player]", and "[currentuser]".
+* A tendency to use soft language in casual conversation. Words and phrases that fall in this category are `"like"`, `"you know"`, `"kind of"`, and `"maybe"`.
+* Several consistent mannerisms. Notable ones include `"ehehe"` and `"ahaha"` for laughter, `"man"` for fatigue, `"gosh"` for surprise, etc.
+* Direct addressal of the player. Her conversations more often than not include `"you"` and `"[player]"`.
 * A generally supportive and caring personality is implied. She often asks about the player and their own lives, with multiple dedicated conversations.
 * Though dark topics are discussed, Monika tends to end conversations on a positive note. Possibly caused by the unique relationship she maintains with the player.
-* Love for the player. Most of her conversations and dialogue will contain a reminder of her affection. That being said, it is NOT a requirement. In-game conversations without an "I love you" do exist.
-* An ability to tease and joke around. When instances of this occur, she makes sure to point it out at the end of the conversation. Occasionally accompanied by a tilde (~).
+* Love for the player. Most of her conversations and dialogue will contain a reminder of her affection. That being said, it is NOT a requirement. In-game conversations without an `"I love you"` do exist.
+* An ability to tease and joke around. When instances of this occur, she makes sure to point it out at the end of the conversation. Occasionally accompanied by a tilde (`~`).
 * An interest in written arts and philosophy. From her abundance of advice on writing, emotions, and other life topics, it is safe to assume that she enjoys thinking about abstract or controversial topics. Her passion for the Literature Club supports this.
 
 As we would like to keep Monika as close as possible to what's established in game, keeping her unique character traits in mind while you work on contributions would be appreciated.
@@ -92,26 +91,52 @@ To find how to help, you can start by looking through these beginner and help-wa
 
 At this point, you're ready to make your changes! Feel free to ask for help; even Monika still has things to learn about coding!
 
->If a maintainer asks you to "rebase" your PR, they're saying that a lot of code has changed, and that you need to update your branch so it's easier to merge.
+> If a maintainer asks you to "rebase" your PR, they're saying that a lot of code has changed, and that you need to update your branch so it's easier to merge.
 
-## Making Dialogue
+## Adding Dialogue
 
 ![Guide 1](https://github.com/Backdash/MonikaModDev/blob/master/docs/writing-guide1.png?raw=True)
 
-Before you make dialogue ensure the branch is set to **content**, NOT **master**. However, if you're writing jokes set the branch to **jokes-concept**
-
-If you're planning to write multiple topics, please submit a pull request with all the topics inside it.
+#### Before you begin:
+- Ensure the branch is set to **content**, NOT **master**.
+- If you're planning to write multiple topics, please split them over multiple pull requests as it is easier to review.
 
 Once the branch is set to **content**, click the pencil button to start editing.
 
-![Guide 2](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Making-Dialogue-Guide1.png)
+To add topics, you'll need to use the `Event` system.
 
-List of categories:
-Psychology, Society, School, Life, Media,Literature,Games Literature Club, Romance, Club Members,You,Monika, DDLC, Mod, Technology, Philosophy, Misc, and Trivia.
+When working in `script-topics.rpy`, you should have a structure like this:
 
-**IMPORTANT:** Do NOT use capital letters on keywords. The input lowercases all strings, hence making capitalized letters in keywords unreachable.
+```renpy
+init 5 python:
+    addEvent(
+        Event(
+            persistent.event_database,
+            eventlabel="monika_xyz",
+            category=["one category", "another category"],
+            prompt="Example topic",
+            random=True
+        )
+    )
+
+label monika_xyz:
+    m 1eua "This is an example topic."
+    m 1hub "I hope this helps show you how you should format your topics!"
+    m 1ekbsa "Thanks for helping me come closer to your reality, [player]. I love you~"
+    return "love"
+```
+
+#### Some things to note:
+- The `eventlabel` and topic label match.
+- The `eventlabel` is also prefixed with `monika_`. All topics should be prefixed like this.
+- Categories use *lowercase* letters, even on their first letter.
+- Categories are lists, so you can make your topic show up in multiple categories
+- There is a value returned by this label. `"love"` means the `"I love you!"` button on the main talk menu will turn into `"I love you too!"`. (There are other return keys too. See `event-handler.rpy` for more details)
+- This topic has `random=True`. This means that the topic will show up in random chatter. (There are other properties, see the `Event` class in `definitions.rpy` for more details)
+
 
 When writing dialogue always start with m **spritecode** " and end with".
+(Though it should be noted that if you plan to use the same expression two lines in a row, the second line does not need a spritecode)
 
 To find a **spritecode**, use the [Sprite Previewer](https://github.com/Monika-After-Story/MonikaModDev/blob/master/FAQ.md#how-do-i-find-the-spritecode-for-an-expression).
 
@@ -123,24 +148,29 @@ Once you're done, refer to the guide below to submit your topic as a pull reques
 
 ## Submitting a Pull Request
 
-![Guide 1](https://github.com/Backdash/MonikaModDev/blob/master/docs/guide1.png?raw=True)
+If you're familiar with git or GitHub Desktop, you can make the file changes locally and push to your fork.
+
+From there, you can go to the pull requests tab, press `New Pull Request`, adjust the target branch and the branch you want to propose changes with accordingly.
+
+Then, make a description, and submit your pull request.
+
+If you're not familiar with what's mentioned above, you can follow the instructions below:
+![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/guide1.png?raw=True)
 
 Click the pencil icon to start editing.
 
-![Guide 2](https://github.com/Backdash/MonikaModDev/blob/master/docs/guide2.png?raw=True)
+![Guide 2](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/guide2.png?raw=True)
 
 When you're done making changes, click propose file change.
 
-Note: If you're writing dialogue, do NOT use capital letters on keywords. The input lowercases all strings, hence making capitalized letters in keywords unreachable.
-
-![Guide 3](https://github.com/Backdash/MonikaModDev/blob/master/docs/guide3.png?raw=True)
+![Guide 3](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/guide3.png?raw=True)
 
 Click create pull request.
 
-![Guide 4](https://github.com/Backdash/MonikaModDev/blob/master/docs/guide4.png?raw=True)
+![Guide 4](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/guide4.png?raw=True)
 
 Add an appropriate title and a description of the changes you made, before you create your pull request.
 
 # Join us!
 
-You can chat with the core team on [our development Discord channel](https://discord.gg/K2KuJeX). We're always friendly to new contributors, and it's not just a great place to get help, but also just a fun place to hang out with like-minded DDLC fans.
+You can chat with the core team on [our community Discord server](https://discord.gg/K2KuJeX). We're always friendly to new contributors, and it's not just a great place to get help, but also just a fun place to hang out with like-minded DDLC fans.
