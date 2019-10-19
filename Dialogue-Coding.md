@@ -25,7 +25,7 @@ Standard dialogue (dialogue that is brought up randomly or is trigger by the pla
 While "Topic" is used to refer to standard dialogue, the structure behind a topic is an `Event`. The `init 5` block is used to assign properties to these `Event`s as well as tell the system that an `Event` exists.
 
 The `Event` object can accept several properties, the most commonly used are shown here:
-```python
+```renpy
 init 5 python:
     addEvent(
         Event(
