@@ -1,6 +1,6 @@
 # Dialogue Structure
 
-```python
+```renpy
 init 5 python:
     addEvent(
         Event(
@@ -20,11 +20,11 @@ label monika_twitter:
 
 Standard dialogue (dialogue that is brought up randomly or is trigger by the player using the "Say/Hey Monika" option) known as a "topic". Topic creation consists of two parts: the `init 5 block` and the actual dialogue. The `init 5 block` assigns properties to the topic, which can change how the topic can be seen and where it can be found.
 
-## `Init 5 block`
+## The `init 5 python` block
 
-While "Topic" is used to refer to standard dialogue, the structure behind a topic is an "Event". The `init 5 block` is used to assign properties to these `Event`s as well as tell the system that an `Event` exists. 
+While "Topic" is used to refer to standard dialogue, the structure behind a topic is an `Event`. The `init 5` block is used to assign properties to these `Event`s as well as tell the system that an `Event` exists.
 
-The `init 5 block` can accept several properties, the most commonly used are shown here:
+The `Event` object can accept several properties, the most commonly used are shown here:
 ```python
 init 5 python:
     addEvent(
@@ -40,7 +40,7 @@ init 5 python:
     )
 ```
 
-Properties:
+#### Properties:
 * `eventlabel` - the label of your topic. This should correspond to the label used for the actual dialogue. Standard topics should use a label prefix of `monika_`. **This is required.**
 * `category` - category names this topic should belong to. This is used when viewing the topic in "Repeat Conversation" or "Say/Hey Monika"
 * `prompt` - text shown on the button that will trigger this topic. This is used when viewing the topic anywhere in the "Talk Menu"
@@ -70,47 +70,129 @@ For spritecodes, use the [Sprite Previewer](https://github.com/Monika-After-Stor
 
 ## Making Dialogue With Menus
 
-![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/writing-guide3.png)
+MAS uses its own form of menus, the structure to follow is as such:
+```renpy
+m expression "Question?{nw}"
+$ _history_list.pop()
+menu:
+    m "Question?{fast}"
 
-If you're writing dialogue with choices, simply write "menu":". All lines in a menu must be indented. 
-Dialogue in a particular choice must have an addtional indent. (**IMPORTANT**: Do NOT place an expression on the line that will serve as the question, it will make the game crash.)
+    "Option 1":
+        #Dialogue/code for this path
 
-The line below the menu will act as the question. Choices are on the same line, but end with a colon (:).
+    "Option 2":
+        #Dialogue/code for this path
 
-You don't necesasarily have to write as yes or no, it can be written in any way as long as it makes sense as a choice.
+    #...:
+        #...
+```
 
-## Using if, elif and else 
+#### Things to note:
+- The `{nw}` tag on the first Question line. This ensures the player sees the question before the options come up, and that they come up automatically.
+- The `$ _history_list.pop()` after the first question line. This makes sure that the question only appears once in the history tab.
+- The lack of `expression` on the second question line. Menus do not accept expressions inside them.
+- The `{fast}` tag on the second question line. This ensures that the line is shown instantly after the menu options come up.
 
-![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Coding-Dialogue-Guide2.png)
+## Using `if`, `elif` and `else`:
+`if` is used when you want to make code execute or dialogue show if the provided condition is `True`.
 
-If is used when a requirement is fulfilled, elif for a different requirement and else when no requirement is needed.
+`elif` is used *after* an `if`. It also has a condition on it and is evaluated if the condition above it is `False`.
 
-Use if seen_event("monika_insertlabelhere"): if you want the reader to only read some lines of dialogue that they have already seen, use if not seen_event("monika_insertlabelhere"): for the opposite.
+`else` is the *fallback* case. If none of the `if` or `elif` conditions evaluate to `True`, `else` is run. (Though it is not required to be chained with `if` or `elif`)
 
-Use if persistent.playername.lower()=='insertplayernamehere': for player names.
+#### Example:
+```python
+x = 3
+if x == 1:
+    print("x is 1!")
 
-## Forcing Readers To Go Through All choices With A Menu
+elif x == 3:
+    print("x is 3!")
 
-![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Dialogue-Code-1.png)
+#There can be more conditions between here
 
-Simply write what is shown above.
+else:
+    print("x isn't 1 or 3!")
+```
 
-You will need to label your choices accordingly.
+In this example, the `elif` block runs, and `"x is 3!"` would be printed.
 
-To go back to the choice menu use jump.
+NOTE: that equality comparisons are done by using `==` instead of `=`
 
-## Locking Topics and Having Different Responses When Revisiting a Topic
+If you're checking variable `string`s, use the following form:
 
-![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Coding-Dialogue-Guide3.png)
+```python
+if stringvar.lower() == "comparison":
+    pass
+```
+
+- This is done because `"Hello"` is __not__ the same as `"hello"`
+
+## Having Different Responses When Revisiting a Topic
+You can access the amount of times a topic has been seen using `mas_getEV("eventlabel").shown_count`. (NOTE: that `eventlabel` must be valid or you will get an error)
+
+To have dialogue change on different repeats of topics, you can check the shown count *during* a topic, as it is only updated after it has been seen.
+
+#### Example:
+```renpy
+label monika_example:
+    ev = mas_getEV("monika_example")
+
+    if ev.shown_count == 0:
+        m 1hub "This is the first time you've seen this topic!"
+
+    elif ev.shown_count == 1:
+        m 3eub "This is the second time you've seen this topic."
+
+    #You can keep going here
+
+    else:
+        m 1wud "Wow [player], you've seen this topic so many times!"
+    return
+```
 
 ## Using Conditionals
+The `conditional` property of an `Event` allows you to make your topic's `action` property to happen if the conditional evaluates to `True`.
 
-![Guide 1](https://github.com/Monika-After-Story/MonikaModDev/blob/master/docs/Coding-Dialogue-Guide4.png)
+#### Time based conditionals:
+If you would like your topic to be triggered at a certain time while the player is with Monika, `Event`s have two properties for this, a `start_date` and an `end_date` property.
 
-Conditionals are used when you want to make your topic avalaible for a limited time or when specific conditions have been acheived.
+These are can be `datetime.datetime` or `datetime.date` objects and will work in tandem with the conditional if it is present (It is possible to use start/end dates exclusively or conditionals exclusively)
 
-### Useful resources
+These properties also will make the `action` property happen.
 
-[Renpy's Text Styling documentation](https://www.renpy.org/doc/html/text.html#styling-and-text-tags)
+#### Possible actions are:
+- `EV_ACT_QUEUE` - *queues* an event
+- `EV_ACT_PUSH` - *pushes* an event (higher priority than queue)
+- `EV_ACT_RANDOM` - sets the event's `random` property to `True` (can be brought up in random chatter)
+- `EV_ACT_POOL` - sets the event's `pool` property to `True` (can be accessed through the `Hey [m_name]...` option in the `Talk` screen)
+- `EV_ACT_UNLOCK` - unlocks the event (NOTE: This only allows the event to be seen in the `repeat conversation` or `Hey [m_name]...` sections in the `Talk` screen)
 
+#### Things to note:
+- The conditional ***must*** be written as a `string`
+- The condition ***must*** also be able to be evaluated at `init 5` (You cannot use methods defined at higher init levels)
+- Using a start or end date will make the event's `prompt` (`eventlabel` if not present) show up on the calendar by default. (This can be avoided by using the `skipCalendar` parameter)
+- `end_date`s are ***not*** inclusive. `start_date`s *are*
 
+#### Example:
+```renpy
+init 5 python:
+    addEvent(
+        Event(
+            persistent.event_database,
+            eventlabel="monika_example",
+            prompt="The Southern hemisphere"
+            category=["misc"],
+            conditional="persistent._mas_pm_lives_south_hemisphere",
+            start_date=datetime.date(2019, 4, 15),
+            end_date=datetime.date(2019, 4, 16)
+            action=EV_ACT_PUSH
+        )
+    )
+
+label monika_example:
+    #dialogue
+    return
+```
+
+This example topic will be pushed if you tell Monika that you live in the Southern hemisphere and it is between April 15th and 16th in 2019.
