@@ -20,9 +20,9 @@ To add a suggestion, visit [this link](https://github.com/Backdash/MonikaModDev/
 ### New Dialogue, Art, or Music
 Adding new content to this game is easy, and doesn't require any specialized tools.
 
-To add new [random topics](https://github.com/Backdash/MonikaModDev/blob/content/Monika%20After%20Story/game/script-topics.rpy) and [greetings](https://github.com/Backdash/MonikaModDev/blob/content/Monika%20After%20Story/game/script-greetings.rpy), or to make changes, you can simply navigate to the appropriate file on the `content` branch of our github site and click the pencil icon in the upper right corner to begin making changes. For typo fixes, please instead find the appropriate file on the `enhancement` branch.  When you are finished, add a short message describing your changes, and click the green button labeled "Propose Changes." A collaborator will be notified, and will review your changes before merging them into the mod.
+To add new [random topics](https://github.com/Backdash/MonikaModDev/blob/content/Monika%20After%20Story/game/script-topics.rpy) and [greetings](https://github.com/Backdash/MonikaModDev/blob/content/Monika%20After%20Story/game/script-greetings.rpy), or to make changes, you can simply navigate to the appropriate file on the `content` branch of our github site and click the pencil icon in the upper right corner to begin making changes. For typo fixes, please instead find the appropriate issue for the current version and report them there.
 
-Now that monika's dialogue includes expressions, please use the [Sprite Previewer](https://github.com/Monika-After-Story/MonikaModDev/blob/master/FAQ.md#how-do-i-find-the-spritecode-for-an-expression) to pick appropriate expressions and poses for your topics. 
+Now that Monika's dialogue includes expressions, please use the [Sprite Previewer](https://github.com/Monika-After-Story/MonikaModDev/blob/master/FAQ.md#how-do-i-find-the-spritecode-for-an-expression) to pick appropriate expressions and poses for your topics. 
 
 For new game art or music, please open a ticket on [issues](https://github.com/Backdash/MonikaModDev/issues), and attach the files you'd like to submit. Again, a collaborator will look over your submission and figure out how best to use it in our game. To get an idea of what we might be needing, check for any open [art-related issues](https://github.com/Backdash/MonikaModDev/issues?q=is%3Aissue+is%3Aopen+label%3Aart).
 
@@ -36,7 +36,7 @@ For new game art or music, please open a ticket on [issues](https://github.com/B
 5. Consult the [open issues](https://github.com/Monika-After-Story/MonikaModDev/issues) and/or [visit our community Discord server](https://discord.gg/K2KuJeX) to find things to work on.
 6. Submit any changes as pull requests to the appropriate branch.
 
-All bug fixes and small typofixes should be based to `enhancement`. If a code change includes **any** sort of dialogue/art change, or changes to dialogue/art systems that would require adjustment of existing dialogue/art (**except for typo fixes**), then **base to `content`**.
+All bug fixes should be based to `enhancement`. If a code change includes **any** sort of dialogue/art change, or changes to dialogue/art systems that would require adjustment of existing dialogue/art, then **base to `content`**.
 
 ## Pitfalls to avoid
 
