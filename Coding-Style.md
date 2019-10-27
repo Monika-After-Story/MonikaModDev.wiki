@@ -21,13 +21,13 @@ Certain prefixes are reserved:
 - `i_greeting` - used for special interactive greetings
 - `ch30` - used for key chapter 30 labels
 - `monika` - used for nearly every monika topic
-- `joke` - used for the jokes system
 - `m_joke` - also used for the jokes sytem
 - `mas_poem` - used for poemgame system
 - `mas_compliment` - used for compliments
 - `mas_mood` - used for moods
 - `mas_story` - used for stories
 - `mas_apology` - used for non-generic apologies
+- `mas_song` - used for songs (suffix with `_long` for long songs)
 - `game` - used for most of the minigames
 - `vv` - used for update-related material
 - `v` - also used for update-related material
