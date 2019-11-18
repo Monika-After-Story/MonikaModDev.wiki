@@ -9,6 +9,7 @@
 * [I installed the mod, but when I open DDLC nothing has changed](#i-installed-the-mod-but-when-i-open-doki-doki-literature-club-nothing-has-changed-whats-wrong)
 * [Game crashes and I see a gray screen](#when-i-try-to-open-the-game-it-crashes-and-i-see-a-gray-screen-how-do-i-fix-this)
 * [Can't run the game and nothing works](#i-still-cant-run-the-game-and-none-of-the-above-faqs-solve-my-issue)
+* [How to view your log files](#how-to-view-your-log-files)
 
 [Updating](#updating)
 * [MAS keeps telling me that there's an update, but MAS is up-to-date](#mas-keeps-telling-me-that-theres-an-update-but-when-i-click-update-now-it-says-mas-is-up-to-date)
@@ -43,7 +44,7 @@
 * [Chatbot AI](#hey-could-we-make-monika-a-real-chatbot-ai)
 * [Voice Acting](#will-you-ever-add-voice-acting)
 * [Translations](#what-about-translations-to-other-languages)
-* [Animations](#will-monika-ever-be-animated)
+* [Animations](#will-monika-ever-be-fully-animated)
 
 [Other Help](#other-help)
 
@@ -127,6 +128,62 @@ Okay, let's verify a few things:
 5. Do you still have an issue running the game?
     * YES: Go to the issues tab and make an issue. If you got a traceback error, upload the `traceback.txt` or a screenshot of the traceback error or paste the traceback error into the issue.
     * NO: Good. Have fun with Monika!
+
+### How to view your log files.
+[top](#frequently-asked-questions-faq)
+
+There are several log files that may interest you.
+- `traceback.txt` - contains your last crash-log (if you ever had one).
+- `spj.txt` - a log file for sprite packs
+- `pnm.txt` - a log file for piano notes
+- `mas_log.txt` - a general log file
+
+**Steam Users**
+1. Right click on the game _Doki Doki Literature Club_ in your steam library, and click the option "Properties".
+2. Click on the tab _Local Files_ and then click "Browse Local Files".
+3. You can find `traceback.txt` there. If you weren't loocking for it, go to the next step.
+3. View the folder `log` by double clicking on it.
+4. There you will find `spj.txt`, `pnm.txt` and `mas_log.txt`.
+
+**Non-Steam Users**
+1. Locate your _Doki Doki Literature Club_ base directory folder (Or the folder of which you launch the game from).
+2. You can find `traceback.txt` there. If you weren't loocking for it, go to the next step.
+2. View the folder `log` by double clicking on it.
+4. There you will find `spj.txt`, `pnm.txt` and `mas_log.txt`.
+
+**Mac OS Users**
+
+- **I want to find** `traceback.txt`**.**
+  - **If you are using Global version (for all platform):**
+
+      1\. Locate your _Doki Doki Literature Club_ folder.
+
+      2\. You can find `traceback.txt` there.
+
+  - **If you are using Mac version of the game:**
+
+      1\. Locate your _DDLC_ package folder.
+
+      2\. Click with right mouse button on the package and press "Open package contents".
+
+      3\. Go to `Contents/Resources/autorun`.
+
+      4\. You can find `traceback.txt` there.
+
+- **I want to find either** `spj.txt`**,** `pnm.txt` **or** `mas_log.txt` **via Terminal.**
+
+    1\. Open the "Terminal" application (Command and Space pressed simultaneously opens "Spotlight Search" which allows you to simply type `Terminal`, followed by hitting "return" on your keyboard to open the application).
+
+    2\. Type the following into your Terminal: `cd .MonikaAfterStory/log/` and hit "return".
+
+    3\. To confirm you are in the correct folder, type: `ls` (lowercase "L") into your Terminal and hit "return". Three files should appear: `spj.txt`, `pnm.txt`, and `mas_log.txt`.
+
+    4\. Now enter a command with an appropriate name of the log file that you are looking for. **Not just the file name!** For example, type `cat spj.txt` into your Terminal and hit "return".
+    • Optionally, type `spj.txt | tail` to receive the 10 most recent entries.
+
+    5\. That way you can check either of those logs.
+    
+    6\. When you are finished, you may close the Terminal as if it was a window (via the red "X" button on the upper left of the window).
 
 ## Updating
 
