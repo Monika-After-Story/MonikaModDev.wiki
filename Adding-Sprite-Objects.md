@@ -13,7 +13,9 @@ Version 0.9.4 introduced adding sprites via JSON files.
 
 # Installing Sprite Packs
 
-Installing these sprite packs into your mod will be done the same way you installed the mod/manually install updates. The sprite pack zip file will be available alongside our releases [here](http://www.monikaafterstory.com/releases.html). The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install **while MAS is closed** and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install. This will correctly transfer the sprite pack files into the correct location for use in the mod once you relaunch. Repeat this for each sprite pack you wish to install.
+Installing these sprite packs into your mod will be done the same way you installed the mod/manually install updates. 
+1. Download the sprite pack zip file from our [releases page](http://www.monikaafterstory.com/releases.html). 
+2. The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install **while MAS is closed** and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install. 
 
 ## Troubleshooting Installation
  
@@ -29,20 +31,17 @@ Installing these sprite packs into your mod will be done the same way you instal
 4. Are you adding a hairstyle spritepack?
     1. **YES** - Hairstyles are not giftable, they should already be unlocked unless the sprite pack creator is using custom code to unlock them. You can find unlocked hairstyles in `Say > Appearance > Can you change your hairstyle`
     2. **NO** - continue to step 5.
-5. Does your gift end in `.gift`?
+5. Did you copy the files in the `gifts/` folder to your `characters/` folder?
     1. **YES** - continue to step 6.
-    2. **NO** - rename the gift so it ends in `.gift` and retry gifting.
-6. Does your computer hide file extensions?
-    1. **YES** - show file extensions, verify the gift actually ends in `.gift`, and retry gifting
-    2. **NO** - continue to step 7.
-7. Make an issue and include the following:
+    2. **NO** - copy the files in the `gifts/` folder to your `characters/` folder.
+6. Make an issue and include the following:
     * name of the spritepack you are trying to install
     * name of the gift you are trying to gift
     * `log/spj.txt` 
 
 # Using Sprite Packs In Game
 
-Each sprite in a sprite pack has an associated giftname. These can be found in the readme.txt files located in the root directory of the sprite pack zip. Create a gift with that giftname to unlock the sprite. **NOTE: Not every sprite object may be unlocked this way.** 
+Each sprite in a sprite pack has an associated giftname. Files with the appropriate giftnames are in the `gifts/` folder in a sprite pack. **NOTE: Not every sprite object may be unlocked this way.** 
 
 # Creating Sprite Packs
 
