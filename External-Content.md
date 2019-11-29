@@ -61,5 +61,8 @@ All submods, external development, translations, spritepacks, and pianonote pack
 ## @kkrosie123
 * [#4483](https://github.com/Monika-After-Story/MonikaModDev/issues/4483) - Music Checklist (Contains links to others)
 
+## @KarmaCreations
+* [#5047](https://github.com/Monika-After-Story/MonikaModDev/issues/5047) - Doki Doki Forever
+
 ## Others
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/pianonotes)
