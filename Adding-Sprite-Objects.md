@@ -15,21 +15,21 @@ Version 0.9.4 introduced adding sprites via JSON files.
 
 Installing these sprite packs into your mod will be done the same way you installed the mod/manually install updates. 
 1. Download the sprite pack zip file from our [releases page](http://www.monikaafterstory.com/releases.html). 
-2. The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install **while MAS is closed** and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install. 
+2. The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install **while MAS is closed** and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install.
 
 ## Troubleshooting Installation
  
 1. Did you copy the `mod_assets` folder of the spritepack you wanted to install into `game/`? Aka, there should **not** be a folder like `author-spritepackname` in `game/` nor `mod_assets/`.
-    1. **YES** - delete the `author-spritepackname` folder in your `game/` or `mod_assets/` and copy the `mod_assets` folder from the spritepack into your `game/` and retry gifting **tomorrow**.
+    1. **YES** - delete the `author-spritepackname` folder in your `game/` or `mod_assets/` and copy the `mod_assets` folder from the spritepack into your `game/`, try to gift again.
     2. **NO** - continue to step 2.
-2. Does `log/spj.txt` list the sprites you wanted to gift?
+2. Does `log/spj.txt` list the sprites you wanted to gift? (See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) if you don't know how to check your logs)
     1. **YES** - continue to step 3.
     2. **NO** - verify that you have installed the contents of a spritepack into `game/` correctly and if you installed a spritepack while MAS was running, say goodbye and reload.
-3. Does `log/spj.txt` contain any lines with `ERROR`? If you have already done this and the sprites still don't appear in the log, go to step 7.
-    1. **YES** - verify that you have installed the contents of a spritepack into `game/` correctly and retry **tomorrow**. If you have already done this and errors continue to show, go to step 8.
+3. Does `log/spj.txt` contain any lines with `ERROR`? If you have already done this and the sprites still don't appear in the log, go to step 6.
+    1. **YES** - verify that you have installed the contents of a spritepack into `game/` correctly and try again. If you have already done this and errors continue to show, go to step 6.
     2. **NO** - continue to step 4.
 4. Are you adding a hairstyle spritepack?
-    1. **YES** - Hairstyles are not giftable, they should already be unlocked unless the sprite pack creator is using custom code to unlock them. You can find unlocked hairstyles in `Say > Appearance > Can you change your hairstyle`
+    1. **YES** - Hairstyles are not giftable, they should already be unlocked unless the sprite pack creator is using custom code to unlock them. You can find unlocked hairstyles in `Hey, Monika... > Appearance... > Can you change your hairstyle?`
     2. **NO** - continue to step 5.
 5. Did you copy the files in the `gifts/` folder to your `characters/` folder?
     1. **YES** - continue to step 6.
