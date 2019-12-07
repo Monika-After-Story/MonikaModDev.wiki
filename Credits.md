@@ -7,12 +7,12 @@ We need to give credit where it’s due, please help by adding user names with n
 ### Active
 
 [ThePotatoGuy](https://github.com/ThePotatoGuy) - Project Lead (Coder/Writer)<br>
-[jmwall24](https://github.com/jmwall24) - Writer/Coder<br>
-[multimokia](https://github.com/multimokia) - Composer/Coder/Writer<br>
+[jmwall24](https://github.com/jmwall24) - Writing Department Lead<br>
+[multimokia](https://github.com/multimokia) - Event Department Lead; Composer/Coder/Writer<br>
 [Legendkiller21](https://github.com/Legendkiller21) - Coder<br>
 [MisterSimple](https://github.com/MisterSimple) - Writer<br>
 [Rai99](https://github.com/Rai99) - Writer<br>
-[Velius94](https://github.com/Velius94) - Artist/Coder/Writer<br>
+[Velius94](https://github.com/Velius94) - Artist/Writer<br>
 [Orcaramelo](https://github.com/Orcaramelo) - Artist<br>
 
 ### Inactive
