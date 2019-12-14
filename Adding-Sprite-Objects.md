@@ -9,7 +9,8 @@ Version 0.9.4 introduced adding sprites via JSON files.
 6. [Prog Points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#prog-points)
 7. [Gift Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#gift-reactions)
 8. [Available Exprops](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#available-exprops)
-9. [Version History](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#version-history)
+9. [ACSTemplates](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#acstemplates)
+10. [Version History](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#version-history)
 
 # Installing Sprite Packs
 
@@ -119,7 +120,9 @@ Requirements for submissions:
         "p4": "0",
         "p5": "*",
         "p6": "1"
-    }
+    },
+    "dlg_desc": "user-friendly accessory name",
+    "dlg_plural": false
 }
 ```
 
@@ -335,6 +338,7 @@ These properites are for only ACS sprites
     * This is used with `mux_type` to automatically determine what ACS to remove when trying to wear this ACS.
     * Generally, this should be used if you anticipate multiple versions of a similar ACS (ribbons, mugs).
     * If you need something akin to "tags", use `ex_props` instead.
+    * This is also used with the `ACSTemplate` system to default certain properties. See [ACSTemplates](#acstemplates) for more info.
     * Default: `None`
 * `mux_type`: (`list of strings`) list of ACS types that this ACS conflicts with
     * _optional_
@@ -351,6 +355,15 @@ These properites are for only ACS sprites
 * `arm_split`: (`object`) [PoseMap object](#posemap-object)
     * **required** if `rec_layer` is 8 (BSE) or 9 (ASE). ignored otherwise
     * each value should be a string. See [PoseMap object](#posemap-object) for more info.
+* `dlg_desc`: (`string`) user-friendly name of the accessory to be used in dialogue
+    * _optional_
+    * This is used in dialogue when referring to the accessory.
+    * This should be in lowercase.
+    * Must be provided with `dlg_plural`
+* `dlg_plural`: (`boolean`) determines if `dlg_desc` should be used with plural or singular adjectives/adverbs
+    * _optional_
+    * This is used in dialogue when referring to the accessory.
+    * Must be provided with `dlg_desc`
 
 ### Hair specific
 These properties are only for Hair sprites
@@ -553,14 +566,47 @@ All reaction labels **must** start with a call to `mas_getSpriteObjInfo` and end
 
 # Available Exprops
 
-| exprop            | acs?  | hair?     | clothes?  | effects   | value |
-| ---               | :---: | :---:     | :---:     | ---       | ---   |
-| `desired-ribbon`  |       |           | X         | forces a ribbon to be worn when switching to these clothes | `name` of the ribbon to wear, as a `string` |
-| `ribbon`          |       | X         |           | enables ribbons for this hairstyle | ignored |
-| `ribbon-off`      |       | X         |           | removes ribbon if worn when switching to this hairstyle | ignored |
-| `ribbon-restore`  |       | X         |           | restores previously used ribbon when switching to this hairstyle, if found | ignored |
+| exprop                | acs?  | hair?     | clothes?  | effects   | value |
+| ---                   | :---: | :---:     | :---:     | ---       | ---   |
+| `cosplay`             |       |           | X         | marks that these clothes are a cosplay | ignored |
+| `costume`             |       |           | X         | marks that these clothes are a costume | ignored |
+| `desired-ribbon`      |       |           | X         | forces a ribbon to be worn when switching to these clothes | `name` of the ribbon to wear, as a `string` |
+| `required-hair-prop`  | X     |           |           | limits this ACS to only be worn with hair that contains a specified exprop | the `ex_prop` desired by this ACS, as a `string`| 
+| `ribbon`              |       | X         |           | enables ribbons for this hairstyle | ignored |
+| `ribbon-like`         | X     |           |           | marks that this ACS should be considered similar to a ribbon, but is not a direct version of the main ribbon | ignored |
+| `ribbon-off`          |       | X         |           | removes ribbon if worn when switching to this hairstyle | ignored |
+| `ribbon-restore`      |       | X         |           | restores previously used ribbon when switching to this hairstyle, if found | ignored |
+| `twintails`           |       | X         |           | marks that this hair is a `twintail` hairstyle | ignored |
+
+# ACSTemplates
+
+`ACSTemplates` are used to default `mux_type` and `ex_props` given an `acs-type`. Custom `mux_types` and `ex_props` can still be provided via the JSONs, but they will **not** override defaults provided by the templates.
+
+Here is a list of the current templates and what they default.
+Items in all CAPS are described in the 2nd table.
+
+| `acs-type`            | defaulted `mux_type`  | defaulted `ex_props`  |
+| ---                   | ---                   | ---                   |
+| `bow`                 | `DEF_MUX_RB`          | `ribbon-like: True`   |
+| `headband`            | `DEF_MUX_HB`          |                       |
+| `headset`             | `DEF_MUX_HS`          |                       |
+| `left-hair-clip`      | `DEF_MUX_LHC`         | `left-hair-strand-eye-level: True` |
+| `left-hair-flower`    | `left-hair-flower`    | `left-hair-strand-eye-level: True` |
+| `mug`                 | `mug`                 |                       |
+| `necklace`            | `necklace`            | `bare collar: True`   |
+| `ribbon`              | `DEF_MUX_RB`          |                       |
+| `twin-ribbons`        | `DEF_MUX_RB`          | `twin-ribbon: True`, `ribbon-like: True`, `required-hair-prop: twintails` |
+| `wrist-bracelet`      | `wrist-bracelet`      | `bare wrist: True`    |
+
+| `item`        | `value`   |
+| ---           | ---       |
+| `DEF_MUX_RB`  | `ribbon`, `bow`, `twin-ribbons` |
+| `DEF_MUX_HB`  | `headband`, `headset`, `headphones` |
+| `DEF_MUX_HS`  | `headset`, `headphones`, `earphones`, `headband` |
+| `DEF_MUX_LHC` | `left-hair-clip` |
 
 # Version History
 
+* 0.10.2 - `ribbon-like`, `required-hair-prop`, `twintails`, `costume`, `cosplay` exprops added. `dlg_desc` and `dlg_plural` added. `ACSTemplates` added.
 * 0.10.0 - Updated to work with the new split-base system
 * 0.9.4 - Created
