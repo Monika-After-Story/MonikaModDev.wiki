@@ -585,28 +585,31 @@ All reaction labels **must** start with a call to `mas_getSpriteObjInfo` and end
 Here is a list of the current templates and what they default.
 Items in all CAPS are described in the 2nd table.
 
-| `acs-type`            | defaulted `mux_type`  | defaulted `ex_props`  |
-| ---                   | ---                   | ---                   |
-| `bow`                 | `DEF_MUX_RB`          | `ribbon-like: True`   |
-| `headband`            | `DEF_MUX_HB`          |                       |
-| `headset`             | `DEF_MUX_HS`          |                       |
-| `left-hair-clip`      | `DEF_MUX_LHC`         | `left-hair-strand-eye-level: True` |
-| `left-hair-flower`    | `left-hair-flower`    | `left-hair-strand-eye-level: True` |
-| `mug`                 | `mug`                 |                       |
-| `necklace`            | `necklace`            | `bare collar: True`   |
-| `ribbon`              | `DEF_MUX_RB`          |                       |
-| `twin-ribbons`        | `DEF_MUX_RB`          | `twin-ribbon: True`, `ribbon-like: True`, `required-hair-prop: twintails` |
-| `wrist-bracelet`      | `wrist-bracelet`      | `bare wrist: True`    |
+| `acs-type`                | defaulted `mux_type`  | defaulted `ex_props`  |
+| ---                       | ---                   | ---                   |
+| `bow`                     | `DEF_MUX_RB`          | `ribbon-like: True`   |
+| `headband`                | `DEF_MUX_HB`          |                       |
+| `headset`                 | `DEF_MUX_HS`          |                       |
+| `left-hair-clip`          | `DEF_MUX_LHC`         | `left-hair-strand-eye-level: True` |
+| `left-hair-flower`        | `left-hair-flower`, `left-hair-flower-ear` | `left-hair-strand-eye-level: True` |
+| `left-hair-flower-ear`    | `DEF_MUX_LHFE`        | `left-hair-strand-eye-level: True` |
+| `mug`                     | `mug`                 |                       |
+| `necklace`                | `necklace`            | `bare collar: True`   |
+| `ribbon`                  | `DEF_MUX_RB`          |                       |
+| `twin-ribbons`            | `DEF_MUX_RB`          | `twin-ribbon: True`, `ribbon-like: True`, `required-hair-prop: twintails` |
+| `wrist-bracelet`          | `wrist-bracelet`      | `bare wrist: True`    |
 
-| `item`        | `value`   |
-| ---           | ---       |
-| `DEF_MUX_RB`  | `ribbon`, `bow`, `twin-ribbons` |
-| `DEF_MUX_HB`  | `headband`, `headset`, `headphones` |
-| `DEF_MUX_HS`  | `headset`, `headphones`, `earphones`, `headband` |
-| `DEF_MUX_LHC` | `left-hair-clip` |
+| `item`            | `value`   |
+| ---               | ---       |
+| `DEF_MUX_RB`      | `ribbon`, `bow`, `twin-ribbons` |
+| `DEF_MUX_HB`      | `headband`, `headset`, `headphones` |
+| `DEF_MUX_HS`      | `headset`, `headphones`, `earphones`, `headband`, `left-hair-flower-ear` |
+| `DEF_MUX_LHC`     | `left-hair-clip` |
+| `DEF_MUX_LHFE`    | `headset`, `headphones`, `earphones`, `left-hair-flower-ear`, `left-hair-flower` |
 
 # Version History
 
+* 0.10.3 - updated `ACSTemplates` `left-hair-flower` and added `left-hair-flower-ear`
 * 0.10.2 - `ribbon-like`, `required-hair-prop`, `twintails`, `costume`, `cosplay` exprops added. `dlg_desc` and `dlg_plural` added. `ACSTemplates` added.
 * 0.10.0 - Updated to work with the new split-base system
 * 0.9.4 - Created
