@@ -386,7 +386,7 @@ These properties are only for Clothes sprites
     * **NOTE:** Dry running will **not** catch keys/values that **do not exist.** Instead, warnings are logged and properties altered to prevent crashes.
 * `giftname`: (`string`) Same as `giftname` in [ACS sprites](#acs-specific)
     * Same as `giftname` in [ACS sprites](#acs-specific)
-* `pose_arms`: (`object`) [PoseMap object[(#posemap-object)
+* `pose_arms`: (`object`) [PoseMap object](#posemap-object)
     * _optional_
     * See [PoseMap object](#posemap-object) for more info.
     * If not provided, then we use the internally defined `pose_arms` that follow the base sprites.
@@ -571,11 +571,13 @@ All reaction labels **must** start with a call to `mas_getSpriteObjInfo` and end
 | `cosplay`             |       |           | X         | marks that these clothes are a cosplay | ignored |
 | `costume`             |       |           | X         | marks that these clothes are a costume | ignored |
 | `desired-ribbon`      |       |           | X         | forces a ribbon to be worn when switching to these clothes | `name` of the ribbon to wear, as a `string` |
-| `required-hair-prop`  | X     |           |           | limits this ACS to only be worn with hair that contains a specified exprop | the `ex_prop` desired by this ACS, as a `string`| 
+| `excluded-hair-props` | X     |           |           | limits this ACS to only be worn with hair that do **not** contain any of the specified `ex_props` | list of `ex_props` to be excluded, as list of `string` |
+| `required-hair-prop`  | X     |           |           | limits this ACS to only be worn with hair that contains a specified `ex_props` | the `ex_prop` desired by this ACS, as a `string`| 
 | `ribbon`              |       | X         |           | enables ribbons for this hairstyle | ignored |
 | `ribbon-like`         | X     |           |           | marks that this ACS should be considered similar to a ribbon, but is not a direct version of the main ribbon | ignored |
 | `ribbon-off`          |       | X         |           | removes ribbon if worn when switching to this hairstyle | ignored |
 | `ribbon-restore`      |       | X         |           | restores previously used ribbon when switching to this hairstyle, if found | ignored |
+| `twin-ribbon`         | X     |           |           | marks that this ACS is a `twin-ribbon` based acs | ignored |
 | `twintails`           |       | X         |           | marks that this hair is a `twintail` hairstyle | ignored |
 
 # ACSTemplates
@@ -587,7 +589,8 @@ Items in all CAPS are described in the 2nd table.
 
 | `acs-type`                | defaulted `mux_type`  | defaulted `ex_props`  |
 | ---                       | ---                   | ---                   |
-| `bow`                     | `DEF_MUX_RB`          | `ribbon-like: True`   |
+| `bow`                     | `DEF_MUX_RB`          | `ribbon-like: True`, `excluded-hair-props: DEF_EXP_TT_EXCL` |
+| `bunny-scrunchie`         | `DEF_MUX_RB`          | `ribbon-like: True`, `excluded-hair-props: DEF_EXP_TT_EXCL` |
 | `headband`                | `DEF_MUX_HB`          |                       |
 | `headset`                 | `DEF_MUX_HS`          |                       |
 | `left-hair-clip`          | `DEF_MUX_LHC`         | `left-hair-strand-eye-level: True` |
@@ -601,7 +604,8 @@ Items in all CAPS are described in the 2nd table.
 
 | `item`            | `value`   |
 | ---               | ---       |
-| `DEF_MUX_RB`      | `ribbon`, `bow`, `twin-ribbons` |
+| `DEF_EXP_TT_EXCL` | `twintails` |
+| `DEF_MUX_RB`      | `ribbon`, `bow`, `twin-ribbons`, `bunny-scrunchie` |
 | `DEF_MUX_HB`      | `headband`, `headset`, `headphones` |
 | `DEF_MUX_HS`      | `headset`, `headphones`, `earphones`, `headband`, `left-hair-flower-ear` |
 | `DEF_MUX_LHC`     | `left-hair-clip` |
@@ -609,6 +613,7 @@ Items in all CAPS are described in the 2nd table.
 
 # Version History
 
+* 0.10.4 - updated `ACSTemplates` `left-hair-flower` and `bow`, added `bunny-scrunchie`. `excluded-hair-props` exprops added.
 * 0.10.3 - updated `ACSTemplates` `left-hair-flower` and added `left-hair-flower-ear`
 * 0.10.2 - `ribbon-like`, `required-hair-prop`, `twintails`, `costume`, `cosplay` exprops added. `dlg_desc` and `dlg_plural` added. `ACSTemplates` added.
 * 0.10.0 - Updated to work with the new split-base system
