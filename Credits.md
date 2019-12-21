@@ -75,7 +75,7 @@ Sir Nathan<br>
 [Finale](https://github.com/Olliesama) - Major commissioner<br>
 Iron-707 - Natsuki art / Monika sprites<br>
 Metisz<br>
-[Professor-JMO](https://github.com/Professor-JMO) - Former CAG<br>
+[Professor-JMO](https://github.com/Professor-JMO) - Community Artist<br>
 ShiNasty - islands art<br>
 SovietSpartan - Halloween outfits and CGs<br>
 [Trilasent](https://github.com/Trilasent) - Former CAG<br>
