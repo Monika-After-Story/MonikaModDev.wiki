@@ -63,6 +63,8 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 ## @KarmaCreations
 * [#5047](https://github.com/Monika-After-Story/MonikaModDev/issues/5047) - Doki Doki Forever
+* [#5103](https://github.com/Monika-After-Story/MonikaModDev/issues/5103) - Jingle Bells (NOTE: slightly broken because of a MAS Piano bug)
+* [#5120](https://github.com/Monika-After-Story/MonikaModDev/issues/5120) - Winter Wonderland
 
 ## Others
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/pianonotes)
