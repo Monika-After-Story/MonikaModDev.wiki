@@ -24,7 +24,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
 ## @multimokia 
 * [Auto Hair Change](https://github.com/multimokia/MAS-Submods/releases/tag/AHC_2.2) - Monika ties her hair up during the day, lets it down during the night on her own.
 * [Font Change](https://github.com/multimokia/MAS-Submods/releases/tag/FC_3.0) - Changes Monika's text into her poem font, along with the history text.
-* [Nightmusic](https://github.com/multimokia/MAS-Submods/releases/tag/NM_1.2) - Allows Monika to play a song in the evening while you spend time together. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/NightMusic/Night%20Music/README.md))
+* [Nightmusic](https://github.com/multimokia/MAS-Submods/releases/tag/NM_2.0) - Allows Monika to play a song in the evening while you spend time together. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/NightMusic/Night%20Music/README.md))
 * [Auto Weather Change](https://github.com/multimokia/MAS-Submods/releases/tag/AWC_1.5) - Makes the weather in MAS match the weather at your location. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/AutoWeatherChange/README.md))
 * [Auto Sun Times](https://github.com/multimokia/MAS-Submods/releases/tag/AST_1.0) - Makes sunrise/sunset times in MAS match your location. Requires `awc_utils.rpy` from *at least* [Auto Weather Change 1.1](https://github.com/multimokia/MAS-Submods/releases/tag/AWC_1.1)
 
