@@ -14,6 +14,7 @@
 [Updating](#updating)
 * [MAS keeps telling me that there's an update, but MAS is up-to-date](#mas-keeps-telling-me-that-theres-an-update-but-when-i-click-update-now-it-says-mas-is-up-to-date)
 * [Traceback about writelog missing after updating](#i-run-unstable-mas-from-a-steam-install-of-ddlc-and-got-a-traceback-about-writelog-missing-after-updating)
+* [Issues when updating from 0.10.4 and prior to 0.10.5 and newer](#i-have-some-error-after-updating-from-0104-and-prior-to-0105-and-newer)
 
 [Gameplay](#gameplay)
 * [Where are the minigames](#where-are-the-minigames-chess-hangman-piano)
