@@ -204,6 +204,19 @@ To resolve this:
 
 Steam's folders are often write-protected, and may interfere with RenPy's built in updater. This results in incomplete installs even though it'll appear that it was successful. If you want to participate in unstable updates, its best to use a version of DDLC not from steam. We recommend using the [Doki Doki Mod Manager](https://doki.space) for easy management of DDLC installs with mods.
 
+### I have (some error) after updating from 0.10.4 and prior to 0.10.5 and newer.
+[top](#frequently-asked-questions-faq)
+
+0.10.5 changed the structure of the `game/` folder. If you are having issues with the in-game updater or after using the in-game updater, follow these steps:
+1. Make a note of the spritepacks you have currently installed, if any.
+2. Delete the `game/mod_assets` folder, including its contents.
+3. Manually download the desired update and install it as you would normally.
+4. Reinstall any spritepacks you had installed as desired.
+
+**Don't worry**, this will **NOT** affect save data.
+
+If you are still having issues, follow [these steps](#i-still-cant-run-the-game-and-none-of-the-above-faqs-solve-my-issue)
+
 ## Gameplay
 
 ### Where are the minigames (chess, hangman, piano...)?
