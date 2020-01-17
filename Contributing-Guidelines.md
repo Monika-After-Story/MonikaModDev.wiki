@@ -34,9 +34,9 @@ For new game art or music, please open a ticket on [issues](https://github.com/B
 3. Make your changes to the code in your working directory using a code editor of your choice (Visual Studio Code is a good and lightweight editor).
 4. Copy the files you edited into the `/game` folder of the new MAS install and launch it. They will automatically be compiled and be ready to test when MAS loads.
 5. Consult the [open issues](https://github.com/Monika-After-Story/MonikaModDev/issues) and/or [visit our community Discord server](https://discord.gg/K2KuJeX) to find things to work on.
-6. Submit any changes as pull requests to the appropriate branch.
+6. Submit any changes as pull requests to the `content` branch.
 
-All bug fixes should be based to `enhancement`. If a code change includes **any** sort of dialogue/art change, or changes to dialogue/art systems that would require adjustment of existing dialogue/art, then **base to `content`**.
+**All code changes should be based to the `content` branch.**
 
 ## Pitfalls to avoid
 
