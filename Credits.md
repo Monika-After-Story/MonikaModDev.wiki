@@ -12,7 +12,6 @@ We need to give credit where it’s due, please help by adding user names with n
 [Legendkiller21](https://github.com/Legendkiller21) - Coder<br>
 [MisterSimple](https://github.com/MisterSimple) - Writer<br>
 [Rai99](https://github.com/Rai99) - Writer<br>
-[Velius94](https://github.com/Velius94) - Artist/Writer<br>
 [Orcaramelo](https://github.com/Orcaramelo) - Artist<br>
 
 ### Inactive
@@ -41,6 +40,7 @@ TheAloofPotato - Artist/Composer<br>
 [FaverosGema](https://github.com/FaverosGema) (Fave) - Writer<br>
 [juliathegolden](https://github.com/juliathegolden) - Writer<br>
 [Lucian](https://github.com/Lucian-Winters) - Writer<br>
+[Velius94](https://github.com/Velius94) - Artist<br>
 
 ## Notable Contributors
 
@@ -57,7 +57,7 @@ TDmarab2 - Pong<br>
 ### Art<br>
 
 ### Discord Community Artists<br>
-Currently vacant<br>
+[Professor-JMO](https://github.com/Professor-JMO)<br>
 
 ### Art Donors<br>
 [Difu](https://github.com/B-Difu)<br>
