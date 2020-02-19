@@ -1,3 +1,6 @@
+# UPDATE:
+**I will not be updating this anymore. There are too many changes to track. I will instead write a script to retrieve functions based on init level, but thats about it.**
+
 This page will be explanation of all the init levels we use in MAS, which should act as a helpful timeline of startup events.
 **NOTE:** While we previously listed functions/vars/constants/imports, we will no longer list those. Every `init` event will continue to be listed, but only summary information will be given instead of specifics. (If applicable)
 
