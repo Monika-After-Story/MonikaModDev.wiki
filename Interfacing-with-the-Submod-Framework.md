@@ -239,7 +239,7 @@ With args comes the following two functions:
 - This function allows you to set the args of a function plugin. Simply pass in the label/function it's assigned to, the function pointer itself, and a list of new args.
 
 It is also possible to unregister a plugin. Simply use the following function:
-*store.mas_submod_utils.*`unregisterFunction(key, _function)`:
+### *store.mas_submod_utils.*`unregisterFunction(key, _function)`:
 - This function will allow you to unregister a function plugin. Simply pass in the label/function it's assigned to and the function pointer itself, and it will no longer be mapped to that label/function.
 
 As mentioned above, it is possible to have function plugins also be mapped to a *function*.
