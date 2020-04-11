@@ -12,6 +12,7 @@ The wiki contains the following:
 * [External Content](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content)
 * [FAQ](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ)
 * [Installation and Readme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-and-Readme)
+* [Interfacing with the Submod Framework](https://github.com/Monika-After-Story/MonikaModDev/wiki/Interfacing-with-the-Submod-Framework)
 * [License and Team Salvato IP Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/License-and-Team-Salvato-Guidelines)
 * [Rules System](https://github.com/Monika-After-Story/MonikaModDev/wiki/Rules-System)
 * [Testing Flow/Bug Testing](https://github.com/Monika-After-Story/MonikaModDev/wiki/Testing-Flow-and-Bug-Testing)
