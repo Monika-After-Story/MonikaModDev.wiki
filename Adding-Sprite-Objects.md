@@ -70,10 +70,10 @@ Requirements for submissions:
 
 # JSON format
 
-## ACS
+## ACS (Regular)
 ```json
 {
-    "version": 2,
+    "version": 3,
     "type": 0,
     "name": "id-of-sprite",
     "img_sit": "base_filename_without_extension",
@@ -86,7 +86,8 @@ Requirements for submissions:
         "p3": "3",
         "p4": "4",
         "p5": "5",
-        "p6": "6"
+        "p6": "6",
+        "p7": "7"
     },
     "stay_on_start": true,
     "ex_props": {
@@ -97,9 +98,52 @@ Requirements for submissions:
         "thumb": "thumbnail_filename_without_extension",
         "group": "id-of-selection-group",
         "visible_when_locked": false,
-        "hover_dlg": [
-            "list of dialogue to show when hovered"
-        ],
+        "select_dlg": [
+            "list of dialogue to show when selected"
+        ]
+    },
+    "giftname": "gift_filename_without_extension",
+    "dryrun": false,
+    "rec_layer": 3,
+    "priority": 10,
+    "acs_type": "accessory-type",
+    "mux_type": [
+        "list-of-mutually-exclusive-types"
+    ],
+    "dlg_desc": "user-friendly accessory name",
+    "dlg_plural": false,
+    "keep_on_desk": false
+}
+```
+
+## ACS (Split)
+```json
+{
+    "version": 3,
+    "type": 0,
+    "name": "id-of-sprite",
+    "img_sit": "base_filename_without_extension",
+    "pose_map": {
+        "default": "0",
+        "l_default": "5",
+        "use_reg_for_l": false,
+        "p1": "1",
+        "p2": "2",
+        "p3": "3",
+        "p4": "4",
+        "p5": "5",
+        "p6": "6",
+        "p7": "7"
+    },
+    "stay_on_start": true,
+    "ex_props": {
+        "propname": "propvalue"
+    },
+    "select_info": {
+        "display_name": "User Friendly Name",
+        "thumb": "thumbnail_filename_without_extension",
+        "group": "id-of-selection-group",
+        "visible_when_locked": false,
         "select_dlg": [
             "list of dialogue to show when selected"
         ]
@@ -114,24 +158,26 @@ Requirements for submissions:
     ],
     "arm_split": {
         "default": "0",
-        "l_default": "1",
+        "l_default": "5",
         "use_reg_for_l": true,
-        "p1": "*",
+        "p1": "0",
         "p2": "",
-        "p3": "1",
-        "p4": "0",
-        "p5": "*",
-        "p6": "1"
+        "p3": "5",
+        "p4": "10",
+        "p5": "5^10",
+        "p6": "*",
+        "p7": "*"
     },
     "dlg_desc": "user-friendly accessory name",
-    "dlg_plural": false
+    "dlg_plural": false,
+    "keep_on_desk": false
 }
 ```
 
 ## Hair
 ```json
 {
-    "version": 2,
+    "version": 3,
     "type": 1,
     "name": "id-of-sprite",
     "img_sit": "base_filename_without_extension",
@@ -145,7 +191,8 @@ Requirements for submissions:
         "p3": true,
         "p4": false,
         "p5": true,
-        "p6": false
+        "p6": false,
+        "p7": false
     },
     "stay_on_start": true,
     "ex_props": {
@@ -156,22 +203,19 @@ Requirements for submissions:
         "thumb": "thumbnail_filename_without_extension",
         "group": "id-of-selection-group",
         "visible_when_locked": true,
-        "hover_dlg": [
-            "list of dialogue to show when hovered"
-        ],
         "select_dlg": [
             "list of dialogue to show when selected"
         ]
     },
     "unlock": true,
-    "dryrun": false,
+    "dryrun": false
 }
 ```
 
-# Clothes
+## Clothes
 ```json
 {
-    "version": 2,
+    "version": 3,
     "type": 2,
     "name": "id-of-sprite",
     "img_sit": "base_filename_without_extension",
@@ -210,62 +254,105 @@ Requirements for submissions:
         "bun": "def"
     },
     "pose_arms": {
-        "default": {
-            "both": "steepling",
-            "bback": false,
-            "bfront": true
+        "crossed": {
+            "tag": "crossed",
+            "layers": "5^10"
         },
-        "l_default": {
-            "both": "steepling",
-            "bback": false,
-            "bfront": true
+        "left-down": {
+            "tag": "down",
+            "layers": "0"
         },
-        "use_reg_for_l": false,
-        "p1": {
-            "both": "steepling",
-            "bback": false,
-            "bfront": true
+        "left-rest": {
+            "tag": "rest",
+            "layers": "10"
         },
-        "p2": {
-            "both": "crossed",
-            "bback": true,
-            "bfront": true
+        "right-down": {
+            "tag": "down",
+            "layers": "0"
         },
-        "p3": {
-            "left": "rest",
-            "lback": false,
-            "lfront": true,
-            "right": "restpoint",
-            "rback": false,
-            "rfront": true
+        "right-point": {
+            "tag": "point",
+            "layers": "0"
         },
-        "p4": {
-            "left": "down",
-            "lback": false,
-            "lfront": true,
-            "right": "pointright",
-            "rback": false,
-            "rfront": true
+        "right-restpoint": {
+            "tag": "restpoint",
+            "layers": "10"
         },
-        "p5": {
-            "left": "def",
-            "lback": false,
-            "lfront": true,
-            "right": "def",
-            "rback": true,
-            "rfront": true
+        "steepling": {
+            "tag": "steepling",
+            "layers": "10"
         },
-        "p6": {
-            "left": "down",
-            "lback": true,
-            "lfront": false,
-            "right": "down",
-            "rback": true,
-            "rfront": false
+        "def|left-def": {
+            "tag": "def",
+            "layers": "10"
+        },
+        "def|right-def": {
+            "tag": "def",
+            "layers": "5^10"
         }
     }
 }
 ```
+
+## Highlights
+Highlights are a way to add layers to a sprite that will not be affected by the filtering system. For example, this can be used to add glow to a sprite during night time.
+
+Here is a simplified example to add highlight layers to an ACS at night. (Only relevant properties are shown)
+```json
+{
+    "version": 3,
+    "type": 0,
+    "name": "glowingacs",
+    "img_sit": "glowingacs"
+    "pose_map": {
+        "default": "0",
+        "l_default": "5",
+        "p1": "0",
+        "p2": "1",
+        "p3": "0",
+        "p4": "2",
+        "p5": "5",
+        "p6": "0",
+        "p7": "1"
+    },
+    "highlight": {
+        "mapping": {
+            "0": {
+                "night": "0"
+            },
+            "1": {
+                "night": "1"
+            },
+            "2": {
+                "night": "2"
+            },
+            "5": {
+                "night": "5"
+            }
+        }
+    }
+}
+```
+
+This assumes the following:
+* The ACS has images using pose codes 0, 1, 2, and 5.
+* The ACS has highlights for those images.
+
+The resulting files to match with this JSON:
+* `acs-glowingacs-0.png`
+* `acs-glowingacs-0-h0.png` - highlight layer to apply for any pose using pose code `0`
+* `acs-glowingacs-1.png`
+* `acs-glowingacs-1-h1.png` - highlight layer to apply for any pose using pose code `1`
+* `acs-glowingacs-2.png`
+* `acs-glowingacs-2-h2.png` - highlight layer to apply for any pose using pose code `2`
+* `acs-glowingacs-5.png`
+* `acs-glowingacs-5-h5.png` - highlight layer to apply for any pose using pose code `5`
+
+**The highlight code does NOT need to match the pose code.** The example uses the same value for ease of organization. In general, highlight layers just need to have an `-h#` suffix where `#` is any arbitrary string.
+
+Additionally, Clothes and Hair have different mapping keys than ACS. More explanation is given in the [Highlight object](#highlight-object) section.
+
+For where to put the `highlight` property, see the [Object Explanation](#object-explanation) section below.
 
 ## Object Explanation:
 
@@ -274,7 +361,7 @@ These properties are for all sprite objects
 
 * `version`: (`int`) version of this sprite
     * **required**
-    * as of 0.10.0, this should be set to 2
+    * as of 0.11.0, this should be set to 3
 * `type`: (`int`) type of this sprite
     * **required**
     * Must be one of the following values:
@@ -308,6 +395,10 @@ These properties are for all sprite objects
     * _optional_
     * Allows the sprite object to be selectable via a selector. See [here](#selectable-object) for more info.
     * Default: `empty object`
+* `highlight`: (`object`) [Highlight object](#highlight-object) OR [HighlightSplit object](#highlightsplit-object) if Split ACS
+    * _optional_
+    * highlights are layers added to sprites that ignore the filtering system
+    * ACS with `arm_split` set should use [HighlightSplit objects](#highlightsplit-object)
 * `dryrun`: (`any`) Meta key that enables dryrun mode
     * _optional_
     * If provided, the sprite object will **not** be formally added to the database, but will be checked for errors/warnings. (aka a "dry run")
@@ -357,6 +448,7 @@ These properites are for only ACS sprites
 * `arm_split`: (`object`) [PoseMap object](#posemap-object)
     * **required** if `rec_layer` is 8 (BSE) or 9 (ASE). ignored otherwise
     * each value should be a string. See [PoseMap object](#posemap-object) for more info.
+    * if omitted, then this will make a regular ACS
 * `dlg_desc`: (`string`) user-friendly name of the accessory to be used in dialogue
     * _optional_
     * This is used in dialogue when referring to the accessory.
@@ -366,6 +458,9 @@ These properites are for only ACS sprites
     * _optional_
     * This is used in dialogue when referring to the accessory.
     * Must be provided with `dlg_desc`
+* `keep_on_desk`: (`boolean`) determines if this ACS should remain on the desk if Monika is not at the desk.
+    * _optional_
+    * Default: `false`
 
 ### Hair specific
 These properties are only for Hair sprites
@@ -388,9 +483,8 @@ These properties are only for Clothes sprites
     * **NOTE:** Dry running will **not** catch keys/values that **do not exist.** Instead, warnings are logged and properties altered to prevent crashes.
 * `giftname`: (`string`) Same as `giftname` in [ACS sprites](#acs-specific)
     * Same as `giftname` in [ACS sprites](#acs-specific)
-* `pose_arms`: (`object`) [PoseMap object](#posemap-object)
+* `pose_arms`: (`object`) [PoseArms object](#posearms-object)
     * _optional_
-    * See [PoseMap object](#posemap-object) for more info.
     * If not provided, then we use the internally defined `pose_arms` that follow the base sprites.
     
 ### PoseMap object
@@ -438,23 +532,27 @@ These properties are for PoseMap objects
     * _optional_
     * This is the "down" pose.
     * Default: `None`
+* `p7`: (`boolean | string | object`) vlaue to use for pose 7
+    * _optional_
+    * This is the "downleftpointright" pose
+    * Default: `None`
 
 Many of the values (except for `use_reg_for_l`) are different for each sprite type:
 * ACS:
     * `pose_map` - each value should be a string denoting an image code to use. For example, if set to "0", then the ACS is assumed to have an image like `acs-mug-0.png`
-    * `arm_split` - only used if the ACS's `rec_layer` is ASE or BSE. Each value should be one of the following strings (or the property can be omitted):
-        * "0" - this ACS has a back layer (`acs-mug-0-0.png`) for this pose
-        * "1" - this ACS has a front layer (`acs-mug-0-1.png`) for this pose
+    * `arm_split` - only used if the ACS's `rec_layer` is ASE or BSE. Each value should be a caret (^) delimeited stirng like: `5^10`. Available layer codes:
+        * "0" - this ACS has a body-0 or arms-0 (`acs-mug-0-0.png`) layer for this pose
+        * "1" - this ACS has a body-1 (`acs-mug-0-1.png`) layer for this pose
+        * "5" - this ACS has an arms-5 (`acs-mug-0-5.png`) layer for this pose
+        * "10" - this ACS has an arms-10 (`acs-mug-0-10.png`) layer for this pose
         * "" - this ACS has no layers for this pose (it is not rendered)
-        * "*" - this ACS has both back and front layers for this pose
+        * "*" - this ACS has all layers for this pose
 * Hair:
     * `pose_map` - each value should be either a boolean or a string, depending on the `mpm_type`
         * if `mpm_type` is 0, then each value should be a boolean. True denotes that the pose should be enabled, False means the pose should be disabled.
         * if `mpm_type` is 1, then each value should be a pose, as a string (see below). This pose is used instead of the actual pose.
 * Clothes:
     * `pose_map` - Same rules as Hair.
-    * `pose_arms` - each value should be a [MASPoseArms object](#masposearms-object)
-        * None/null values denote that no layers should be shown for this outfit in this pose.
 
 **Available Poses:**
 * `steepling` - stock pose from DDLC
@@ -462,6 +560,7 @@ Many of the values (except for `use_reg_for_l`) are different for each sprite ty
 * `restleftpointright` - steepling, except right hand points right
 * `pointright` - left arm is down, right arm extends far right and points right
 * `down` - both arms down
+* `downleftpointright` - left arm is down, right arm is rest and points right
 * `def|def` - default leaning with default arms
 
 ### Selectable object
@@ -480,12 +579,6 @@ These properties are for Selectable objects (`select_info`)
     * _optional_
     * True will allow the sprite to appear in the selector menu when its locked. False will only allow this to appear when it is unlocked.
     * Default: `True`
-* `hover_dlg`: (`list of strings`) list of lines Monika should say when the mouse hovers over this sprite
-    * _optional_
-    * Each string is treated as a separate message, picked randomly.
-    * There is support for substitutions (aka using square brackets), but its limited to global variables.
-    * Expression is **not** adjustable per line. In general, `1eua` is used.
-    * Default: `None`
 * `select_dlg`: (`list of strings`) list of lines Monika should say when this sprite has been selected
     * _optional_
     * Each string is treated as a separate message, picked randomly.
@@ -494,41 +587,109 @@ These properties are for Selectable objects (`select_info`)
     * When the sprite has been "selected", Monika changes to wear the sprite.
     * Default: `None`
     
-### MASPoseArms object
-These properties are for MASPoseArms objects
+### PoseArms object
+This is a mapping of all available arms.
+Any ommitted arm means that no layers should be shown for that arm.
+An empty object means these clothes have no arm layers.
 
-* `both`: (`string`) name of the double arms to use for this pose
+* `crossed`: (`object`) [PoseArm object](#posearm-object)
     * _optional_
-    * this should be set if arms for this pose are baked into the same image
-    * This is used in the sprite string like: `arms-<both>-0.png`
-* `bboth`: (`boolean`) determines if the `both` image has a back layer 
+    * pose arm data to use for crossed arms
+* `left-down`: (`object`) [PoseArm object](#posearm-object)
     * _optional_
-    * True denotes that `both` has a back layer. (`arms-<both>-0.png`)
-* `bfront`: (`boolean`) determines if the `both` image has a front layer
+    * pose arm data to use for the left down arm
+* `left-rest`: (`object`) [PoseArm object](#posearm-object)
     * _optional_
-    * True denotes that `both` has a front layer. (`arms-<both>-1.png`)
-* `left`: (`string`) name of the left arm to use for this pose
+    * pose arm data to use for the left rest arm
+* `right-down`: (`object`) [PoseArm object](#posearm-object)
     * _optional_
-    * this should be set if the arms for this pose are separated into 2 images
-    * This is used in the sprite string like: `arms-left-<left>-0.png`
-* `lback`: (`boolean`) determines if the `left` image has a back layer
+    * pose arm data to use for the right down arm
+* `right-point`: (`object`) [PoseArm object](#posearm-object)
     * _optional_
-    * True denotes that `left` has a back layer. (`arms-left-<left>-0.png`)
-* `lfront`: (`boolean`) determines if the `left` image has a front layer
+    * pose arm data to use for the right point arm
+* `right-restpoint`: (`object`) [PoseArm object](#posearm-object)
     * _optional_
-    * True denotes that `left` has a front layer. (`arms-left-<left>-1.png`)
-* `right`: (`string`) name of the right arm to use for this pose
+    * pose arm data to use for the right restpoint arm
+* `steepling`: (`object`) [PoseArm object](#posearm-object)
     * _optional_
-    * this should be set if the arms for this pose are separated into 2 images
-    * This is used in the sprite string like: `arms-right-<right>-0.png`
-* `rback`: (`boolean`) determines if the `right` image has a back layer
+    * pose arm data to use for steepling arms
+* `def|left-def`: (`object`) [PoseArm object](#posearm-object)
     * _optional_
-    * True denotes that `right` has a back layer. (`arms-right-<right>-0.png`)
-* `rfront`: (`boolean`) determines if the `right` image has a front layer
+    * pose arm data to use for leaning-def-left-def arm
+* `def|right-def`: (`object`) [PoseArm object](#posearm-object)
     * _optional_
-    * True denotes that `right` has a front layer. (`arms-right-<right>-1.png`)
+    * pose arm data to use for leaning-def-right-def arm
 
-If `both` is provided, `left` and `right` are ignored. If `both` is **not** provided, `left` and `right` are used. Warnings are logged if none of the strings are provided (`both`, `left`, `right`)
+### PoseArm object
+Represntation of a single arm.
+
+* `tag`: (`string`) name of the arm string to use when rendering this arm
+    * **required**
+    * used in format like `arms-<tag>` or `arms-left/right-<tag>`
+* `layers`: (`string`) a caret (^) delimited string denoting layers for this arm
+    * **required**
+    * acceptable values:
+        * "*" - this arm exists on all layers
+        * "0" - this arm exists on the 0 layer
+        * "5" - this arm exists on the 5 layer
+        * "10" - this arm exists on the 10 layer
+        * "" - this arm does not exist on any layer
+    * delimited string should look like `5^10`
+* `highlight`: (`object`) [Highlight object](#highlight-object)
+    * _optional_
+    * highlights to use for this arm
+
+### HighlightSplit object
+Highlight split objects are only for `Split ACS`. Keys should be the same as the values used in the `pose_map`. Values should be [Highlight object](#highlight-object)s.
+
+### Highlight object
+
+* `default`: (`object`) [Filter object](#filter-object)
+    * _optional_
+    * default highlights to apply
+    * This should be rarely used.
+* `mapping`: (`object`) dictionary-based object.
+    * _optional_
+    * Keys will vary based on containing object.
+    * Values should be [Filter object](#filter-object)s
+
+Keys for Highlight objects will vary based on the objecting containing the `highlight` property.
+All keys are strings.
+* ACS
+    * keys should be the same as values used in the `pose_map` property.
+* Hair
+    * `front` - highlights to apply to the front layer of a hair object
+    * `back` - highlights to apply to the back layer of a hair object
+    * `def|front` - highlights to apply to the front leaning layer of a hair object
+    * `def|back` - highlights to apply to the back leaning layer of a hair object
+* Clothes
+    * `0` - highlights to apply to the body-0 layer of a clothes object
+    * `1` - highlights to apply to the body-1 layer of a clothes object
+    * `def|0` - highlights to apply to the body-0 leaning layer of a clothes object
+    * `def|1` - highlights to apply to the body-1 leaning layer of a clothes object
+* PoseArm object
+    * `0` - highlights to apply to the arm-0 layer of an arm object
+    * `5` - highlights to apply to the arm-5 layer of an arm object
+    * `10` - highlights to apply to the arm-10 layer of an arm object
+* HighlightSplit object
+    * `0` - highlights to apply to the acs-0 layer
+    * `1` - highlights to apply to the acs-1 layer
+    * `5` - highlights to apply to the acs-5 layer
+    * `10` - highlights to apply to the acs-10 layer
+
+### Filter object
+Filter objects map specific filters to highlight codes, which determine which highlight layer to use depending on the current filter. These highlight codes are appended to the end of files (before extension) as `-h#`, where `#` is the code.
+
+* `default`: (`string`) default highlight code to use
+    * _optional_
+    * always applied regardless of filter
+    * this should be rarely used
+* `day`: (`string`) highlight code to use for the day filter
+    * _optional_
+    * applied when the day filter is used
+* `night`: (`string`) highlight code to use for the night filter
+    * _optional_
+    * applied when the night filter is used
 
 # File locations
 
@@ -568,23 +729,38 @@ All reaction labels **must** start with a call to `mas_getSpriteObjInfo` and end
 
 # Available Exprops
 
-| exprop                | acs?  | hair?     | clothes?  | effects   | value |
-| ---                   | :---: | :---:     | :---:     | ---       | ---   |
-| `cosplay`             |       |           | X         | marks that these clothes are a cosplay | ignored |
-| `costume`             |       |           | X         | marks that these clothes are a costume | ignored |
-| `desired-ribbon`      |       |           | X         | forces a ribbon to be worn when switching to these clothes | `name` of the ribbon to wear, as a `string` |
-| `excluded-hair-props` | X     |           |           | limits this ACS to only be worn with hair that do **not** contain any of the specified `ex_props` | list of `ex_props` to be excluded, as list of `string` |
-| `required-hair-prop`  | X     |           |           | limits this ACS to only be worn with hair that contains a specified `ex_props` | the `ex_prop` desired by this ACS, as a `string`| 
-| `ribbon`              |       | X         |           | enables ribbons for this hairstyle | ignored |
-| `ribbon-like`         | X     |           |           | marks that this ACS should be considered similar to a ribbon, but is not a direct version of the main ribbon | ignored |
-| `ribbon-off`          |       | X         |           | removes ribbon if worn when switching to this hairstyle | ignored |
-| `ribbon-restore`      |       | X         |           | restores previously used ribbon when switching to this hairstyle, if found | ignored |
-| `twin-ribbon`         | X     |           |           | marks that this ACS is a `twin-ribbon` based acs | ignored |
-| `twintails`           |       | X         |           | marks that this hair is a `twintail` hairstyle | ignored |
+| exprop                    | acs?  | hair?     | clothes?  | effects   | value |
+| ---                       | :---: | :---:     | :---:     | ---       | ---   |
+| `bare-right-shoulder`     |       |           | X         | marks that these clothes have a bare right shoulder | ignored |
+| `cosplay`                 |       |           | X         | marks that these clothes are a cosplay | ignored |
+| `costume`                 |       |           | X         | marks that these clothes are a costume | ignored |
+| `desired-ribbon`          |       |           | X         | forces a ribbon to be worn when switching to these clothes | `name` of the ribbon to wear, as a `string` |
+| `drink`                   | X     |           |           | marks that this ACS is a drink item | ignored |
+| `excluded-clothes-props`  |       | X         |           | limits this ACS to only be worn with clothes that do **not** contain any of the specified `ex_props` | list of `ex_props` to be excluded, as list of `string` |
+| `excluded-hair-props`     | X     |           |           | limits this ACS to only be worn with hair that do **not** contain any of the specified `ex_props` | list of `ex_props` to be excluded, as list of `string` |
+| `food`                    | X     |           |           | marks that this ACS is a food item | ignored |
+| `left-desk-acs`           | X     |           |           | marks that this ACS is on Monika's left side on the desk. Used to avoid stacking ACS on the same spot| ignored |
+| `lingerie`                |       |           | X         | marks that these clothes are lingerie | ignored |
+| `no-tails`                |       | X         |           | marks that this hair has no tails | ignored |
+| `required-clothes-prop`   |       | X         |           | limits this Hair to only be worn with clothes that contain a specificed `ex_props` | the `ex_prop` desired by this Hair, as a `string` |
+| `required-hair-prop`      | X     |           |           | limits this ACS to only be worn with hair that contains a specified `ex_props` | the `ex_prop` desired by this ACS, as a `string`| 
+| `ribbon`                  |       | X         |           | enables ribbons for this hairstyle | ignored |
+| `ribbon-like`             | X     |           |           | marks that this ACS should be considered similar to a ribbon, but is not a direct version of the main ribbon | ignored |
+| `ribbon-off`              |       | X         |           | removes ribbon if worn when switching to this hairstyle | ignored |
+| `ribbon-restore`          |       | X         |           | restores previously used ribbon when switching to this hairstyle, if found | ignored |
+| `tiedstrand`              |       | X         |           | marks that this hair is a `tiedstrand` hairstyle | ignored |
+| `twin-ribbon`             | X     |           |           | marks that this ACS is a `twin-ribbon` based acs | ignored |
+| `twintails`               |       | X         |           | marks that this hair is a `twintail` hairstyle | ignored |
 
 # ACSTemplates
 
-`ACSTemplates` are used to default `mux_type` and `ex_props` given an `acs-type`. Custom `mux_types` and `ex_props` can still be provided via the JSONs, but they will **not** override defaults provided by the templates.
+`ACSTemplates` are used to default certain props. Custom props can still be provided via JSONs, but they will **not** override defaults provided by the templates.
+**NOTE:** ACSTemplates may not be completely updated as of 0.11.0. I will be separating these (and exprops) to a separate page that will be auto-generated.
+
+Templatable props:
+* `mux_type`
+* `ex_props`
+* `keep_on_desk`
 
 Here is a list of the current templates and what they default.
 Items in all CAPS are described in the 2nd table.
@@ -607,14 +783,17 @@ Items in all CAPS are described in the 2nd table.
 | `item`            | `value`   |
 | ---               | ---       |
 | `DEF_EXP_TT_EXCL` | `twintails` |
-| `DEF_MUX_RB`      | `ribbon`, `bow`, `twin-ribbons`, `bunny-scrunchie` |
-| `DEF_MUX_HB`      | `headband`, `headset`, `headphones` |
-| `DEF_MUX_HS`      | `headset`, `headphones`, `earphones`, `headband`, `left-hair-flower-ear` |
+| `DEF_MUX_RB`      | `ribbon`, `bow`, `bunny-scrunchie`, `hat`, `s-type-ribbon`, `twin-ribbons` |
+| `DEF_MUX_HAT`     | `hat`, `bow`, `bunny-scrunchie`, `earphones`, `front-hair-flower-crown`, `headband`, `headphones`, `headset`, `left-hair-flower`, `ribbon`, `s-type-ribbon`, `twin-tibbons` |
+| `DEF_MUX_HB`      | `headband`, `hat`, `headphones`, `headset` |
+| `DEF_MUX_HS`      | `headset`, `earphones`, `hat`, `headband`, `headphones`, `left-hair-flower-ear` |
+| `DEF_MUX_LD`      | `chocs`, `plate`, `plush_q` |
 | `DEF_MUX_LHC`     | `left-hair-clip` |
-| `DEF_MUX_LHFE`    | `headset`, `headphones`, `earphones`, `left-hair-flower-ear`, `left-hair-flower` |
+| `DEF_MUX_LHFE`    | `left-hair-flower-ear`, `earphones`, `front-hair-flower-crown`, `hat`, `headset`, `headphones`, `left-hair-flower` |
 
 # Version History
 
+* 0.11.0 - added `keep_on_desk` property to `ACSTemplates`. Removed `hover_dlg` from JSONs. Added `highlight` to JSONs. Updated `pose_arms` for JSONs. Added exprops `bare-right-shoulder`, `drink`, `excluded-clothes-props`, `food`, `left-desk-acs`, `lingerie`, `no-tails`, `required-clothes-prop`, `tiedstrand`
 * 0.10.4 - updated `ACSTemplates` `left-hair-flower` and `bow`, added `bunny-scrunchie`. `excluded-hair-props` exprops added.
 * 0.10.3 - updated `ACSTemplates` `left-hair-flower` and added `left-hair-flower-ear`
 * 0.10.2 - `ribbon-like`, `required-hair-prop`, `twintails`, `costume`, `cosplay` exprops added. `dlg_desc` and `dlg_plural` added. `ACSTemplates` added.
