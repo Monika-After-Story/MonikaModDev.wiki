@@ -303,7 +303,7 @@ Here is a simplified example to add highlight layers to an ACS at night. (Only r
     "version": 3,
     "type": 0,
     "name": "glowingacs",
-    "img_sit": "glowingacs"
+    "img_sit": "glowingacs",
     "pose_map": {
         "default": "0",
         "l_default": "5",
@@ -417,9 +417,11 @@ These properites are for only ACS sprites
         * 4 - between body and front hair (`BFH_ACS`)
         * 5 - between front hair and facial expressions (`AFH_ACS`)
         * 6 - between body and back arms (`BBA_ACS`)
-        * 7 - between back arms and boobs (`BAB_ACS`)
+        * 7 - between middle arms and boobs (`MAB_ACS`)
         * 8 - between base body and clothes (`BSE_ACS`)
         * 9 - between base arms and clothes (`ASE_ACS`)
+        * 10 - between base arms and table (`BAT_ACS`)
+        * 11 - between middle arms and table (`MAT_ACS`)
     * This will force the ACS to only be rendered in this layer.
     * Default: `2` (`PST_ACS`)
 * `priority`: (`int`) render priority
