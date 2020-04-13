@@ -75,12 +75,12 @@ To bind this to your submod, pass in the name of the screen as a string to the `
 
 For example, let's say we made the following screen our settings screen:
 ```renpy
+# don't name your pane like this tho, use unique name
 screen submod_screen():
     vbox:
         box_wrap False
         xfill True
         xmaximum 1000
-
 
         hbox:
             style_prefix mas_ui.cbx_style_prefix
@@ -104,6 +104,42 @@ init -990 python in mas_submod_utils:
         version_updates={}
     )
 ```
+
+You can use tooltips for buttons on your setting pane, and they will be shown on the main submod screen.
+The submod screen already has a tooltip defined, all we need to do is get the screen, get the tooltip and adjust its value.
+
+This is how we do it in our example:
+```renpy
+screen submod_screen():
+    python:
+        submods_screen = store.renpy.get_screen("submods", "screens")
+
+        if submods_screen:
+            _tooltip = submods_screen.scope.get("tooltip", None)
+        else:
+            _tooltip = None
+
+    vbox:
+        box_wrap False
+        xfill True
+        xmaximum 1000
+
+        hbox:
+            style_prefix mas_ui.cbx_style_prefix
+            box_wrap False
+
+            if _tooltip:
+                textbutton _("Switch setting #1"):
+                    action NullAction()
+                    hovered SetField(_tooltip, "value", "You will see this text while hovering over the button")
+                    unhovered SetField(_tooltip, "value", _tooltip.default)
+
+            else:
+                textbutton _("Switch setting #1"):
+                    action NullAction()
+```
+It's quite a big structure, but allows you to safely change tooltips for buttons on your screen. As you can see, you'll need to define 2 varians for each button: with the tooltip and without it (as a fallback in case we fail to get the screen for some reason). Notice that we change the tooltip via `SetField`.
+On the `hovered` action, we'll set the tooltip to our value, on `unhovered`, we'll set it back to its default value with `_tooltip.default`.
 
 ## Creating Update scripts:
 Creating update scripts is likely the most complex aspect of the submod framework.
