@@ -141,8 +141,10 @@ screen submod_screen():
 It's quite a big structure, but it allows you to safely change tooltips for buttons on your screen.
 
 As you can see, you'll need to define 2 variants for each button:
-- With the tooltipwithout it (as a fallback in case we fail to get the screen for some reason). Notice that we change the tooltip via `SetField`.
-On the `hovered` action, we'll set the tooltip to our value, on `unhovered`, we'll set it back to its default value with `_tooltip.default`.
+- With the tooltip
+- Without the tooltip (as a fallback in case we fail to get the screen for some reason). Notice that we change the tooltip via `SetField`.
+
+On the `hovered` action, we'll set the tooltip to our value, on `unhovered`, we'll set it back to its default value using `_tooltip.default`.
 
 ## Creating Update scripts:
 Creating update scripts is likely the most complex aspect of the submod framework.
