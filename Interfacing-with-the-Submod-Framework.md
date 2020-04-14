@@ -75,7 +75,7 @@ To bind this to your submod, pass in the name of the screen as a string to the `
 
 For example, let's say we made the following screen our settings screen:
 ```renpy
-# don't name your pane like this tho, use unique name
+#Don't actually name your screen like this. Use something unique
 screen submod_screen():
     vbox:
         box_wrap False
@@ -138,7 +138,10 @@ screen submod_screen():
                 textbutton _("Switch setting #1"):
                     action NullAction()
 ```
-It's quite a big structure, but allows you to safely change tooltips for buttons on your screen. As you can see, you'll need to define 2 varians for each button: with the tooltip and without it (as a fallback in case we fail to get the screen for some reason). Notice that we change the tooltip via `SetField`.
+It's quite a big structure, but it allows you to safely change tooltips for buttons on your screen.
+
+As you can see, you'll need to define 2 variants for each button:
+- With the tooltipwithout it (as a fallback in case we fail to get the screen for some reason). Notice that we change the tooltip via `SetField`.
 On the `hovered` action, we'll set the tooltip to our value, on `unhovered`, we'll set it back to its default value with `_tooltip.default`.
 
 ## Creating Update scripts:
