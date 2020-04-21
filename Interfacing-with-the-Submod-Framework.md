@@ -83,7 +83,7 @@ screen submod_screen():
         xmaximum 1000
 
         hbox:
-            style_prefix mas_ui.cbx_style_prefix
+            style_prefix "check"
             box_wrap False
 
             textbutton _("Switch setting #1") action NullAction()
@@ -125,7 +125,7 @@ screen submod_screen():
         xmaximum 1000
 
         hbox:
-            style_prefix mas_ui.cbx_style_prefix
+            style_prefix "check"
             box_wrap False
 
             if _tooltip:
@@ -142,8 +142,9 @@ It's quite a big structure, but it allows you to safely change tooltips for butt
 
 As you can see, you'll need to define 2 variants for each button:
 - With the tooltip
-- Without the tooltip (as a fallback in case we fail to get the screen for some reason). Notice that we change the tooltip via `SetField`.
+- Without the tooltip (as a fallback in case we fail to get the screen for some reason).
 
+Notice that we change the tooltip via `SetField`.
 On the `hovered` action, we'll set the tooltip to our value, on `unhovered`, we'll set it back to its default value using `_tooltip.default`.
 
 ## Creating Update scripts:
