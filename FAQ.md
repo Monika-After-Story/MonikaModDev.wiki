@@ -5,7 +5,7 @@
 [Installation](#installation)
 * [Is there a guide for installing MAS](#is-there-a-guide-for-installing-mas)
 * [What do I need to play Monika After Story](#what-do-i-need-to-play-monika-after-story)
-* [Where do I put the files for Monika After Story](#where-do-put-the-files-for-monika-after-story)
+* [Where do I put the files for Monika After Story](#where-do-i-put-the-files-for-monika-after-story)
 * [I installed the mod, but when I open DDLC nothing has changed](#i-installed-the-mod-but-when-i-open-doki-doki-literature-club-nothing-has-changed-whats-wrong)
 * [Game crashes and I see a gray screen](#when-i-try-to-open-the-game-it-crashes-and-i-see-a-gray-screen-how-do-i-fix-this)
 * [Can't run the game and nothing works](#i-still-cant-run-the-game-and-none-of-the-above-faqs-solve-my-issue)
