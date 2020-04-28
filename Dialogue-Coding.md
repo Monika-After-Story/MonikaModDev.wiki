@@ -46,27 +46,125 @@ init 5 python:
 * `prompt` - text shown on the button that will trigger this topic. This is used when viewing the topic anywhere in the "Talk Menu"
 * `random` - True will allow this topic to be shown randomly. This should be used for topics where Monika initiates the conversation.
 * `pool` - True will allow this topic to appear in the Unseen menu as well as the "Say/Hey Monika" menu. This should be used for topics where the player initiates the conversation.
-* `aff_range` - this limits the availability of the topic based on Monika's current affection. Using `None` will specify unlimited range, so using `(mas_aff.NORMAL, None)` means that the topic is available from NORMAL affection and above. Available affection levels:
-    * `BROKEN` - Monika appears broken
-    * `DISTRESSED` - Monika looks sad
-    * `UPSET` - Monika shows a neutral, uninterested expression. **This does not mean the literal meaning of upset**
-    * `NORMAL` - standard affection. Monika has the standard smile (1eua)
-    * `HAPPY` - Monika shows happier expressions
-    * `AFFECTIONATE` - Monika is affectionate
-    * `ENAMORED` - Monika is enamored with the player
-    * `LOVE` - Monika is completely comfortable with the player
+* `aff_range` - this limits the availability of the topic based on Monika's current affection. Using `None` will specify unlimited range, so using `(mas_aff.NORMAL, None)` means that the topic is available from NORMAL affection and above.
+
+#### Available affection levels:
+* `BROKEN` - Monika appears broken
+* `DISTRESSED` - Monika looks sad
+* `UPSET` - Monika shows a neutral, uninterested expression. **This does not mean the literal meaning of upset**
+* `NORMAL` - standard affection. Monika has the standard smile (1eua)
+* `HAPPY` - Monika shows happier expressions
+* `AFFECTIONATE` - Monika is affectionate
+* `ENAMORED` - Monika is enamored with the player
+* `LOVE` - Monika is completely comfortable with the player
 
 See `definitions.rpy` for the full list of properties. Many of these properties are specific to certain types of events and are **not for standard dialogue usage**.
 
 ## Dialogue
 
-Dialogue is standard renpy dialogue code. The general format is:
+Dialogue is standard Ren'Py dialogue code. The general format is:
 
 ```
 m spritecode "Dialogue"
 ```
 
-For spritecodes, use the [Sprite Previewer](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-do-i-find-the-spritecode-for-an-expression)
+#### The Sprite System:
+MAS has a fairly powerful sprite system which can handle numerous different expressions, poses, and other things too.
+
+Dialogue uses spritecodes, to build these expression spritecodes visually, you can use the [Expression Previewer](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-do-i-find-the-spritecode-for-an-expression).
+
+You'll notice after using this a little that spritecodes will be represented in either pink or red text.
+- If a spritecode appears in **pink**, the sprite exists in the current source code and can be used without issue in your dialogues.
+- If a spritecode appears in **red**, the sprite does *not* exist in the current source code and using it in dialogue will have Monika dissapear.
+
+Don't let this push you away from using red spritecodes, though. If you think that sprite works for your dialogue, add it in. We've also added a special set of tools to help you create these sprites too. We'll address this in the following section.
+
+#### The Tools Menu:
+With the source code of the Monika After Story project, there's a certain file containing some useful utilities.
+
+Head over to `MonikaModDev/Monika After Story/toolsmenu.py` and run it with Python 2. From here, you'll see something like this:
+
+```
+#=============================================================================#
+#   MAS Dev Tools                                                             #
+#=============================================================================#
+
+    1) Sprite Puller
+    2) Check Sprites
+    3) Make Sprites
+    4) Generate Expressions Test
+
+   [0] Exit
+
+
+Utility:
+```
+
+##### The utilities:
+1) **Sprite Puller**
+```
+#=============================================================================#
+#   Sprite Puller                                                             #
+#=============================================================================#
+
+    1) Generate Sprite Code List
+    2) Generate Optimized RPY
+
+   [0] Exit
+
+
+Option:
+```
+
+- For the most part, you shouldn't need this.
+- What you might find useful in this is the first option within it, allowing you to generate a list of sprites for Monika (this is exported to `MonikaModDev/Monika After Story/tools/zzzz_spritelist`).
+
+2) **Check Sprites**
+```
+#=============================================================================#
+#   Include Dev?                                                              #
+#=============================================================================#
+
+    1) Yes
+    2) No
+
+   [0] Exit
+
+
+Option:
+```
+
+- This option will go through the rpy files in the `/game` folder of the repository and checks if all the spritecodes used (`m spritecode "dialogue"`, `extend spritecode "dialogue"`, `show monika spritecode`, etc.) are all valid.
+- If they're not, the tool will mention it and export a list of invalid spritecodes with their filenames and line numbers in `MonikaModDev/Monika After Story/tools/zzzz_badcodes.txt`.
+- You shouldn't need to `Include Dev` for this.
+
+3) **Make Sprites**
+```
+#=============================================================================#
+#   Sprite Maker                                                              #
+#=============================================================================#
+
+    1) List Codes
+    2) Make Sprite (Interactive)
+    3) Make Sprite (By Code)
+    4) Generate Sprites
+
+   [0] Exit
+
+
+Option: 
+```
+
+- This option will allow you to generate your sprites.
+- The first sub-option here allows you to view a list of all spritecodes with filters on certain features (pose, eyes, mouth, etc.)
+- The next option allows you to make sprites by prompting you what kind of each part of the expression you want, and for optional parts, whether or not you want it.
+  - For example: what kind of eyes you want, (normal, winkleft, smug, etc.) or whether or not you want blush (and what type)
+- The third option allows you to make sprites by the spritecode. If you're familiar with the expression system or you've used the expression previewer to make the sprite you want, simply enter its code and this will build the sprite for you based on that.
+- The final option is used to export the sprites you made to the sprite-chart files. Use this when you're done making sprites. Be sure to confirm the overwrite of the rpy files to save them.
+
+4) **Generate Expressions Test**
+- This is pretty much useless to you as it won't do anything to your scripts or anything.
+
 
 ## Making Dialogue With Menus
 
