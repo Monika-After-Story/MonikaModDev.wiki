@@ -429,9 +429,15 @@ While we might come back to the idea in the future, for the moment it doesn't se
 ### Will you ever add voice acting?
 [top](#frequently-asked-questions-faq)
 
-There are currently no plans to add voice acting to *Monika After Story*, for a few reasons. Some of these reasons include the large number of lines to be voiced, the time this would add to including new content, and the large increase in file size for the download.
+Maybe...but in all likelihood, no.
 
-That said, we will likely add support for third-party voice packs when full submod functionality is added in a later release.
+Officially speaking, it's not really feasible as we continue to add more dialogue to the mod which then needs more voice lines to be recorded. Of course, this also means the mod size will increase considerably due to the new audio files added.
+
+Additionally, Monika's voice is different to many people. To some, it's Jillian Ashcraft (Monika's official voice actress) and to others, it might be someone different. Hypothetically, even if we got Jillian to do it for us, it would cause a rift who don't feel that's her voice, and likewise if we got someone else. In the end, it only will divide the community and will more than likely ruin MAS for a lot of people.
+
+With that in mind, the best approach to this sort of thing is to submod it. It's the easiest way for people to pick the voice they want for Monika and not increase mod size. It would also mean that nobody gets alienated because of the voice used.
+
+That said, we will likely add support for third-party voice packs when full submod functionality is added.
 
 ### What about translations to other languages?
 [top](#frequently-asked-questions-faq)
