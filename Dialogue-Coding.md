@@ -41,22 +41,30 @@ init 5 python:
 ```
 
 #### Properties:
-* `eventlabel` - the label of your topic. This should correspond to the label used for the actual dialogue.
+* `eventlabel`:
+  - The label for your topic.
+  - This should correspond to the label used for the actual dialogue.
   - Standard topics should use a label prefix of `monika_`.
   - **This is required.**
-* `category` - category names this topic should belong to.
+* `category`:
+  - A list of categories (names) this topic belongs to.
   - This is used when viewing the topic in "Repeat Conversation" or "Hey Monika".
   - **Note that if this is not provided, topics will show up in the category list instead of in a category.**
-* `prompt` - text shown on the button that will trigger this topic.
+* `prompt`:
+  - The text shown on the button that will trigger this topic.
   - This is used when viewing the topic anywhere in the "Talk Menu".
   - **Note that if a prompt is not provided, its eventlabel will be used instead, and will be visible.**
-* `random` - `True` will allow this topic to be shown randomly.
+* `random`:
+  - `True` will allow this topic to be shown randomly.
   - This should be used for topics where Monika initiates the conversation. (**Default:** `False`)
-* `pool` - `True` will allow this topic to appear in the Unseen menu as well as the "Hey Monika" menu.
+* `pool`:
+  - `True` will allow this topic to appear in the Unseen menu as well as the "Hey Monika" menu.
   - This should be used for topics where the player initiates the conversation. (**Default:** `False`)
-* `unlocked` - `True` will make this topic show up in its respective collection (Hey Monika/Repeat Conversation) by default.
+* `unlocked`:
+  - `True` will make this topic show up in its respective collection (Hey Monika/Repeat Conversation) by default.
   - You should only really need to set this to True on `pool` topics. (**Default:** `False`)
-* `aff_range` - this limits the availability of the topic based on Monika's current affection.
+* `aff_range`:
+  - This limits the availability of the topic based on Monika's current affection.
   - Using `None` will specify unlimited range, so using `(mas_aff.NORMAL, None)` means that the topic is available from NORMAL affection and above.
 
 #### Available affection levels:
