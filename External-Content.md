@@ -13,9 +13,13 @@ All submods, external development, translations, spritepacks, and pianonote pack
    3. [Russian](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#russian)
 4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#sprite-packs)
 5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#piano-notes)
-   1. [FluffyMuffinMeyer](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#fluffymuffinmeyer)
-   2. [kkrosie123](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#kkrosie123)
-   3. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others-1)
+   1. [Abc2557](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#abc2557)
+   2. [FluffyMuffinMeyer](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#fluffymuffinmeyer)
+   3. [JmDemisana](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#jmdemisana)
+   4. [KarmaCreations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#karmacreations)
+   5. [kkrosie123](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#kkrosie123)
+   6. [SamanthaLind](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#samanthalind)
+   7. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others-1)
 
 # Submods
 
@@ -57,17 +61,26 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 # Piano Notes
 
+## @Abc2557
+* [#5182](https://github.com/Monika-After-Story/MonikaModDev/issues/5182) - Deck the Halls
+
 ## @FluffyMuffinMeyer
 * [#2936](https://github.com/Monika-After-Story/MonikaModDev/issues/2936) - Tetris
 * [#3365](https://github.com/Monika-After-Story/MonikaModDev/issues/3365) - Megalovania
 
-## @kkrosie123
-* [#4483](https://github.com/Monika-After-Story/MonikaModDev/issues/4483) - Music Checklist (Contains links to others)
+## @JmDemisana
+* [#5546](https://github.com/Monika-After-Story/MonikaModDev/issues/5546) - Back to December
 
 ## @KarmaCreations
 * [#5047](https://github.com/Monika-After-Story/MonikaModDev/issues/5047) - Doki Doki Forever
 * [#5103](https://github.com/Monika-After-Story/MonikaModDev/issues/5103) - Jingle Bells (NOTE: slightly broken because of a MAS Piano bug)
 * [#5120](https://github.com/Monika-After-Story/MonikaModDev/issues/5120) - Winter Wonderland
+
+## @kkrosie123
+* [#4483](https://github.com/Monika-After-Story/MonikaModDev/issues/4483) - Music Checklist (Contains links to others)
+
+## @SamanthaLind
+* [#5639](https://github.com/Monika-After-Story/MonikaModDev/issues/5639) - Everything's Alright
 
 ## Others
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/pianonotes)
