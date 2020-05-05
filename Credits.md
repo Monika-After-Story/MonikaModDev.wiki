@@ -10,9 +10,8 @@ We need to give credit where it’s due, please help by adding user names with n
 [jmwall24](https://github.com/jmwall24) - Writing Department Lead<br>
 [multimokia](https://github.com/multimokia) - Event Coordinator; Composer/Coder/Writer<br>
 [Legendkiller21](https://github.com/Legendkiller21) - Coder<br>
-[MisterSimple](https://github.com/MisterSimple) - Writer<br>
 [Rai99](https://github.com/Rai99) - Writer<br>
-[Orcaramelo](https://github.com/Orcaramelo) - Artist<br>
+[Unbroken](https://github.com/Booplicate) - Coder<br>
 
 ### Inactive
 
@@ -41,6 +40,8 @@ TheAloofPotato - Artist/Composer<br>
 [juliathegolden](https://github.com/juliathegolden) - Writer<br>
 [Lucian](https://github.com/Lucian-Winters) - Writer<br>
 [Velius94](https://github.com/Velius94) - Artist<br>
+[MisterSimple](https://github.com/MisterSimple) - Writer<br>
+[Orcaramelo](https://github.com/Orcaramelo) - Artist<br>
 
 ## Notable Contributors
 
