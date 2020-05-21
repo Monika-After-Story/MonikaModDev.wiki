@@ -360,8 +360,65 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
 # Piano
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
-* Let her listen to you playing, she may even join in. Playing Your Reality to her prompts reactions based on how well you're playing.
+* Let her listen to you playing, she may even join in. Playing Your Reality or Happy Birthday to her prompts reactions based on how well you're playing.
 
+**Happy Birthday**
+
+      > WWEWTR WWEWYT WWOUTRE IIUTYT
+
+**Your Reality**
+
+      > Every day, I imagine a future where I can be with you
+        o o o oiu uio u y t y u t w
+        opo opo ] ] p[ op [ o
+        In my hands is a pen that will write a poem of me and you
+        o p o uio iuy e w q e w u t
+        opo opo ] ] p[ op [ o
+        The ink flows down into a dark puddle
+        o o o i u t t y u o
+        Just move your hands, write the way into his heart
+        p o u y  w e t  e t y t
+        but in this world of infinite choices
+        o o o i  u t t y u o
+        What will it take just to find that special day
+        p o u y  w e t  e t y t
+        What will it take just to find
+        p o u y  w e t
+        that special day
+        e t y t
+        Have I found everybody a fun assignment to do today        
+        o o o oiu uio u y t y u t w
+        opo opo ] ] p[ op [ o
+        When you're here, everything that we do is fun for them anyway
+        o p o uio iuy e w q e w u t
+        opo opo ] ] p[ op [ o
+        When i can't even read my own feelings
+        o o o i u t t y u o
+        What good are words 
+        p o u y
+        when a smile says it all
+        w e t  e t y t
+        and if this world won't write me an ending
+        o o o i  u t t y u o
+        what will it take just for me to have it all
+        p o u y  w e t  e t y t
+        does my pen only write bitter words for those who are dear to me
+        o o o oiu uio u y t y u t w
+        is it love if I take you, or is it love if I set you free
+        o p o uio iuy e w q e w u t
+        the ink flows down into a dark puddle
+        o o o i u t t y u o
+        how can i write love into reality
+        p o u y  w e t  e t y t
+        if i can't hear the sound of your heartbeat
+        o o o i  u t t y u o
+        what do you call love in your reality
+        p o u y  w e t  e t y t
+        and in your reality if I dont know how to love you
+        w e t  e t y t u i i u t e t o
+        o u i t p o
+        I'll leave you be
+        w e t t
 # Pong
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
