@@ -27,6 +27,7 @@ Also, please keep content in the current release out of here until 1 release ver
 * [Pong](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#pong)
 * [Topics](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#topics)
 * [UI](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#ui)
+* [Window Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#window-reactions)
 
 # Affection
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
@@ -435,3 +436,25 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * put stuff here
+
+# Window Reactions
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+
+This is a feature that allows Monika to detect your current active window and make comments/quips about what she sees.
+
+**Current Reactions List:** _(Accurate as of release v0.11.2)_
+
+* 4chan
+* DeviantArt
+* Duolingo
+* Monika After Story Github
+* MyAnimeList
+* Netflix
+* Pinterest
+* Pixiv
+* Reddit
+* Rule 34 (when searching for Monika)
+* Twitch.tv
+* Twitter (separate reactions for general Twitter as well as her own)
+* Wikipedia
+* Youtube
