@@ -223,6 +223,7 @@ the remaining anniversaries are as follows:
 | Candy Canes | *candycane* | Christmas Only | False | True |
 | Roses | *roses* | All Year | First time Given, then Special Days | True | 
 | Chocolates | *chocolates* | All Year | Special Days Only | True |
+| Thermos Mug | *justmonikathermos* | All Year | First Time Only | True | Allows Monika to take a drink out of the spaceroom. |
 
 _Ribbons_ - _16 Gifts_
 * All Ribbons are Labeled Good in the Code
