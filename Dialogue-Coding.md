@@ -101,7 +101,7 @@ Don't let this push you away from using red spritecodes, though. If you think th
 #### The Tools Menu:
 With the source code of the Monika After Story project, there's a certain file containing some useful utilities.
 
-Head over to `MonikaModDev/Monika After Story/toolsmenu.py` and run it with Python 2. From here, you'll see something like this:
+Head over to `MonikaModDev/tools/toolsmenu.py` and run it with Python 2. From here, you'll see something like this:
 
 ```
 #=============================================================================#
