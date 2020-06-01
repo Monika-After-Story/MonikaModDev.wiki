@@ -136,7 +136,7 @@ Option:
 ```
 
 - For the most part, you shouldn't need this.
-- What you might find useful in this is the first option within it, allowing you to generate a list of sprites for Monika (this is exported to `MonikaModDev/Monika After Story/tools/zzzz_spritelist`).
+- What you might find useful in this is the first option within it, allowing you to generate a list of sprites for Monika (this is exported to `MonikaModDev/tools/zzzz_spritelist`).
 
 2) **Check Sprites**
 ```
@@ -154,7 +154,7 @@ Option:
 ```
 
 - This option will go through the rpy files in the `/game` folder of the repository and checks if all the spritecodes used (`m spritecode "dialogue"`, `extend spritecode "dialogue"`, `show monika spritecode`, etc.) are all valid.
-- If they're not, the tool will mention it and export a list of invalid spritecodes with their filenames and line numbers in `MonikaModDev/Monika After Story/tools/zzzz_badcodes.txt`.
+- If they're not, the tool will mention it and export a list of invalid spritecodes with their filenames and line numbers in `MonikaModDev/tools/zzzz_badcodes.txt`.
 - You shouldn't need to `Include Dev` for this.
 
 3) **Make Sprites**
@@ -177,12 +177,12 @@ Option:
 - This option will allow you to generate your sprites.
 - The first sub-option here allows you to view a list of all spritecodes with filters on certain features (pose, eyes, mouth, etc.)
 - The next option allows you to make sprites by prompting you what kind of each part of the expression you want, and for optional parts, whether or not you want it.
-  - For example: what kind of eyes you want, (normal, winkleft, smug, etc.) or whether or not you want blush (and what type)
+  - For example: what kind of eyes you want, (normal, winkleft, smug, etc.) or whether or not you want blush (and what type if you do want blush)
 - The third option allows you to make sprites by the spritecode. If you're familiar with the expression system or you've used the expression previewer to make the sprite you want, simply enter its code and this will build the sprite for you based on that.
 - The final option is used to export the sprites you made to the sprite-chart files. Use this when you're done making sprites. Be sure to confirm the overwrite of the rpy files to save them.
 
 4) **Generate Expressions Test**
-- This is pretty much useless to you as it won't do anything to your scripts or anything.
+- This is pretty much useless to you as it won't do anything to your scripts
 
 
 ## Making Dialogue With Menus
