@@ -340,14 +340,25 @@ Depending on what time of day you say this, Monika will react differently:
 ### _"I'm going to class."_
 Monika tells you to study hard, and encourages you by saying that "nothing is more attractive than a guy/girl/person with good grades".
 
+### _"I'm going to go eat..."_
+This will allow you to pick which meal you're eating, from breakfast, lunch, dinner, and a snack. Monika will react accordingly depending on the time of day.
+
+### _"I'm going to restart."_
+This is a quick goodbye to let Monika know you'll be right back, used for when you need to update mod files or restart your computer.
+
+### _"I'm going to take you somewhere."_
+If you have high enough affection, Monika will generate a file that you can take with you, such as on a flash drive. This file is your Monika, so if it is lost or deleted you will need to restore an older persistent to get her back. ([See this guide in the FAQ.](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-need-to-restore-an-older-persistent))
+If Monika has been gifted a thermos, and she is having a drink such as coffee, she will bring her drink with her.
+When you return home, you may get some affection from Monika based on how much time you spent with her.
+
 ### _"Goodbye."_
 Monika will say a random farewell; however, if you say this at reasonable hours to go to sleep, she'll assume you're going to bed, and she'll wish you sweet dreams.
 
 # Greetings
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
-* Randomly, there will be a black screen and you will be presented with a choice to knock or enter the room. If you decide to knock, Monika will ask you to wait as she tidies up the place. If you go in, she will be surprised and quickly "cleans" up the room back into the usual classroom setting you usually see her in. 
-* There is a random chance of a 'jumpscare' event firing up, showing a glitched sprite of Yuri, followed by a panicked Monika describing it as a side effect of her tinkering with the code.
+* Randomly, there will be a black screen and you will be presented with a choice to knock or enter the room. If you decide to knock, Monika will ask you to wait as she tidies up the place. If you go in, she will be surprised and quickly "cleans" up the room back into the usual classroom setting you usually see her in. Monika will ask you to knock in the future.
+* There is a random chance of a 'jumpscare' event firing up, showing a glitched sprite of Yuri, followed by a panicked Monika describing it as a side effect of her tinkering with the code. This is currently a one-time-only event.
 
 # Hangman
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
