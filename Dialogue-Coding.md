@@ -91,34 +91,34 @@ m spritecode "Dialogue"
 If you look through some of the dialogues, you'll find that some topics end in a `return "derandom"`, `return "no_unlock"`, `return "love"`, and in some cases, a combination, `return "love|derandom"`.
 
 Each of these do something different. Below are the available return keys and their usage:
-### "derandom"
-- Only has an effect on random topics
-- Used for derandoming a topic after it's finished
+- `"derandom"`:
+  - Only has an effect on random topics
+  - Used for derandoming a topic after it's finished
 
-### "no_unlock"
-- Works ONLY for random topics
-- Will ensure that the topic is not unlocked (doesn't have its prompt show) in repeat conversation
-- NOTE: This has no effect if the topic is already unlocked when this key is returned
+- `"no_unlock"`:
+  - Works ONLY for random topics
+  - Will ensure that the topic is not unlocked (doesn't have its prompt show) in repeat conversation
+  - NOTE: This has no effect if the topic is already unlocked when this key is returned
 
-### "rebuild_ev"
-- Rebuilds the event lists
-- For the most part, you'll never use this. It's only used to rebuild the lists in case a major flag has been set which requires the available topic pool to be regenerated (for example, sensitive mode)
+- `"rebuild_ev"`:
+  - Rebuilds the event lists
+  - For the most part, you'll never use this. It's only used to rebuild the lists in case a major flag has been set which requires the available topic pool to be regenerated (for example, sensitive mode)
 
-### "idle"
-- Puts MAS into idle mode (brb mode)
-- Used at the end of brb events to enter idle mode for the brb
+- `"idle"`:
+  - Puts MAS into idle mode (brb mode)
+  - Used at the end of brb events to enter idle mode for the brb
 
-### "love"
-- Turns the "I love you!" prompt on the main talk screen to "I love you too!"
-- Should be used if the topic has "I love you" somewhere close to the end of it
+- `"love"`:
+  - Turns the "I love you!" prompt on the main talk screen to "I love you too!"
+  - Should be used if the topic has "I love you" somewhere close to the end of it
 
-### "quit"
-- Allows Monika to close the game herself (safely)
-- Should be used for farewells
+- `"quit"`:
+  - Allows Monika to close the game herself (safely)
+  - Should be used for farewells
 
-### "prompt"
-- Returns you to the main talk screen from the topic
-- Should be used for topics which start with a `mas_gen_scrollable_menu` or something of the sort as a part of the `Nevermind.` option
+- `"prompt"`:
+  - Returns you to the main talk screen from the topic
+  - Should be used for topics which start with a `mas_gen_scrollable_menu` or something of the sort as a part of the `Nevermind.` option
 
 ## Combining Return Keys:
 As in the example above, return keys can be combined by simply putting a bar character (`|`) between keys, ***without spaces***.
