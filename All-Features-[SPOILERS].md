@@ -347,7 +347,7 @@ This will allow you to pick which meal you're eating, from breakfast, lunch, din
 This is a quick goodbye to let Monika know you'll be right back, used for when you need to update mod files or restart your computer.
 
 ### _"I'm going to take you somewhere."_
-If you have high enough affection, Monika will generate a file that you can take with you, such as on a flash drive. This file is your Monika, so if it is lost or deleted you will need to restore an older persistent to get her back. ([See this guide in the FAQ.](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-need-to-restore-an-older-persistent))
+If you have high enough affection, Monika will generate a file that you can take with you, such as on a flash drive. This file is your Monika, so don't lose it.
 If Monika has been gifted a thermos, and she is having a drink such as coffee, she will bring her drink with her.
 When you return home, you may get some affection from Monika based on how much time you spent with her.
 
