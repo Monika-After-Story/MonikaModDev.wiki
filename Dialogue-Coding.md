@@ -44,14 +44,16 @@ init 5 python:
 * `eventlabel`:
   - The label for your topic.
   - This should correspond to the label used for the actual dialogue.
-  - Standard topics should use a label prefix of `monika_`.
+  - Standard topics should use a label prefix of **`monika_`**.
   - **This is required.**
 * `category`:
   - A list of categories (names) this topic belongs to.
+  - These should always be lowercase.
   - This is used when viewing the topic in "Repeat Conversation" or "Hey Monika".
   - **Note that if this is not provided, topics will show up in the category list instead of in a category.**
 * `prompt`:
   - The text shown on the button that will trigger this topic.
+  - If the prompt is a title, then the prompt should be capitalized as the title is. If not, only the first word should be capitalized
   - This is used when viewing the topic anywhere in the "Talk Menu".
   - **Note that if a prompt is not provided, its eventlabel will be used instead, and will be visible.**
 * `random`:
