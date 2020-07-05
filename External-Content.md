@@ -25,14 +25,14 @@ All submods, external development, translations, spritepacks, and pianonote pack
 # Submods
 
 ## @CaptainHorse
-* [MAS-Additions](https://github.com/CaptainHorse/MAS-Additions) - **OUTDATED, DO NOT USE UNTIL THE AUTHOR FIX IT**. Adds various feature to MAS, such as MIDI support, facial detection and more.
+* [MAS-Additions](https://github.com/CaptainHorse/MAS-Additions) - **OUTDATED, DO NOT USE UNTIL THE AUTHOR FIXES IT**. Adds various feature to MAS, such as MIDI support, facial detection and more.
 
 ## @multimokia 
 * [Auto Hair Change](https://github.com/multimokia/MAS-Submods/releases/tag/AHC_2.3.2) - Monika ties her hair up during the day, lets it down during the night on her own.
-* [Font Change](https://github.com/multimokia/MAS-Submods/releases/tag/FC_3.0) - Changes Monika's text into her poem font, along with the history text.
-* [Nightmusic](https://github.com/multimokia/MAS-Submods/releases/tag/NM_2.1.2) - Allows Monika to play a song in the evening while you spend time together. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/NightMusic/Night%20Music/README.md))
-* [Auto Atmos Change](https://github.com/multimokia/MAS-Submods/releases/tag/AAC_2.0.2) - Makes the weather in MAS match the weather at your location. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/AutoWeatherChange/README.md))
-* [Auto Sun Times](https://github.com/multimokia/MAS-Submods/releases/tag/AAC_2.0.0) - Merged into Auto Atmos Change
+* [Font Change](https://github.com/multimokia/MAS-Submods/releases/tag/FC_3.0.0) - Changes Monika's text into her poem font, along with the history text.
+* [Nightmusic](https://github.com/multimokia/MAS-Submods/releases/tag/NM_2.1.4) - Allows Monika to play a song in the evening while you spend time together. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/NightMusic/Night%20Music/README.md))
+* [Auto Atmos Change](https://github.com/multimokia/MAS-Submods/releases/tag/AAC_2.0.6) - Makes the weather in MAS match the weather at your location. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/AutoWeatherChange/README.md))
+* [English Localization Settings](https://github.com/multimokia/MAS-Submods/releases/tag/EL_1.0.1) - Allows customization to fit the English locale you use more.
 
 ## @zombiepigdragon
 * [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta.
