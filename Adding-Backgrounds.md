@@ -192,7 +192,7 @@ We just need to show MAS where to find our images. It already knows that everyth
 We're going to use whatever labels you used for `image_day`, `image_night` and other weather variants if you have them. Mine looks like this
 ``` renpy
 image submod_bedroom = "mod_assets/location/bedroom/bedroom.png"
-image submod_bedroom-n = "mod_assets/location/bedroom/bedroom-n.png"
+image submod_bedroom_n = "mod_assets/location/bedroom/bedroom-n.png"
 ```
 
 NOTE: That it is absolutely possible to use a `Movie` or `ATL` for your image tag as well. Though there will likely be performance drops as a result of doing so.
