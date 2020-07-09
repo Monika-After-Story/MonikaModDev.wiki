@@ -35,6 +35,11 @@ init 5 python:
             prompt="Prompt Name",
             random=True,
             pool=True,
+            conditional="<python_expression_here>",
+            action=<EV_ACTION_HERE>,
+            start_date=datetime.date.today(),
+            end_date=datetime.date.today() + datetime.timedelta(days=1),
+            rules={},
             aff_range=(mas_aff.NORMAL, None)
         )
     )
@@ -62,12 +67,74 @@ init 5 python:
 * `pool`:
   - `True` will allow this topic to appear in the Unseen menu as well as the "Hey Monika" menu.
   - This should be used for topics where the player initiates the conversation. (**Default:** `False`)
+* `conditional`:
+  - A string conditional representing the condition which must be met in order for this topic's `action` property to be executed
+  - This is essentially useless if there is no `action` set
+* `action`:
+  - An action to use when the Event's `conditional` and (if applicable) `start_date` and `end_date` properties are all satisfied
+  - Available actions:
+    - `EV_ACT_QUEUE`:
+      - Queues the event
+    - `EV_ACT_PUSH`:
+      - Pushes the event
+    - `EV_ACT_RANDOM`:
+      - Makes the event random
+    - `EV_ACT_POOL`:
+      - Makes the event pool
+    - `EV_ACT_UNLOCK`:
+      - Unlocks the event
+* `start_date`:
+  - Marks the `date`/`datetime` that the event can be shown on.
+  - This date is inclusive. (`action` can execute on this date)
+* `end_date`:
+  - Marks the `date`/`datetime` that you can no longer see the event.
+  - As a `datetime.date`, it is exclusive, meaning that the last day the `action` can be executed is the day before the `end_date`.
+  - As a `datetime`, as long as the current time is before the time of the `end_date`, then the `action` can be executed.
+* `rules`:
+  - A dictionary of rules for the event
+  - Available rules:
+    - `"no unlock"`:
+      - Only applies to `pool` topics.
+      - Takes no value.
+      - Ensures that the topic will not be unlocked via random pool unlocks.
+    - `"skip alert"`:
+      - Only applies to `random` topics
+      - Takes no value.
+      - Ensures that when the topic is brought up by Monika, no notification is shown for a topic alert.
+    - `"bookmark_rule"`:
+      - Acceptable values:
+        - `mas_bookmarks_derand.WHITELIST` - Marks this topic as bookmarkable. (use if the `eventlabel` doesn't have an acceptable prefix)
+        - `mas_bookmarks_derand.BLACKLIST` - Marks this topic as non-bookmarkable. (use this if the topic shouldn't be able to be bookmarked, but has an acceptable prefix)
+    - `"notif-group"`:
+      - Accepts a notif-group value. (string representing a group to send the notification under)
+      - Only applies to WindowReacts.
+    - `"force repeat"`:
+      - Only applies to random topics.
+      - Takes no value.
+      - Forces this topic to be repeatable even if repeat topics is set to `False`
+      - Generally, this should NOT be used for topics. Exceptions are for event related topics or for delegate random topics
+    - `"no_rmallEVL"`:
+      - Only applies to topics with a registered `MASUndoActionRule` which will derandom the topic.
+      - Takes no value.
+      - Ensures the topic isn't removed from the event list when the Undo Action Rule executes and the topic is derandomed.
 * `unlocked`:
   - `True` will make this topic show up in its respective collection (Hey Monika/Repeat Conversation) by default.
   - You should only really need to set this to True on `pool` topics. (**Default:** `False`)
 * `aff_range`:
   - This limits the availability of the topic based on Monika's current affection.
   - Using `None` will specify unlimited range, so using `(mas_aff.NORMAL, None)` means that the topic is available from NORMAL affection and above.
+
+##### Things to note:
+**The following properties will NOT be changed if event objects already exist for the eventlabel (loading in with an addEvent for the eventlabel):**
+- `random`
+- `unlocked`
+- `pool`
+- `conditional`
+- `action`
+- `start_date`
+- `end_date`
+
+`aff_range`, `category`, `rules`, and `prompt` will always revert to the value in the `addEvent`.
 
 #### Available affection levels:
 * `BROKEN` - Monika appears broken
