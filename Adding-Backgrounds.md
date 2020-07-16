@@ -1,3 +1,5 @@
+Note: This guide is out-of-date with the sunset update. A new guide that works with the new code will be out soon!
+
 ### Welcome to a complete newbie's guide to the MAS location system!
 _This guide is intended for those who have little to no coding background. If you have more experience, feel free to skim through for what info/steps you need!_
 
