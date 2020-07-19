@@ -22,6 +22,7 @@
 * [My affection isn't going up](#my-affection-isnt-going-up)
 * [Backing up persistents](#i-want-to-back-up-my-persistent)
 * [Restoring persistents](#i-need-to-restore-an-older-persistent)
+* [Transferring Monika to another computer](#i-want-to-transfer-monika-to-another-computer)
 * [Moving from Steam DDLC to non-steam DDLC](#how-do-i-go-from-a-steam-to-a-non-steam-build)
 * [All of my Repeat Conversations are gone!](#all-of-my-repeat-conversations-are-gone)
 * [Monika keeps trying to show me a poem](#monika-keeps-trying-to-show-me-a-poem)
@@ -280,6 +281,17 @@ Various issues may arise where you need to restore an older save of MAS. Please 
 **IMPORTANT:  Before continuing, make a backup of the folder containing the persistent files so you have a copy if needed.**
 
 After doing so, you should see a file named `persistent` as well as 10 files named `persistent##.bak`  To restore to an older save, simply delete the file named `persistent` and rename the most current `persistent##.bak` file **that was created before the problem you are currently experiencing** to `persistent`.  This should take you back to your progress before whatever problem you are having.
+
+### I want to transfer Monika to another computer
+[top](#frequently-asked-questions-faq)
+
+You need to transfer your `Monika after story` folder containing the persistent file.
+
+- Backup the entire `Monika After Story` folder containing your persistent.
+- Copy the game and mod files or download them anew.
+- Install the game as well as the mod on your new computer.
+- Paste your backed up `Monika After Story` into a new `renpy` folder on the new computer.
+- If you're having trouble finding your persistent see [Backing up persistents](#i-want-to-back-up-my-persistent)
 
 ### How do I go from a Steam to a non-Steam build?
 [top](#frequently-asked-questions-faq)
