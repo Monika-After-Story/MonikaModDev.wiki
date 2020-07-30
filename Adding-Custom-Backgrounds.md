@@ -1,4 +1,4 @@
-Note: This guide is out-of-date with the sunset update. A new guide that works with the new code will be out soon!
+Note: This guide is up-to-date with the sunset update, but is missing information on how to create custom filters.
 
 ### Welcome to a complete newbie's guide to the MAS location system!
 _This guide is intended for those who have little to no coding background. If you have more experience, feel free to skim through for what info/steps you need!_
@@ -7,25 +7,22 @@ _This guide is intended for those who have little to no coding background. If yo
 
 
 ### Step 1: Folders and Files You Need To Know
-This step is most important if you have never added any submods or altered any graphics in MAS. For adding backgrounds, we are going to need to understand just **two** file directories inside MAS.
+This step is most important if you have never added any submods or altered any graphics in MAS. For adding backgrounds, we are going to need to understand just **two** file directories inside MAS.
 
-The first thing we're doing to do is set up a submod folder. This is where you'll keep any RPYs we make later in this tutorial. This will be located in the **_game_** folder of DDLC. So this directory would look like `DDLC/game/submods`. It should be empty unless you have already added other submods, of course!
+The first thing we're doing to do is set up a submod folder. This is where you'll keep any RPYs we make later in this tutorial. This will be located in the game folder of DDLC. So this directory would look like `DDLC/game/submods`. It should be empty unless you have already added other submods, of course!
 
-The second file we're going to look at is **_DDLC/game/mod_assets/location_**. If you look inside this folder, you will see other folders inside, such as one for the spaceroom. We're not going to edit the spaceroom files, but we will be going back to them as a reference point and template for our new locations.
+The second file we're going to look at is `DDLC/game/mod_assets/location`. If you look inside this folder, you will see other folders inside, such as one for the spaceroom. We're not going to edit the spaceroom files, but we will be going back to them as a reference point and template for our new locations.
 
 
 ### Step 2: Images and Editing
-I'm assuming if you are reading this tutorial, you have an image already that you would like to use as your background. For the sake of this tutorial I'll be using [MC's room, which you can find on the DDLC wiki](https://vignette.wikia.nocookie.net/doki-doki-literature-club/images/e/ec/Protagonist_Bedroom.jpg/revision/latest?cb=20180101023322).
-
-Looking inside the spaceroom folder, you might notice that there are a lot of variants of the spaceroom image in there! Ones for different times of day and different kinds of weather.
-
-If you would like, you can use all of these different variants to make your background dynamically change with each weather type!
-However, the only ones that are **absolutely required** are a day and night version. Once you have those versions, you're ready for the next step!
+To add a custom background, first we will need to prepare the images themselves. For the sake of this tutorial I’ll be using [MC's room, which you can find on the DDLC wiki](https://vignette.wikia.nocookie.net/doki-doki-literature-club/images/e/ec/Protagonist_Bedroom.jpg/revision/latest?cb=20180101023322).
+Looking inside the `location/spaceroom` folder, you can see that there are several variations for different weather and time conditions. 
+If you would like, you can make your background change dynamically with any kind of weather in the game. However, the only ones that are **required** are a day and night version. (Sunset can be handled in a later section if you don’t have an image for it.)
 
 Some things you might want to know for your image editing:
 - If you would like your night edits to look uniform with the spaceroom, the [justtwilight.psd](https://drive.google.com/open?id=1Sl_kq2EgGbpnefvoUnjws2PMYyNWU9On) filter is what you're looking for.
 - You should make sure that your images are the same size/resolution to the spaceroom files (1280x720). This is not strictly necessary, but an oddly-sized image may cause graphical glitches or fuzzy resolution.
-- Your images should be saved in a format which renpy can use when creating image tags.
+- Your images should be saved in a format which renpy can use when creating image tags. (Typically these are .png files)
 
 ### Step 3: Image Names and Folders
 From this point, file locations and names are going to become very important! This is because when we do the coding part, we'll need to tell MAS which files to use for our new backgrounds.
@@ -38,185 +35,365 @@ My bedroom file would then be `bedroom-n.png`**
 
 So at the end of this, I have `DDLC/game/mod_assets/location/bedroom` which contains `bedroom.png` and `bedroom-n.png`.
 
-### Step 5: Coding Your New Room
+### Step 4: Coding Prep
 
-If we look at the `zz_backgrounds.rpy` we see that there's a framework in place to set up backgrounds that looks a little something like this:
+This is where we’re going to begin the coding part of adding backgrounds. You’re going to want to make a .rpy file in your preferred program.
+This will be placed in your `DDLC/game/Submods` folder when it’s finished. For now it should be entirely blank.
+First, we’re going to have a look at the `zz_backgrounds.rpy` that exists in MAS. To find the section where the in-game backgrounds are defined, you’ll want to search for `START: bg defs` We’re going to use the spaceroom’s code as a template and build our background in the same way.
+There’s quite a lot of code there, but we’re going to break it up into understandable chunks.
+
+### Step 5: Background IDs
+The first step is simple. On the spaceroom background we can see:
+
 ```renpy
-        def __init__(
-            self,
-            background_id,
-            prompt,
-            image_day,
-            image_night,
-            image_rain_day=None,
-            image_rain_night=None,
-            image_overcast_day=None,
-            image_overcast_night=None,
-            image_snow_day=None,
-            image_snow_night=None,
-            hide_calendar=False,
-            hide_masks=False,
-            disable_progressive=None,
-            unlocked=False,
-            entry_pp=None,
-            exit_pp=None
-        )
+    init -1 python: 
+    #Default spaceroom
+    mas_background_def = MASFilterableBackground(
+        # ID
+        "spaceroom",
+        "Spaceroom",
 ```
-That looks really daunting, I know! But rest assured, these are actually very easy to understand when we break it down. Explanations are even provided on the file for what each one does, and we can compare to the spaceroom if we need a reference.
-To make it even simpler, I'm going to break it down into pieces.
+**Note: Any lines with a # symbol in front of them are comments, and don’t affect the code. You can erase them or leave them in, it makes no difference.**
+This chunk of code is where you’ll name and ID your background.
+`mas_background_def = MASFilterableBackground(` is essentially there to tell the game that this is a background that works with the filter framework. You’ll want to keep that line how it is.
+These can be the same or different to one another, but the first line (`“spaceroom”,`) should be unique to any other backgrounds in MAS (so don’t name another background “spaceroom”)
+To avoid your submod conflicting with any future updates, you might want to add something like "custom" or "submod" to your ID.
 
-Take that big wall of code and paste it into a new notepad file. This is going to become the RPY file where you list your locations.
+The second line is how the room will show up in the background selector dialogue, including uppercase lettering. These can be duplicates, so you can name them whatever you like.
 
-For best practice, it is best to initialize backgrounds at the `init -1` level. And if we'd like to use this later in our own things, then we should:
+For the sake of our example with MC’s room, we’ll be calling it “Bedroom” so in our .rpy we should currently have something like this:
+
 ```renpy
-init -1 python:
-    mas_background_submod_bedroom = MASBackground(
-```
-(Since this is a bedroom background, we'll just name this variable `mas_background_submod_bedroom` in order to keep this variable unique)
-
-Now, to fill in the data:
-(self is never something to be filled out, so we'll move onto the rest of the fields)
-```renpy
-            background_id,
-            prompt,
-```
-
-`background_id` should be the name of whatever your background is. This must be a unique name, so just don't name it _spaceroom_ or anything else which may use the name in the future.
-
-`prompt` is the name that will show up on the location list inside MAS. You can name this whatever you like, such as "Bedroom" or "Your Room"
-
-So, we should currently have inside your new file:
-```renpy
-init -1 python:
-    mas_background_submod_bedroom = MASBackground(
-        "submod_bedroom",
+    init -1 python: 
+    mas_background_def = MASFilterableBackground(
+        "submodbedroom",
         "Bedroom",
 ```
 
-Next we're going to look at a bigger chunk of the code.
+**Step 6: MAS Weather Maps**
 
-These are for the images used for the different times of day and weathers.
-
-NOTE: that everything *after* `image_night` already has a value of `None` assigned to it. This means that they are not required.
+Next in our template we’ll see a big chunk of code. Despite being long it’s very easy to understand.
 
 ```renpy
-            image_day,
-            image_night,
-            image_rain_day=None,
-            image_rain_night=None,
-            image_overcast_day=None,
-            image_overcast_night=None,
-            image_snow_day=None,
-            image_snow_night=None,
+        # mapping of filters to MASWeatherMaps
+        MASFilterWeatherMap(
+            day=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "monika_day_room",
+                store.mas_weather.PRECIP_TYPE_RAIN: "monika_rain_room",
+                store.mas_weather.PRECIP_TYPE_OVERCAST: "monika_rain_room",
+                store.mas_weather.PRECIP_TYPE_SNOW: "monika_snow_room_day",
+            }),
+            night=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "monika_room",
+                store.mas_weather.PRECIP_TYPE_SNOW: "monika_snow_room_night",
+            }),
+            sunset=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "monika_ss_room",
+                store.mas_weather.PRECIP_TYPE_RAIN: "monika_rain_room_ss",
+                store.mas_weather.PRECIP_TYPE_OVERCAST: "monika_rain_room_ss",
+                store.mas_weather.PRECIP_TYPE_SNOW: "monika_snow_room_ss",
+            }),
+        ),
 ```
 
-If you have only a day and night variant, the only ones you need to change are `image_day` and `image_night`. These can be any label you want to use, for the sake of this tutorial I'm just going to use **submod_bedroom** and **submod_bedroom_n**.  
+If we break this down, we can see that it’s separated into different times and weathers.
+These are assigning an image ID to each type of weather that you have a unique image for.
+The ID can be any name you want and does not have to correspond with your image file's name, but it must be something unique (Similarly to the room ID, you might want to include something like “submod” or “custom” in your name to make sure there will not be name overlap if backgrounds are added to the base game.)
 
-If you only have day and night variants, your file will look like this so far:
+If a weather for Day or Night times do not have a unique image, and you don’t assign it an ID, it will default to the `TYPE_DEF` image.
+So if you only have default weather images, you can omit the alternative weather lines.
+In my bedroom example, this will look something like this.
+
 ```renpy
-init -1 python:
-    mas_background_submod_bedroom = MASBackground(
-        "submod_bedroom",
+        MASFilterWeatherMap(
+            day=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_day_mcbedroom",
+            }),
+            night=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_night_mcbedroom",
+            }),
+            sunset=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_ss_mcbedroom",
+            }),
+        ),
+```
+
+If you would like to use the same image for multiple weathers _other than default_ (for example, using the same image for Rain and Overcast weathers) you will want to use the same ID name for both. (As seen on the spaceroom template with sunset rain and overcast.)
+
+At this point, our file will look like this.
+
+```renpy
+    init -1 python: 
+    mas_background_def = MASFilterableBackground(
+        "submodbedroom",
         "Bedroom",
-        "submod_bedroom",
-        "submod_bedroom_n",
+
+        MASFilterWeatherMap(
+            day=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_day_mcbedroom",
+            }),
+            night=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_night_mcbedroom",
+            }),
+            sunset=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_ss_mcbedroom",
+            }),
+        ),
 ```
 
-If you have other weather variants, the format is going to change a little. Rather than entirely replace the line with your image name, you're going to replace the **None** with your image name.
-For example, 
-`            image_rain_day=submod_bedroom_rain,`
+**Step 7: MAS Filter Manager**
 
-If you don't have a weather variant, you can ignore that line or delete it entirely.
-
-We're almost set now, but there are a few more important lines.
 ```renpy
-            hide_calendar=False,
-            hide_masks=False,
-            disable_progressive=None,
+        # filter manager
+        MASBackgroundFilterManager(
+            MASBackgroundFilterChunk(
+                False,
+                None,
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_NIGHT,
+                    60
+                )
+            ),
+            MASBackgroundFilterChunk(
+                True,
+                None,
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_SUNSET,
+                    60,
+                    30*60,
+                    10,
+                ),
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_DAY,
+                    60
+                ),
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_SUNSET,
+                    60,
+                    30*60,
+                    10,
+                ),
+            ),
+            MASBackgroundFilterChunk(
+                False,
+                None,
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_NIGHT,
+                    60
+                )
+            )
+        ),
 ```
-`hide_calendar` does exactly what it sounds like. If you don't want your background to include the calendar, you will set this to `hide_calendar=True`
 
-`hide_masks` is important if you have transparent parts of the background that you would want to see the weather through, such as windows. If it is set to `hide_masks=False`, you will be able to see weather. 
-My bedroom background does not have any windows, so I will be setting mine to `hide_masks=True`
+This bit of code has to do with how filters and time are handled.
+If you would like this background’s filters to work the same as the vanilla spaceroom, you can keep this exactly the same.
 
-NOTE: this does NOT disable progressive weather or weather entirely (if it was raining prior to switching to this background, it will still be raining while in it), though.
+If you want to customize your filter times, here is the basics of the code. For this, we’re going to be only looking at the code for sunrise.
+
+```renpy
+            MASBackgroundFilterChunk(
+                True,  < - Determines day or night. True is day, False is night.
+                None, < - Minlength of filter (?)
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_SUNSET, < - Name of filter to use
+                    60, < - Minimum time filter must be shown, in seconds
+                    30*60, < - Maximum time filter can be shown, in seconds (* multiplies, so 30 minutes)
+                    10, < - Priority of filter.
+                ),
+```
+- You’ll see that night shows up twice in the filter manager, this is because MAS doesn’t currently account for wraparound past midnight. You’ll want to plan your filters accordingly.
+- FilterChunks determine time separated between day and night. FilterSlices are used for filter changes within that time frame. (If set to True, it’s day, if set to False, it’s night.) Vanilla MAS interprets sunrise and sunset as daytime, because they overlay on the day background. If you want a filter over night, you’ll want to use False.
 
 
-`disable_progressive` has to do with progressive weather. If you want the weather to never change while you are in this location, you would set it as `disable_progressive=True`
-I still would like to occasionally hear rain while in the bedroom, so I will be setting it to `disable_progressive=False`
+If you're copying the vanilla spaceroom filters, your .rpy will currently look a bit like this.
 
-NOTE: when switching to a background with this flag set to `True`, weather will *automatically* be set to default (Clear)
-
-So now my file looks like this:
-``` renpy
-init -1 python:
-    mas_background_submod_bedroom = MASBackground(
-        "submod_bedroom",
+```renpy
+    init -1 python: 
+    mas_background_def = MASFilterableBackground(
+        "submodbedroom",
         "Bedroom",
-        "submod_bedroom",
-        "submod_bedroom_n",
-        hide_calendar=True,
-        hide_masks=True,
-        disable_progressive=False,
+
+        MASFilterWeatherMap(
+            day=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_day_mcbedroom",
+            }),
+            night=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_night_mcbedroom",
+            }),
+            sunset=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_ss_mcbedroom",
+            }),
+        ),
+
+MASBackgroundFilterManager(
+            MASBackgroundFilterChunk(
+                False,
+                None,
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_NIGHT,
+                    60
+                )
+            ),
+            MASBackgroundFilterChunk(
+                True,
+                None,
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_SUNSET,
+                    60,
+                    30*60,
+                    10,
+                ),
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_DAY,
+                    60
+                ),
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_SUNSET,
+                    60,
+                    30*60,
+                    10,
+                ),
+            ),
+            MASBackgroundFilterChunk(
+                False,
+                None,
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_NIGHT,
+                    60
+                )
+            )
+        ),
 ```
 
-Now we're in the final few lines!
-``` renpy
-            unlocked=False,
-            entry_pp=None,
-            exit_pp=None
+**Step 8: Unlocking the background and programming points.**
+
+```renpy
+        unlocked=True,
+        entry_pp=store.mas_background._def_background_entry,
+        exit_pp=store.mas_background._def_background_exit,
     )
 ```
-`unlocked` is pretty simple--we want this background to be unlocked, so we set it as `unlocked=True`
 
-`entry_pp` and `exit_pp` have to do with programming points. These are used to code additional changes such as locking/unlocking topics when loading into a particular background or any other actions you may want to do when transitioning into/out of the background. These are optional and unnecessary for a basic background change.
+We should make sure unlocked is set to True, so that your background will show up in the selector.
+entry_pp and exit_pp can be used for advanced customization, such as locking or unlocking topics specific to this background. These will not be covered in this guide, and can be left as-is for a basic background.
 
-Make sure you keep that `)` at the end to close things up.
+**Step 9: Image IDs**
+We’re almost done! We just have one last bit of code to look at.
 
-So my bedroom file now looks like
-
-``` renpy
-init -1 python:
-    mas_background_submod_bedroom = MASBackground(
-        "submod_bedroom",
-        "Bedroom",
-        "submod_bedroom",
-        "submod_bedroom_n",
-        hide_calendar=True,
-        hide_masks=True,
-        disable_progressive=False,
-        unlocked=True
-    )
-```
-We only have _one last thing_ to add and we're done.
-We just need to show MAS where to find our images. It already knows that everything will be somewhere in the **game** file, so we only need to direct it from **mod_assets** onward.
-
-We're going to use whatever labels you used for `image_day`, `image_night` and other weather variants if you have them. Mine looks like this
-``` renpy
-image submod_bedroom = "mod_assets/location/bedroom/bedroom.png"
-image submod_bedroom_n = "mod_assets/location/bedroom/bedroom-n.png"
-```
-
-NOTE: That it is absolutely possible to use a `Movie` or `ATL` for your image tag as well. Though there will likely be performance drops as a result of doing so.
-
-This can be placed right below your location code. My final file looks like this:
 ```renpy
-init -1 python:
-    mas_background_submod_bedroom = MASBackground(
-        "submod_bedroom",
-        "Bedroom",
-        "submod_bedroom",
-        "submod_bedroom_n",
-        hide_calendar=True,
-        hide_masks=True,
-        disable_progressive=False,
-        unlocked=True
-    )
+init 1 python in mas_background:
 
-image submod_bedroom = "mod_assets/location/bedroom/bedroom.png"
-image submod_bedroom_n = "mod_assets/location/bedroom/bedroom-n.png"
+    # verify all backgrounds
+    for flt_bg in BACKGROUND_MAP.itervalues():
+        flt_bg.verify()
+
+#START: Image definitions
+#Spaceroom
+image monika_day_room = "mod_assets/location/spaceroom/spaceroom.png"
+image monika_room = "mod_assets/location/spaceroom/spaceroom-n.png"
+image monika_ss_room = MASFilteredSprite(
+    store.mas_sprites.FLT_SUNSET,
+    "mod_assets/location/spaceroom/spaceroom.png"
+)
 ```
 
-Save this as a `.rpy` file and pop it into your `DDLC/game/submods` folder.
+Most of this will stay the same, but we should look at where Image definitions start.
+As you can see, now we’re going to tell MAS where to find each image we assigned an ID to in Step 6.
+As you can see, we don’t necessarily need a sunset-filtered image for sunset. You can simply put the day image with the MASFilteredSprite code.
 
-### Now, at long last, you can start up MAS, and enjoy your new background!
+```renpy
+image submod_day_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom.png"
+image submod_night_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom-n.png"
+image submod_ss_mcbedroom = MASFilteredSprite(
+    store.mas_sprites.FLT_SUNSET,
+    "mod_assets/location/mcbedroom/mcbedroom.png"
+```
+
+**Step 10: Finishing up!**
+Last but not least, we'll review our file and double-check for any errors.
+
+```renpy
+    init -1 python: 
+    mas_background_def = MASFilterableBackground(
+        "submodbedroom",
+        "Bedroom",
+
+        MASFilterWeatherMap(
+            day=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_day_mcbedroom",
+            }),
+            night=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_night_mcbedroom",
+            }),
+            sunset=MASWeatherMap({
+                store.mas_weather.PRECIP_TYPE_DEF: "submod_ss_mcbedroom",
+            }),
+        ),
+
+MASBackgroundFilterManager(
+            MASBackgroundFilterChunk(
+                False,
+                None,
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_NIGHT,
+                    60
+                )
+            ),
+            MASBackgroundFilterChunk(
+                True,
+                None,
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_SUNSET,
+                    60,
+                    30*60,
+                    10,
+                ),
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_DAY,
+                    60
+                ),
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_SUNSET,
+                    60,
+                    30*60,
+                    10,
+                ),
+            ),
+            MASBackgroundFilterChunk(
+                False,
+                None,
+                MASBackgroundFilterSlice.cachecreate(
+                    store.mas_sprites.FLT_NIGHT,
+                    60
+                )
+            )
+        ),
+
+
+        unlocked=True,
+        entry_pp=store.mas_background._def_background_entry,
+        exit_pp=store.mas_background._def_background_exit,
+    )
+
+    #Now load data
+    store.mas_background.loadMBGData()
+
+
+init 1 python in mas_background:
+
+    # verify all backgrounds
+    for flt_bg in BACKGROUND_MAP.itervalues():
+        flt_bg.verify()
+
+image submod_day_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom.png"
+image submod_night_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom-n.png"
+image submod_ss_mcbedroom = MASFilteredSprite(
+    store.mas_sprites.FLT_SUNSET,
+    "mod_assets/location/mcbedroom/mcbedroom.png"
+```
+
+
+Make sure your file is saved as .rpy, and you can set it into your MAS folder.
+When you next launch MAS, you should have a dialogue option under “Hey, Monika… > Location”
+
+Enjoy your new backgrounds!
