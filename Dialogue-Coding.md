@@ -358,7 +358,7 @@ To have dialogue change on different repeats of topics, you can check the shown 
 #### Example:
 ```renpy
 label monika_example:
-    ev = mas_getEV("monika_example")
+    $ ev = mas_getEV("monika_example")
 
     if ev.shown_count == 0:
         m 1hub "This is the first time you've seen this topic!"
