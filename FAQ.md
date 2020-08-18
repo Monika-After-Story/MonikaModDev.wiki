@@ -204,7 +204,9 @@ To resolve this:
 ### I run unstable MAS from a steam install of DDLC and got a traceback about `writelog` missing after updating.
 [top](#frequently-asked-questions-faq)
 
-Steam's folders are often write-protected, and may interfere with RenPy's built in updater. This results in incomplete installs even though it'll appear that it was successful. If you want to participate in unstable updates, its best to use a version of DDLC not from steam. We recommend using the [Doki Doki Mod Manager](https://doki.space) for easy management of DDLC installs with mods.
+Steam's folders are often write-protected, and may interfere with RenPy's built in updater. This results in incomplete installs even though it'll appear that it was successful. If you want to participate in unstable updates, its best to use a version of DDLC not from steam. We recommend making a fresh DDLC + MAS install specifically to run MAS and having another install for other mods (or use Doki Doki Mod Manager for those).
+
+We do NOT recommend using the Doki Doki Mod Manager with MAS as it is known to have issues.
 
 ### I have (some error) after updating from 0.10.4 and prior to 0.10.5 and newer.
 [top](#frequently-asked-questions-faq)
