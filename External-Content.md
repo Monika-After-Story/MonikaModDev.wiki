@@ -25,7 +25,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
 # Submods
 
 ## @CaptainHorse
-* [MAS-Additions](https://github.com/CaptainHorse/MAS-Additions) - **OUTDATED, DO NOT USE UNTIL THE AUTHOR FIXES IT**. Adds various feature to MAS, such as MIDI support, facial detection and more.
+* [MAS-Additions](Link Redacted as this is outdated and breaks your game) - **OUTDATED, DO NOT USE UNTIL THE AUTHOR FIXES IT**. Adds various feature to MAS, such as MIDI support, facial detection and more.
 
 ## @multimokia 
 * [Auto Hair Change](https://github.com/multimokia/MAS-Submods/releases/tag/AHC_2.3.2) - Monika ties her hair up during the day, lets it down during the night on her own.
