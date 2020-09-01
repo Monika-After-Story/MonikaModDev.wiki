@@ -697,7 +697,13 @@ Filter objects map specific filters to highlight codes, which determine which hi
 
 All sprite JSONs should be added to `game/mod_assets/monika/j/`. When MAS is launched, the `log/spj.txt` file will contain messages regarding the sprites, including warnings and errors encountered during parsing. Errors mean the sprite was **not** loaded. Warnings mean the sprite was loaded, but may have issues later on.
 
-Art files should go in the respective folders `game/mod_assets/monika/*/`, `game/mod_assets/thumbs/`. The `spj.txt` log file will contain warnings if the appropriate sprites are not found or not loadable.
+Art files should go in the respective folders:
+* `game/mod_assets/monika/a/*` - ACS
+* `game/mod_assets/monika/c/clothing_name/*` - clothes
+* `game/mod_assets/monika/h/*` - hair
+* `game/mod_assets/thumbs/*` - thumbnails for selectors
+
+The `spj.txt` log file will contain warnings if the appropriate sprites are not found or not loadable.
 
 # Prog points
 
