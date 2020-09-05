@@ -20,7 +20,7 @@ Looking inside the `location/spaceroom` folder, you can see that there are sever
 If you would like, you can make your background change dynamically with any kind of weather in the game. However, the only ones that are **required** are a day and night version. (Sunset can be handled in a later section if you don’t have an image for it.)
 
 Some things you might want to know for your image editing:
-- If you have any questions regarding the filters in use (day, night, sunset), or about making your own filter, or about recreating a filter in an image program, please make an issue and tag @ThePotatoGuy. This guide will **NOT** cover anything about custom filters.
+- If you have any questions regarding the filters in use (day, night, sunset), or about making your own filter, or about recreating a filter in an image program, please make an issue and tag **@ThePotatoGuy**. This guide will **NOT** cover anything about custom filters.
 - You should make sure that your images are the same size/resolution to the spaceroom files (1280x720). This is not strictly necessary, but an oddly-sized image may cause graphical glitches or fuzzy resolution.
 - Your images should be saved in a format which renpy can use when creating image tags. (Typically these are .png files)
 
