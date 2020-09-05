@@ -5,6 +5,9 @@ _This guide is intended for those who have little to no coding background. If yo
 
 **Important!:** For the sake of simplicity, I am going to be referring to the main folder where MAS is kept as _DDLC_. Yours may be named differently (such as DDLC-1.1.1-pc) depending on the version of DDLC you're running or if you renamed the file. It can be any name, just know that it will be referred to as such in this tutorial.
 
+**Addendum: The location selector is unlocked by two conditionals.**
+1. You have successfully created a .rpy file for your background(s) of choice.
+2. You meet a minimum affection requirement (Enamored, or 400+)
 
 ### Step 1: Folders and Files You Need To Know
 This step is most important if you have never added any submods or altered any graphics in MAS. For adding backgrounds, we are going to need to understand just **two** file directories inside MAS.
