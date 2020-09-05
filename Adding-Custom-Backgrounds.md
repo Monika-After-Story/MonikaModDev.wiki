@@ -185,25 +185,44 @@ At this point, our file will look like this.
         ),
 ```
 
-This bit of code has to do with how filters and time are handled.
-If you would like this background’s filters to work the same as the vanilla spaceroom, you can keep this exactly the same.
+The `MASBackgroundFilterManager` determines what filter should be shown at a certain time. This object consists of 3 `MASBackgroundFilterChunk` objects:
 
-If you want to customize your filter times, here is the basics of the code. For this, we’re going to be only looking at the code for sunrise.
+1. The first FilterChunk represents the time between midnight and the user-set sunrise time
+2. The second FilterChunk represents the time between the user-set sunrise and the user-set sunset
+3. The third FilterChunk represents the time between the user-set sunset and the next midnight
 
+Each FilterChunk can contain an arbitrary amount of `MASBackgroundFilterSlice` objects, which allows for any sort of filter pattern you want. You also do not need to worry about exact times since the FilterManager will organize the filters based on whatever time is available based on the user-set suntimes.
+
+_FilterManager Structure_
 ```renpy
-            MASBackgroundFilterChunk(
-                True,  < - Determines day or night. True is day, False is night.
-                None, < - Minlength of filter (?)
-                MASBackgroundFilterSlice.cachecreate(
-                    store.mas_sprites.FLT_SUNSET, < - Name of filter to use
-                    60, < - Minimum time filter must be shown, in seconds
-                    30*60, < - Maximum time filter can be shown, in seconds (* multiplies, so 30 minutes)
-                    10, < - Priority of filter.
-                ),
+MASBackgroundFilterManager(
+    <FilterChunk object>, # FilterChunk that represents time between midnight and user-set sunrise
+    <FilterChunk object>, # FilterChunk that represents time between user-set sunrise and user-set sunset
+    <FilterChunk object>, # FilterChunk that represents time between user-set sunset and the next midnight
+    <prog point> # OPTIONAL - allows you to run code between chunk transitions. May not always run. See the MASBackgroundFilterManager's constructor documentation for more info (in `zz_backgrounds.rpy`)
+)
 ```
-- You’ll see that night shows up twice in the filter manager, this is because MAS doesn’t currently account for wraparound past midnight. You’ll want to plan your filters accordingly.
-- FilterChunks determine time separated between day and night. FilterSlices are used for filter changes within that time frame. (If set to True, it’s day, if set to False, it’s night.) Vanilla MAS interprets sunrise and sunset as daytime, because they overlay on the day background. If you want a filter over night, you’ll want to use False.
 
+_FilterChunk Structure_
+```renpy
+MASBackgroundFilterChunk(
+    <boolean>, # pass True if this is a "day" chunk, False if this is a "night" chunk. This is important for determining appropriate dialogue as well as UI. In general, setting the 1st and 3rd chunks as night chunks and the second chunk as a day chunk is sufficient.
+    <prog point>, # allows you to run code between FilterSlice transitions. May not always run. Pass in None if you don't want to run any progpoints. See the MASBackgroundFilterChunk's constructor documentation for more info (in `zz_backgrounds.rpy`)
+    *slices # arbitrary number of FilterSlice objects, ordered in the exact order the filters should be shown during a time chunk.
+)
+```
+
+_FilterSlice Structure_
+```renpy
+MASBackgroundFilterSlice.cachecreate( # NOTE: this function caches slices so we don't make extra ones if a slice is identical. Always use this.
+    <name>, # the filter to associate with this time slice
+    <minlength>, # the shortest number of seconds this filter can exist for
+    <maxlength>, # OPTIONAL - the maxiumum number of seconds this filter can exist for. If not set, then this FilterSlice is unbounded and can have as much length as needed
+    <priority> # OPTIONAL - how important this slice is from 1-10. Larger numbers are more important. If not set, then this FilterSlice has a priority of 10.
+)
+```
+
+The FilterManager will appropriately size the FilterSlices until they span the FilterChunk. This is why the the only available options for FilterSlices are minimum and maxiumum lengths, which effectively bound how short or long a filter can be shown for. If there are too many FilterSlices for a FilterChunk, the FilterManager will omit FilterSlices with a lower priority.
 
 If you're copying the vanilla spaceroom filters, your .rpy will currently look a bit like this.
 
@@ -225,7 +244,7 @@ If you're copying the vanilla spaceroom filters, your .rpy will currently look a
             }),
         ),
 
-MASBackgroundFilterManager(
+        MASBackgroundFilterManager(
             MASBackgroundFilterChunk(
                 False,
                 None,
@@ -307,6 +326,7 @@ image submod_night_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom-n.png"
 image submod_ss_mcbedroom = MASFilteredSprite(
     store.mas_sprites.FLT_SUNSET,
     "mod_assets/location/mcbedroom/mcbedroom.png"
+)
 ```
 
 **Step 10: Finishing up!**
@@ -330,7 +350,7 @@ Last but not least, we'll review our file and double-check for any errors.
             }),
         ),
 
-MASBackgroundFilterManager(
+        MASBackgroundFilterManager(
             MASBackgroundFilterChunk(
                 False,
                 None,
