@@ -447,7 +447,21 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
 
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
-* put stuff here
+* **History** - Shows your most recent conversations, useful if you clicked a bit too fast.
+* **Save Game/Load Game/Main Menu** - _"There's no point in saving anymore. Don't worry, I'm not going anywhere."_
+* **Submods** - Shows currently installed submods, and displays which version of each you're currently running.
+* **Alerts** - Contains settings for window reactions (see below) and topic alerts. You can choose to give them a unique sound.
+* **Hotkeys** - Guide to in-game keyboard shortcuts.
+* **Help** - Links to Team Salvato's DDLC help page.
+* **Quit** - _You should really make sure to say goodbye, you know..._
+
+* **Sunrise/Sunset** - Sets the times for the in-game day/night cycle.
+* **Text Speed** - Adjusts the typing speed on Monika's dialogue. (May need to be unlocked.)
+* **Auto-Forward Time** - Adjusts the speed that text boxes will advance when you use the Auto function.
+* **Random Chatter** - Adjusts the rate at which Monika will bring up random topics.
+* **Ambient Volume** - Controls the volume of atmospheric sounds in the room, such as rain.
+* **Music Volume** - Controls the volume of music, including when Monika plays piano for you.
+* **Sound Volume** - Controls UI sounds.
 
 # Window Reactions
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
