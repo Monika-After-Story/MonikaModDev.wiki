@@ -2,10 +2,11 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 # TOC
 1. [Submods](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submods)
-   1. [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
-   2. [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
-   3. [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
-   4. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
+   1. [Booplicate](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#booplicate)
+   2. [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
+   3. [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
+   4. [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
+   5. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
 2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external)
 3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations)
    1. [Chinese (Simplified)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#chinese-simplified)
@@ -23,6 +24,10 @@ All submods, external development, translations, spritepacks, and pianonote pack
    8. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others-1)
 
 # Submods
+
+## @Booplicate
+* [YouTube Music](https://github.com/Booplicate/MAS-Submods-YouTubeMusic#installation) - Allows you to listen to YouTube music in the game.
+* [Submod Updater Plugin](https://github.com/Booplicate/MAS-Submods-SubmodUpdaterPlugin#installation) - Notifies you about new updates for installed submods and allows you to update them using the in-game updater.
 
 ## @CaptainHorse
 * [MAS-Additions](Link Redacted as this is outdated and breaks your game) - **OUTDATED, DO NOT USE UNTIL THE AUTHOR FIXES IT**. Adds various feature to MAS, such as MIDI support, facial detection and more.
