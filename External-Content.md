@@ -33,13 +33,18 @@ All submods, external development, translations, spritepacks, and pianonote pack
 * [MAS-Additions](Link Redacted as this is outdated and breaks your game) - **OUTDATED, DO NOT USE UNTIL THE AUTHOR FIXES IT**. Adds various feature to MAS, such as MIDI support, facial detection and more.
 
 ## @multimokia 
-* [Auto Hair Change](https://github.com/multimokia/MAS-Submods/releases/tag/AHC_2.3.2) - Monika ties her hair up during the day, lets it down during the night on her own.
-* [Font Change](https://github.com/multimokia/MAS-Submods/releases/tag/FC_3.0.0) - Changes Monika's text into her poem font, along with the history text.
-* [Nightmusic](https://github.com/multimokia/MAS-Submods/releases/tag/NM_2.1.4) - Allows Monika to play a song in the evening while you spend time together. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/NightMusic/Night%20Music/README.md))
-* [Auto Atmos Change](https://github.com/multimokia/MAS-Submods/releases/tag/AAC_2.0.6) - Makes the weather in MAS match the weather at your location. (Read the [readme](https://github.com/multimokia/MAS-Submods/blob/AutoWeatherChange/README.md))
-* [English Localization Settings](https://github.com/multimokia/MAS-Submods/releases/tag/EL_1.0.1) - Allows customization to fit the English locale you use more.
-* [All Scrollable Menus](https://github.com/multimokia/MAS-Submod-consistent-menus/releases/latest) - Replaces all menus with `mas_gen_scrollable_menu`s so Monika's face is never hidden, and menus are all consistent.
+* [Auto Atmos Change](https://github.com/multimokia/MAS-Submod-Auto-Atmos-Change/releases/latest) - Makes the weather in MAS match the weather at your location. (Read the [readme](https://github.com/multimokia/MAS-Submod-Auto-Atmos-Change/blob/AAC_2.0.7/README.md))
+* [Auto Outfit Change](https://github.com/multimokia/MAS-Submod-Auto-Outfit-Change/releases/latest) - Monika ties her hair up during the day, lets it down during the night on her own.
+* [Better Loading](https://github.com/multimokia/MAS-Util-Better-Loading/releases/latest) - A better loading system for the built-in Ren'Py loaders.
+* [English Localization Settings](https://github.com/multimokia/MAS-Submod-English-Localization-Settings/releases/latest) - Allows customization to fit the English locale you use more.
 * [Enhanced Idle](https://github.com/multimokia/MAS-Submod-Enhanced-Idle/releases/latest) - Adjusts the idle poses for Monika at affectionate and above to occasionally have her look at what you're doing (where your cursor is)
+* [Font Change](https://github.com/multimokia/MAS-Submod-Font-Change/releases/latest) - Changes Monika's text into her poem font, along with the history text.
+* [Nightmusic](https://github.com/multimokia/MAS-Submod-Nightmusic/releases/latest) - Allows Monika to play a song in the evening while you spend time together. (Read the [readme](https://github.com/multimokia/MAS-Submod-Nightmusic/blob/master/README.md))
+
+
+* [All Scrollable Menus](https://github.com/multimokia/MAS-Submod-consistent-menus/releases/latest) - Replaces all menus with `mas_gen_scrollable_menu`s so Monika's face is never hidden, and menus are all consistent.
+
+
 
 ## @zombiepigdragon
 * [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta.
