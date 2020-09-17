@@ -44,6 +44,8 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 * [All Scrollable Menus](https://github.com/multimokia/MAS-Submod-consistent-menus/releases/latest) - Replaces all menus with `mas_gen_scrollable_menu`s so Monika's face is never hidden, and menus are all consistent.
 
+## @tw4449
+* [Room Selection Pack](https://github.com/tw4449/tw4449-Custom-Room-Selection-Pack-Main-Repository/tree/master) - This submod adds various custom rooms by tw4449.
 
 
 ## @zombiepigdragon
