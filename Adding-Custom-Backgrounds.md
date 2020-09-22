@@ -299,6 +299,8 @@ If you're copying the vanilla spaceroom filters, your .rpy will currently look a
 We should make sure unlocked is set to True, so that your background will show up in the selector.
 entry_pp and exit_pp can be used for advanced customization, such as locking or unlocking topics specific to this background. These will not be covered in this guide, and can be left as-is for a basic background.
 
+This is also the section where you can set several other variables. `hide_calendar = True` will remove the calendar in this background. `disable_progressive = True` will prevent the weather from changing on its own. `hide_masks = True` will disable the animated weather outside. If you have a window in your background, you'll want to set `hide_masks = False`.
+
 **Step 9: Image IDs**
 We’re almost done! We just have one last bit of code to look at.
 
