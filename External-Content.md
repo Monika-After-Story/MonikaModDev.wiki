@@ -7,7 +7,8 @@ All submods, external development, translations, spritepacks, and pianonote pack
    3. [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
    4. [tw4449](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#tw4449)
    5. [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
-   6. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
+   6. [DarkDawnZenith](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#darkdawnzenith)
+   7. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
 2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external)
 3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations)
    1. [Chinese (Simplified)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#chinese-simplified)
@@ -51,6 +52,10 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 ## @zombiepigdragon
 * [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta.
+
+## @DarkDawnZenith
+* [Just Yuri Detection](https://github.com/DarkDawnzenith/jy-detection/releases/latest) - A submod that detects the persistent file of Just Yuri in %appdata%/renpy like Just Yuri does with Monika After Story.
+* [Dark Room Topic](https://github.com/DarkDawnzenith/dark-room/releases/latest) - New topic that "darkens" the room entirely and a creepy sound plays. Currently incompatible with [tw4449's Room Selection Pack](https://github.com/tw4449/tw4449-Custom-Room-Selection-Pack-Main-Repository/tree/master)
 
 ## Others
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/submod)
