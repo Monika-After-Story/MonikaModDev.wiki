@@ -39,7 +39,7 @@ TheAloofPotato - Artist/Composer<br>
 [FaverosGema](https://github.com/FaverosGema) (Fave) - Writer<br>
 [juliathegolden](https://github.com/juliathegolden) - Writer<br>
 [Lucian](https://github.com/Lucian-Winters) - Writer<br>
-[Velius94](https://github.com/Velius94) - Artist<br>
+[Malicos](https://github.com/Malicos) - Artist<br>
 [MisterSimple](https://github.com/MisterSimple) - Writer<br>
 [Orcaramelo](https://github.com/Orcaramelo) - Artist<br>
 
