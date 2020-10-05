@@ -51,7 +51,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 
 ## @zombiepigdragon
-* [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta.
+* [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta. (Author no longer supports; Last updated March 15, 2020)
 
 ## @DarkDawnZenith
 * [Just Yuri Detection](https://github.com/DarkDawnzenith/jy-detection/releases/latest) - A submod that detects the persistent file of Just Yuri in %appdata%/renpy like Just Yuri does with Monika After Story.
