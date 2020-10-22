@@ -93,7 +93,7 @@ init 5 python:
 * `rules`:
   - A dictionary of rules for the event
   - Available rules:
-    - `"no unlock"`:
+    - `"no_unlock"`:
       - Only applies to `pool` topics.
       - Takes no value.
       - Ensures that the topic will not be unlocked via random pool unlocks.
