@@ -3,7 +3,7 @@
 **DO NOT CHANGE EXISTING CODE JUST TO CHANGE THE STYLE**
 
 If you are editing the existing code significantly, then it is okay to change the style. Otherwise keep any additions consistent with the nearby code.
-Changes that are just code style are a waste of resources, and any changes that are solely of this nature will be undone, or just rejected.
+Changes that are just code style changes are a waste of resources and disrespectful to the contributor who wrote the original code, and any such changes will be undone, or rejected.
 This includes, but is not limited to:
 
 * adding/removing whitespace lines
