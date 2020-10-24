@@ -1,6 +1,15 @@
 # Coding Style
 
-We don't have a strict style guideline, but here's a couple of conventions
+**DO NOT CHANGE EXISTING CODE JUST TO CHANGE THE STYLE**
+If you are editing the existing code significantly, then it is okay to change the style. Otherwise keep any additions consistent with the nearby code.
+This is a waste of resources, and any changes that are solely of this nature will be undone, or just rejected.
+This includes:
+* adding/removing whitespace lines
+* changing comment style
+* changing linebreak style
+* changing indentation (except for syntax errors)
+
+Otherwise, we don't have a strict style guideline, but here's a couple of conventions
 we like to follow:
 
 ### Indentation
