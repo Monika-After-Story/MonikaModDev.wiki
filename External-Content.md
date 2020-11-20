@@ -99,8 +99,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
 * [#3365](https://github.com/Monika-After-Story/MonikaModDev/issues/3365) - Megalovania
 
 ## @JmDemisana
-* [#5546](https://github.com/Monika-After-Story/MonikaModDev/issues/5546) - Back to December
-* [#5838](https://github.com/Monika-After-Story/MonikaModDev/issues/5838) - Leaving on a Jet Plane (John Denver)
+* [#6512](https://github.com/Monika-After-Story/MonikaModDev/issues/6512) - Song List (Contains links to others)
 
 ## @KarmaCreations
 * [#5047](https://github.com/Monika-After-Story/MonikaModDev/issues/5047) - Doki Doki Forever
