@@ -2,29 +2,30 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 # TOC
 1. [Submods](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submods)
-   1. [Booplicate](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#booplicate)
-   2. [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
-   3. [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
-   4. [tw4449](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#tw4449)
-   5. [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
-   6. [DarkDawnZenith](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#darkdawnzenith)
-   7. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
+   * [Booplicate](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#booplicate)
+   * [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
+   * [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
+   * [tw4449](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#tw4449)
+   * [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
+   * [DarkDawnZenith](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#darkdawnzenith)
+   * [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
 2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external)
 3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations)
-   1. [Chinese (Simplified)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#chinese-simplified)
-   2. [Portuguese (Brazil)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#portuguese-brazil)
-   3. [Russian](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#russian)
-   4. [Spanish](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#spanish)
+   * [Chinese (Simplified)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#chinese-simplified)
+   * [Portuguese (Brazil)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#portuguese-brazil)
+   * [Russian](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#russian)
+   * [Spanish](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#spanish)
 4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#sprite-packs)
 5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#piano-notes)
-   1. [Abc2557](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#abc2557)
-   2. [FluffyMuffinMeyer](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#fluffymuffinmeyer)
-   3. [ForceDog](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#forcedog)
-   4. [JmDemisana](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#jmdemisana)
-   5. [KarmaCreations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#karmacreations)
-   6. [kkrosie123](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#kkrosie123)
-   7. [SamanthaLind](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#samanthalind)
-   8. [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others-1)
+   * [Abc2557](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#abc2557)
+   * [FluffyMuffinMeyer](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#fluffymuffinmeyer)
+   * [ForceDog](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#forcedog)
+   * [JmDemisana](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#jmdemisana)
+   * [KarmaCreations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#karmacreations)
+   * [kkrosie123](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#kkrosie123)
+   * [lucasedition](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#lucasedition)
+   * [SamanthaLind](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#samanthalind)
+   * [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others-1)
 
 # Submods
 
@@ -108,6 +109,9 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 ## @kkrosie123
 * [#4483](https://github.com/Monika-After-Story/MonikaModDev/issues/4483) - Music Checklist (Contains links to others)
+
+## @lucasedition
+* [#6537](https://github.com/Monika-After-Story/MonikaModDev/issues/6537) - Jotaro Theme (no JSON)
 
 ## @SamanthaLind
 * [#5639](https://github.com/Monika-After-Story/MonikaModDev/issues/5639) - Everything's Alright
