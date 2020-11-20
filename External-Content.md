@@ -14,6 +14,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
    1. [Chinese (Simplified)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#chinese-simplified)
    2. [Portuguese (Brazil)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#portuguese-brazil)
    3. [Russian](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#russian)
+   4. [Spanish](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#spanish)
 4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#sprite-packs)
 5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#piano-notes)
    1. [Abc2557](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#abc2557)
@@ -76,6 +77,8 @@ All submods, external development, translations, spritepacks, and pianonote pack
 ### Russian:
 * [#3761](https://github.com/Monika-After-Story/MonikaModDev/issues/3761) - by @SuperRage1274
 * [#3826 ](https://github.com/Monika-After-Story/MonikaModDev/issues/3826) - by @Neko-Monika
+### Spanish:
+* [#6673](https://github.com/Monika-After-Story/MonikaModDev/issues/6673) - by various people
 
 # Sprite Packs
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/spritepack)
