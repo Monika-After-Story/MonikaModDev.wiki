@@ -10,6 +10,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
    * [DarkDawnZenith](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#darkdawnzenith)
    * [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
 2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external)
+   * [cafuneandchill](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#cafuneandchill)
 3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations)
    * [Chinese (Simplified)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#chinese-simplified)
    * [Portuguese (Brazil)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#portuguese-brazil)
@@ -64,6 +65,9 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 # External
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/external)
+
+## @cafuneandchill
+* [Spritepack installer](https://github.com/Monika-After-Story/MonikaModDev/issues/6701)
 
 # Translations 
 ### Regarding translations
