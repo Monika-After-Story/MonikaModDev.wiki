@@ -1,3 +1,17 @@
+# TOC
+1. [Intro](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#welcome-to-a-complete-newbies-guide-to-the-mas-location-system)
+2. [Step 1 - Folders and Files](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-1-folders-and-files-you-need-to-know)
+3. [Step 2 - Images and Editing](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-2-images-and-editing)
+4. [Step 3 - Image Names and Folders](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-3-image-names-and-folders)
+5. [Step 4 - Coding Prep](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-4-coding-prep)
+6. [Step 5 - Background IDs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-5-background-ids)
+7. [Step 6 - MASWeatherMaps](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-6-mas-weather-maps)
+8. [Step 7 - MASFilterManager](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-7-mas-filter-manager)
+9. [Step 8 - Unlocking bg and prog points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-8-unlocking-the-background-and-programming-points)
+10. [Step 9 - Image IDs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-9-image-ids)
+11. [Step 10 - Finishing Up](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-10-finishing-up)
+
+
 Note: This guide is up-to-date with the sunset update, but is missing information on how to create custom filters.
 
 ### Welcome to a complete newbie's guide to the MAS location system!
