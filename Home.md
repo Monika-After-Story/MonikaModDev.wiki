@@ -4,6 +4,7 @@ The wiki contains the following:
 * [Adding Custom Backgrounds](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds)
 * [Adding Custom Music](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Music)
 * [Adding Custom Songs to Piano](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Piano-Songs)
+* [Adding Decorations for Custom Backgrounds](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds)
 * [Adding Sprite Objects](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects)
 * [Code of Conduct](https://github.com/Monika-After-Story/MonikaModDev/wiki/Code-of-Conduct)
 * [Coding Style](https://github.com/Monika-After-Story/MonikaModDev/wiki/Coding-Style)
