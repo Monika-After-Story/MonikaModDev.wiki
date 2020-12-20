@@ -114,7 +114,7 @@ Future development will allow for showing a specific image tag instead of the de
 # Standard Decoration objects
 
 To test how these look/default positioning, use the show deco API with `show_now` as True.
-**NOTE:** all composite images probably won't work on other backgrounds. Our apologizes. 
+**NOTE:** all composite images probably won't work on other backgrounds. Our apologies. 
 
 ### player-bday
 * **coming soon**
