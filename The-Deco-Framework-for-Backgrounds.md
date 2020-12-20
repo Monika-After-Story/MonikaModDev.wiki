@@ -4,7 +4,7 @@ This guide is written for **custom background creators**, and does not do a deep
 See [Usage](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#usage) to skip over background explanations.
 
 # TOC
-* [Components](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds)
+* [Components](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#components)
     * [`MASImageTagDecoration`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#masimagetagdecoration)
     * [`MASAdvancedDecoFrame`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#masadvanceddecoframe)
     * [`MASImageTagDecoDefinition`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#masimagetagdecodefinition)
