@@ -10,7 +10,7 @@
 * [Step 8 - Unlocking bg and prog points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-8-unlocking-the-background-and-programming-points)
 * [Step 9 - Image IDs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-9-image-ids)
 * [Step 10 - Finishing Up](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-10-finishing-up)
-
+* [Step 11 - Decoration objects](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Custom-Backgrounds#step-11---decoration-objects)
 
 Note: This guide is up-to-date with the sunset update, but is missing information on how to create custom filters.
 
