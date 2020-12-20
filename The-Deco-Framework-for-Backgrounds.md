@@ -1,9 +1,28 @@
 Version 0.11.7 introduced the image tag-based decoration framework, which allows for an image tag to automatically be hidden/shown in different locations depending on the current background.
 
 This guide is written for **custom background creators**, and does not do a deep dive into the technical aspects of the framework.
+See [Usage](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#usage) to skip over background explanations.
 
 # TOC
-* TODO
+* [Components](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds)
+    * [`MASImageTagDecoration`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#masimagetagdecoration)
+    * [`MASAdvancedDecoFrame`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#masadvanceddecoframe)
+    * [`MASImageTagDecoDefinition`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#masimagetagdecodefinition)
+* [System Behavior](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#system-behavior-simplified)
+* [Usage](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#usage)
+    * [Step 1 - determine decoration objects to use](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#step-1---determine-which-decoration-objects-work-for-your-background)
+    * [Step 2 - register decoration objects](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#step-2---register-those-decoration-objects-for-your-background)
+* [Future Development](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#future-development)
+* [Standard Decoration Objects](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#standard-decoration-objects)
+    * [player-bday](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#player-bday)
+    * [o31](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#o31)
+    * [d25](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#d25)
+* [APIs](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#apis)
+    * [`MASImageTagDecoDefinition.register_img`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#masimagetagdecodefinitionregister_img)
+    * [`MASImageTagDecoDefinition.register_img_same`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#masimagetagdecodefinitionregister_img_same)
+    * [`mas_showDecoTag`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#mas_showdecotag)
+    * [`mas_hideDecoTag`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#mas_hidedecotag)
+    * [`mas_isDecoTagVisible`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#mas_isdecotagvisible)
 
 # Components
 
