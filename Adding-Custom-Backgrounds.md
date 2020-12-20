@@ -436,3 +436,7 @@ Make sure your file is saved as .rpy, and you can set it into your MAS folder.
 When you next launch MAS, you should have a dialogue option under “Hey, Monika… > Location”
 
 Enjoy your new backgrounds!
+
+### Step 11 - Decoration objects
+
+If you want to show decoration objects (like how we decorate the spaceroom on holidays), you will need to register the decorations for your backgrounds. See [The Deco Framework for Backgrounds](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds) for info on how to do this.
