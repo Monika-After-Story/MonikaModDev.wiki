@@ -59,6 +59,9 @@ TDmarab2 - Pong<br>
 
 ### Discord Community Artists<br>
 [Professor-JMO](https://github.com/Professor-JMO)<br>
+Mocca Bun<br>
+[Briar Young](https://github.com/kkrosie123)<br>
+Milamber<br>
 
 ### Art Donors<br>
 [Difu](https://github.com/B-Difu)<br>
