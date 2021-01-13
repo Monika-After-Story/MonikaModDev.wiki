@@ -19,6 +19,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
 4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#sprite-packs)
 5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#piano-notes)
    * [Abc2557](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#abc2557)
+   * [AlmaHue](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#almahue)
    * [Finnthefox24](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#finnthefox24)
    * [FluffyMuffinMeyer](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#fluffymuffinmeyer)
    * [ForceDog](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#forcedog)
@@ -96,6 +97,9 @@ All submods, external development, translations, spritepacks, and pianonote pack
 * [#5707](https://github.com/Monika-After-Story/MonikaModDev/issues/5707) - Bonetrousle (no JSON)
 * [#5182](https://github.com/Monika-After-Story/MonikaModDev/issues/5182) - Deck the Halls
 * [#5705](https://github.com/Monika-After-Story/MonikaModDev/issues/5705) - His Theme (Undertale)
+
+## @AlmaHue
+* [#6875](https://github.com/Monika-After-Story/MonikaModDev/issues/6875) - Sayonara
 
 ## @Finnthefox24
 * [#6848](https://github.com/Monika-After-Story/MonikaModDev/issues/6848) - Mexico - Alestorm
