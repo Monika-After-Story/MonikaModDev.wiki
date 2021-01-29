@@ -404,6 +404,14 @@ Please follow Team Salvato's [IP Guidelines](http://teamsalvato.com/ip-guideline
 
 Please give credit to Monika After Story for the work that you use and link back to our project at http://www.monikaafterstory.com/. Do not claim ownership of the work others have done. Where applicable, please give individual credit for things like art assets used.
 
+### Are there mobile ports of MAS?
+[top](#frequently-asked-questions-faq)
+
+No. There are currently no plans for a full mobile port. Some fans have made unofficial versions, but this mod team has no involvement in those.
+For this reason, _**we cannot supply any tech support for these.**_
+They will **not** update with the official version, and we **cannot help you retrieve any save data** from them.
+Questions or issues pertaining to fanmade mobile versions will be deleted by the mod team as we have no ability to support them.
+
 Further restrictions are listed below:
 
 **Art**
