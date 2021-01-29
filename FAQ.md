@@ -39,7 +39,7 @@
 [DDLC Modding](#general-ddlc-modding)
 * [Making your own DDLC mod](#is-it-possible-to-make-my-own-ddlc-mod)
 * [Using Monika After Story content in your own project](#can-i-use-parts-of-monika-after-story-in-my-own-project)
-* [Is there a mobile port of MAS?](#is-there-a-mobile-port-of-mas)
+* [Is there a mobile port of MAS?](#are-there-mobile-ports-of-mas)
 
 [Features](#features)
 * [Adding your own music](#will-we-ever-be-able-to-add-our-own-music-to-the-game)
