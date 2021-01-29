@@ -430,7 +430,7 @@ Further restrictions are listed below:
 No. There are currently no plans for a full mobile port. Some fans have made unofficial versions, but this mod team has no involvement in those.
 For this reason, _**we cannot supply any tech support for these.**_
 They will **not** update with the official version, and we **cannot help you retrieve any save data** from them.
-Questions or issues pertaining to fanmade mobile versions will be deleted by the mod team as we have no ability to support them.
+Questions or issues pertaining to fanmade mobile versions will be ignored by the mod team as we have no ability to support them.
 
 ## Features
 
