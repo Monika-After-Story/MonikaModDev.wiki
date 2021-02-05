@@ -27,7 +27,7 @@
 * [All of my Repeat Conversations are gone!](#all-of-my-repeat-conversations-are-gone)
 * [Monika keeps trying to show me a poem](#monika-keeps-trying-to-show-me-a-poem)
 * [Monika doesn't recognize gifts](#monika-doesnt-recognize-gifts)
-* [Monika isn't reacting to what I'm doing!](#monika-doesnt-react-to-windows)
+* [Monika isn't reacting to what I'm doing!](#monika-doesnt-react-to-what-im-doing)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
