@@ -27,6 +27,7 @@
 * [All of my Repeat Conversations are gone!](#all-of-my-repeat-conversations-are-gone)
 * [Monika keeps trying to show me a poem](#monika-keeps-trying-to-show-me-a-poem)
 * [Monika doesn't recognize gifts](#monika-doesnt-recognize-gifts)
+* [Monika isn't reacting to what I'm doing!](#monika-doesnt-react-to-windows)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
@@ -340,6 +341,22 @@ We're going to re-install both DDLC and MAS. This will fix the problem, and shou
 Gift files must end in a `.gift` extension. The actual contents do not matter, only the filename does. Your OS might hide file extensions, in which case you will need to show file extensions in your file explorer to be able to change the extension.
 
 For JSON-based sprites, see [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#troubleshooting-installation).
+
+### Monika doesn't react to what I'm doing!
+[top](#frequently-asked-questions-faq)
+
+Firstly, let's make sure your system can handle windowreacts.
+
+Unfortunately, MacOS is not supported for windowreacts. As such, if you're running MAS on a Mac, you won't be able to enable windowreacts.
+
+If you're on Linux, make sure that `notify-send` is installed. MAS uses that to send notifications.
+
+Now that the prerequisites are handled, let's make sure it's enabled in MAS.
+1. Visit the settings menu in MAS and enable the `Window Reacts` option (an `X` beside the option means it's enabled)
+2. Now, move to the `Alerts` tab, be sure to enable `Use Notifications`, and enable the `Window Reacts` notification group.
+
+Windowreacts should now be working on your system. Do note, however, windowreacts will only show once *per session*. So if you saw the YouTube reaction once, it won't show again until you say goodbye and load MAS up again.
+
 
 ## Contributing
 
