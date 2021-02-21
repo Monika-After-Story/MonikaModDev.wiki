@@ -80,6 +80,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
 ### Chinese (Simplified):
 * [#5691](https://github.com/Monika-After-Story/MonikaModDev/issues/5691) - by various people
 * [#6872](https://github.com/Monika-After-Story/MonikaModDev/issues/6872) - by various people - latest
+* [#7021](https://github.com/Monika-After-Story/MonikaModDev/issues/7021) - by various people - for the Android app made by **someone else**.
 ### Portuguese (Brazil):
 * [external link](https://www.dokidokitraducoes.com/mas)
 ### Russian:
