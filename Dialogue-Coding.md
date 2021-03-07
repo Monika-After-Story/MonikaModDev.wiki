@@ -152,7 +152,7 @@ See `definitions.rpy` for the full list of properties. Many of these properties 
 
 Dialogue is standard Ren'Py dialogue code. The general format is:
 
-```
+```renpy
 m spritecode "Dialogue"
 ```
 
