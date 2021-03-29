@@ -29,7 +29,14 @@ For new game art or music, please open a ticket on [issues](https://github.com/B
 ### Bug fixes and New Software Features
  Making changes to the code for the game is a bit more involved. Here are a few steps you should take:
 
-1. Make a second install of DDLC and MAS (and make your persistent local to that install. See instructions [here](https://www.reddit.com/r/DDLCMods/comments/9i8rh1/method_to_port_ddlc_to_a_flash_drive/))
+1. Make a second install of DDLC and MAS (and make your persistent local to that install:
+  - To make a localized persistent, you may use the following steps:
+  - Open `DDLC.py` in a text editor
+  - Scroll down to line 49
+  - After the line `if save_directory is None`, move to the next line, and add `return gamedir + "/saves"`
+  - Delete the rest of the content in the block
+  - Save and close the file
+  - Launching that install will start from scratch, its persistent will be at `DDLC/game/saves/persistent`
 2. Fork this repository or make a local git clone by clicking the button labeled "Clone or Download" above.
 3. Make your changes to the code in your working directory using a code editor of your choice (Visual Studio Code is a good and lightweight editor).
 4. Copy the files you edited into the `/game` folder of the new MAS install and launch it. They will automatically be compiled and be ready to test when MAS loads.
