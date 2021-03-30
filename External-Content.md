@@ -44,7 +44,6 @@ All submods, external development, translations, spritepacks, and pianonote pack
 * [Auto Outfit Change](https://github.com/multimokia/MAS-Submod-Auto-Outfit-Change/releases/latest) - Monika ties her hair up during the day, lets it down during the night on her own.
 * [Better Loading](https://github.com/multimokia/MAS-Util-Better-Loading/releases/latest) - A better loading system for the built-in Ren'Py loaders.
 * [English Localization Settings](https://github.com/multimokia/MAS-Submod-English-Localization-Settings/releases/latest) - Allows customization to fit the English locale you use more.
-* [Enhanced Idle](https://github.com/multimokia/MAS-Submod-Enhanced-Idle/releases/latest) - Adjusts the idle poses for Monika at affectionate and above to occasionally have her look at what you're doing (where your cursor is)
 * [Font Change](https://github.com/multimokia/MAS-Submod-Font-Change/releases/latest) - Changes Monika's text into her poem font, along with the history text.
 * [Nightmusic](https://github.com/multimokia/MAS-Submod-Nightmusic/releases/latest) - Allows Monika to play a song in the evening while you spend time together. (Read the [readme](https://github.com/multimokia/MAS-Submod-Nightmusic/blob/master/README.md))
 
