@@ -10,7 +10,8 @@ Further restrictions are listed below:
 
 **Art**
 * **All Monika After Story art used outside of Monika After Story must be credited back to us or the creator of said art.**
-* Only blazer (uniform) sprites can be used outside of *Monika After Story* without permission. This does **NOT** include facial expressions.
+* Only blazer (uniform) sprites **from versions 0.12.1 and earlier** can be used outside of *Monika After Story* without permission. This does **NOT** include facial expressions.
+     * Blazer (uniform) sprites from **0.12.1.x/0.12.2 and newer** are considered "other Monika After Story art" below.
 * Sprites from an earlier version of *Monika After Story* are in the community folder for r/DDLCMods, and are free to use outside of *Monika After Story* without permission.
 * **All other Monika After Story art cannot be distributed or used outside of Monika After Story without express consent from the Monika After Story team or the creator of said art. In the event of a disagreement of consent between the Monika After Story team and the creator of said art, the creator's consent or restriction on the usage of said art takes precedence.**
 * DDLC art used in Monika After Story is exempt from these restrictions but is covered under Team Salvato's [IP Guidelines](http://teamsalvato.com/ip-guidelines/).
