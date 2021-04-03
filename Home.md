@@ -19,6 +19,7 @@ The wiki contains the following:
 * [Rules System](https://github.com/Monika-After-Story/MonikaModDev/wiki/Rules-System)
 * [Testing Flow/Bug Testing](https://github.com/Monika-After-Story/MonikaModDev/wiki/Testing-Flow-and-Bug-Testing)
 * [Troubleshooting](https://github.com/Monika-After-Story/MonikaModDev/wiki/Troubleshooting)
+* [Using MAS content in your own project](https://github.com/Monika-After-Story/MonikaModDev/wiki/Using-parts-of-Monika-After-Story-in-your-own-project)
 
 This wiki and its pages can be edited by anyone, provided the information is kept relevant and not tampered with.
 
