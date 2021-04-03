@@ -25,3 +25,4 @@ Further restrictions are listed below:
 **Code**
 * **All Monika After Story code used outside of Monika After Story must be credited back to us.**
 * **All Monika After Story code cannot be distributed or used outside of Monika After Story without express consent from the Monika After Story team.**
+* External libraries and packages (i.e: some of the libraries in the `python-packages` folder) that are **not created by the Monika After Story team** should not be considered "Monika After Story code" and therefore are **exempt** from these restrictions.
