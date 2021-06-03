@@ -1,7 +1,5 @@
 # Intro
 
-Accepting features from version **0.10.0** and previous.
-
 **WARNING** everything in here consists of spoilers for this mod.
 
 As suggested by an issue, this page will server as a general listing of all the little things we've added. 
