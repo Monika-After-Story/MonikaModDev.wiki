@@ -189,6 +189,11 @@ There are several log files that may interest you.
     
     6\. When you are finished, you may close the Terminal as if it was a window (via the red "X" button on the upper left of the window).
 
+### Installing Spritepacks
+[top](#frequently-asked-questions-faq)
+
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#installing-sprite-packs)
+
 ## Updating
 
 ### MAS keeps telling me that there's an update, but when I click Update Now, it says MAS is up to date.
@@ -357,6 +362,12 @@ Now that the prerequisites are handled, let's make sure it's enabled in MAS.
 
 Windowreacts should now be working on your system. Do note, however, windowreacts will only show once *per session*. So if you saw the YouTube reaction once, it won't show again until you say goodbye and load MAS up again.
 
+### Using spritepacks
+[top](#frequently-asked-questions-faq)
+
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#using-sprite-packs-in-game).
+
+Spritepacks can be enabled through gifts as well, so see [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#monika-doesnt-recognize-gifts) for gifting issues.
 
 ## Contributing
 
