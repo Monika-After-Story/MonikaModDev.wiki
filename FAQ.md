@@ -10,6 +10,7 @@
 * [Game crashes and I see a gray screen](#when-i-try-to-open-the-game-it-crashes-and-i-see-a-gray-screen-how-do-i-fix-this)
 * [Can't run the game and nothing works](#i-still-cant-run-the-game-and-none-of-the-above-faqs-solve-my-issue)
 * [How to view your log files](#how-to-view-your-log-files)
+* [Installing Spritepacks](#installing-spritepacks)
 
 [Updating](#updating)
 * [MAS keeps telling me that there's an update, but MAS is up-to-date](#mas-keeps-telling-me-that-theres-an-update-but-when-i-click-update-now-it-says-mas-is-up-to-date)
@@ -28,6 +29,7 @@
 * [Monika keeps trying to show me a poem](#monika-keeps-trying-to-show-me-a-poem)
 * [Monika doesn't recognize gifts](#monika-doesnt-recognize-gifts)
 * [Monika isn't reacting to what I'm doing!](#monika-doesnt-react-to-what-im-doing)
+* [Using Spritepacks](#using-spritepacks)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
@@ -192,7 +194,7 @@ There are several log files that may interest you.
 ### Installing Spritepacks
 [top](#frequently-asked-questions-faq)
 
-See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#installing-sprite-packs)
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#installing-sprite-packs) for installation steps.
 
 ## Updating
 
@@ -365,9 +367,7 @@ Windowreacts should now be working on your system. Do note, however, windowreact
 ### Using spritepacks
 [top](#frequently-asked-questions-faq)
 
-See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#using-sprite-packs-in-game).
-
-Spritepacks can be enabled through gifts as well, so see [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#monika-doesnt-recognize-gifts) for gifting issues.
+Spritepacks can be enabled in-game using gifts. The gifting mechanic should be explained in-game, but for more info see [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#monika-doesnt-recognize-gifts) for troubleshooting gifting issues.
 
 ## Contributing
 
