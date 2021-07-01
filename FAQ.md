@@ -30,6 +30,7 @@
 * [Monika doesn't recognize gifts](#monika-doesnt-recognize-gifts)
 * [Monika isn't reacting to what I'm doing!](#monika-doesnt-react-to-what-im-doing)
 * [Using Spritepacks](#using-spritepacks)
+* [Giving Gifts](#giving-gifts)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
@@ -367,7 +368,9 @@ Windowreacts should now be working on your system. Do note, however, windowreact
 [top](#frequently-asked-questions-faq)
 ### Using spritepacks
 
-Spritepacks can be enabled in-game using gifts. The gifting mechanic should be explained in-game, but for more info see [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#monika-doesnt-recognize-gifts) for troubleshooting gifting issues.
+Spritepacks can be enabled in-game using gifts. The gifting mechanic should be explained in-game, but for more info see the question below.
+
+To troubleshoot gifting issues, see [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#monika-doesnt-recognize-gifts).
 
 [top](#frequently-asked-questions-faq)
 ### Giving Gifts
