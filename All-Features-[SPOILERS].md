@@ -28,7 +28,6 @@ Also, please keep content in the current release out of here until 1 release ver
 * [Window Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#window-reactions)
 
 # Affection
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 ### _Introduction_
 Affection is a progression system for your relationship with Monika. This progress defines how she feels towards the player, by the particular ways you interact with her, along with how often you do these interactions. Your affection can change positively or negatively, depending on the type of action you relay towards Monika.
@@ -163,8 +162,8 @@ Monika will also change expressions and poses at random, while she is idle or no
 5. The bottom-most line of text displays your most recent affection level.
 6. When you are finished, you may close the Terminal as if it was a window (via the red "X" button on the upper left of the window.)
 
-# Calendar
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+# Calendar
 
 * Lists holidays and Monika's birthday. Located behind Monika in the spaceroom, can be accessed by clicking on it.
 
@@ -186,20 +185,19 @@ the remaining anniversaries are as follows:
 
 * The player's birthday will also appear on the calendar after Monika asks for your birthdate.
 
-# Chess
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+# Chess
 
 * Play with Monika in chess. If you lose enough times, Monika will go easier on you.
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 # Files 
 (anything involving the actual mod files)
 
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
-
 * put stuff here
 
-# Gifts:
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+# Gifts:
 
 * Good Gifts will Give Affection 
 * Neutral Gifts will Give No Affection
@@ -297,24 +295,24 @@ When you return home, you may get some affection from Monika based on how much t
 ### _"Goodbye."_
 Monika will say a random farewell; however, if you say this at reasonable hours to go to sleep, she'll assume you're going to bed, and she'll wish you sweet dreams.
 
-# Greetings
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+# Greetings
 
 * Randomly, there will be a black screen and you will be presented with a choice to knock or enter the room. If you decide to knock, Monika will ask you to wait as she tidies up the place. If you go in, she will be surprised and quickly "cleans" up the room back into the usual classroom setting you usually see her in. Monika will ask you to knock in the future.
 * There is a random chance of a 'jumpscare' event firing up, showing a glitched sprite of Yuri, followed by a panicked Monika describing it as a side effect of her tinkering with the code. This is currently a one-time-only event.
 
-# Hangman
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+# Hangman
 
 * Monika will pick a word at random, prompting you to enter your guesses on what letters comform the word. She will give you a hint on who'd like the word the most.
 
-# Music
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+# Music
 
 * Change the BGM. Contains songs from the game's OST and fan-made remixes.
 
-# Piano
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+# Piano
 
 * Let her listen to you playing, she may even join in. Playing Your Reality or Happy Birthday to her prompts reactions based on how well you're playing.
 
@@ -375,20 +373,20 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
         o u i t p o
         I'll leave you be
         w e t t
-# Pong
+
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+# Pong
 
 * Play the very first type of videogame that existed, with Monika as your opponent!
 
-# Topics
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+# Topics
 
 * There are various topics around to which Monika will talk about. It can range from sports to lifestyle, works of art or even reflect on her actions.
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 # UI
 (Things involving the User Interface. This includes the settings screen)
-
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 
 * **History** - Shows your most recent conversations, useful if you clicked a bit too fast.
 * **Save Game/Load Game/Main Menu** - _"There's no point in saving anymore. Don't worry, I'm not going anywhere."_
@@ -406,8 +404,8 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
 * **Music Volume** - Controls the volume of music, including when Monika plays piano for you.
 * **Sound Volume** - Controls UI sounds.
 
-# Window Reactions
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
+# Window Reactions
 
 This is a feature that allows Monika to detect your current active window and make comments/quips about what she sees.
 
