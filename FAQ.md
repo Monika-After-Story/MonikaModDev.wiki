@@ -292,7 +292,7 @@ Various issues may arise where you need to restore an older save of MAS. Please 
 
 **IMPORTANT:  Before continuing, make a backup of the folder containing the persistent files so you have a copy if needed.**
 
-After doing so, you should see a file named `persistent` as well as 10 files named `persistent##.bak`  To restore to an older save, simply delete the file named `persistent` and rename the most current `persistent##.bak` file **that was created before the problem you are currently experiencing** to `persistent`.  This should take you back to your progress before whatever problem you are having.
+After doing so, you should see a file named `persistent` as well as 10 files named `persistent##.bak`  To restore to an older save, simply delete the file named `persistent` and rename the most current `persistent##.bak` file **that was created before the problem you are currently experiencing** to `persistent` (remove the .bak extension as well).  This should take you back to your progress before whatever problem you are having.
 
 [top](#frequently-asked-questions-faq)
 ### I want to transfer Monika to another computer
