@@ -352,7 +352,7 @@ image submod_ss_mcbedroom = MASFilteredSprite(
 Last but not least, we'll review our file and double-check for any errors.
 
 ```renpy
-    init -1 python: 
+init -1 python: 
     mas_background_def = MASFilterableBackground(
         "submodbedroom",
         "Bedroom",
@@ -428,7 +428,7 @@ image submod_day_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom.png"
 image submod_night_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom-n.png"
 image submod_ss_mcbedroom = MASFilteredSprite(
     store.mas_sprites.FLT_SUNSET,
-    "mod_assets/location/mcbedroom/mcbedroom.png"
+    "mod_assets/location/mcbedroom/mcbedroom.png")
 ```
 
 
