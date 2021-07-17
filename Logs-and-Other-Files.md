@@ -19,6 +19,8 @@ This file will be located in the `log` folder of your MAS Install.
 
 Example file path: `<MAS Install>/log/aff_log.txt`
 
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
+
 [top](#filelist)
 # `ev_dump`
 
@@ -44,6 +46,8 @@ This file will be located in the `log` folder of your MAS Install.
 
 Example file path: `<MAS Install>/log/mas_log.txt`
 
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
+
 [top](#filelist)
 # `persistent`
 
@@ -60,6 +64,8 @@ This file will be located in the `log` folder of your MAS Install.
 
 Example file path: `<MAS Install>/log/pnm.txt`
 
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
+
 [top](#filelist)
 # `spj`
 
@@ -68,5 +74,7 @@ This file contains messages logged when spritepacks are loaded.
 This file will be located in the `log` folder of your MAS Install.
 
 Example file path: `<MAS Install>/log/spj.txt`
+
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
 
 [top](#filelist)
