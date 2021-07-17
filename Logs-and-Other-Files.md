@@ -1,0 +1,72 @@
+Hi there! If you have been directed to this page, it means we need something from you to help investigate something. See below for instructions on how to access a particular file.
+
+## Terms
+* MAS Install - the directory where you have DDLC and MAS installed. The `DDLC.exe` file will be located here.
+
+# Filelist
+* [`aff_log`](#aff_log)
+* [`ev_dump`](#ev_dump)
+* [`mas_log`](#mas_log)
+* [`persistent`](#persistent)
+* [`pnm`](#pnm)
+* [`spj`](#spj)
+
+# `aff_log`
+
+This file contains an audit log of when affection is gained or loss. It also doubles as a session log.
+
+This file will be located in the `log` folder of your MAS Install.
+
+Example file path: `<MAS Install>/log/aff_log.txt`
+
+[top](#filelist)
+# `ev_dump`
+
+This file contains session time, as well as summarized topic data, and minor topic statistics.
+
+### Unstable
+If you are running `unstable`, then this file will be generated in your MAS Install folder. 
+
+### Normal
+If you are **not** running `unstable`, then you will need to do the following steps:
+1. Create an empty text file called `givedata.txt` in your MAS Install folder.
+2. Launch and close MAS.
+3. The file should be generated in your MAS Install folder.
+
+Example file path: `<MAS Install>/ev_dump.log`
+
+[top](#filelist)
+# `mas_log`
+
+This file contains general messages logged by various MAS-specific code.
+
+This file will be located in the `log` folder of your MAS Install.
+
+Example file path: `<MAS Install>/log/mas_log.txt`
+
+[top](#filelist)
+# `persistent`
+
+This file contains all of the data saved in MAS. It is very important.
+
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-want-to-back-up-my-persistent) for finding your `persistent`. If posting to github, you will need to zip the file first before attaching it to a github comment.
+
+[top](#filelist)
+# `pnm`
+
+This file contains messages logged when piano songs are loaded.
+
+This file will be located in the `log` folder of your MAS Install.
+
+Example file path: `<MAS Install>/log/pnm.txt`
+
+[top](#filelist)
+# `spj`
+
+This file contains messages logged when spritepacks are loaded.
+
+This file will be located in the `log` folder of your MAS Install.
+
+Example file path: `<MAS Install>/log/spj.txt`
+
+[top](#filelist)
