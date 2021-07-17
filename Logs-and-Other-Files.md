@@ -7,6 +7,7 @@ Hi there! If you have been directed to this page, it means we need something fro
 * [`aff_log`](#aff_log)
 * [`ev_dump`](#ev_dump)
 * [`mas_log`](#mas_log)
+* [`submod_log`](#submod_log)
 * [`persistent`](#persistent)
 * [`pnm`](#pnm)
 * [`spj`](#spj)
@@ -45,6 +46,18 @@ This file contains general messages logged by various MAS-specific code.
 This file will be located in the `log` folder of your MAS Install.
 
 Example file path: `<MAS Install>/log/mas_log.txt`
+
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
+
+[top](#filelist)
+# `submod_log`
+
+This file contains general messages logged by submods you have installed.
+It will also report all submods that are installed (which are registered by the submod framework), along with their version number.
+
+This file will be located in the `log` folder of your MAS Install.
+
+Example file path: `<MAS Install>/log/submod_log.txt`
 
 See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
 
