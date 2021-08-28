@@ -93,6 +93,8 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 # Piano Notes
 
+**NOTE:** I am no longer updating these manually. If you want to be listed here, please add it yourself. Otherwise, use the [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/pianonotes) to find all the available piano notes.
+
 ## @Abc2557
 * [#5707](https://github.com/Monika-After-Story/MonikaModDev/issues/5707) - Bonetrousle (no JSON)
 * [#5182](https://github.com/Monika-After-Story/MonikaModDev/issues/5182) - Deck the Halls
