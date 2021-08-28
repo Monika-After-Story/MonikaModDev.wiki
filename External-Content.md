@@ -81,7 +81,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
 * [#6872](https://github.com/Monika-After-Story/MonikaModDev/issues/6872) - by various people - latest
 * [#7021](https://github.com/Monika-After-Story/MonikaModDev/issues/7021) - by various people - for the Android app made by **someone else**.
 ### Portuguese (Brazil):
-* [external link](https://www.dokidokitraducoes.com/mas)
+* [external link](https://doki-doki-transtale-company.vercel.app/Mods/Monika%20After%20Story.html)
 ### Russian:
 * [#3761](https://github.com/Monika-After-Story/MonikaModDev/issues/3761) - by @SuperRage1274
 * [#3826 ](https://github.com/Monika-After-Story/MonikaModDev/issues/3826) - by @Neko-Monika
