@@ -13,6 +13,7 @@ The wiki contains the following:
 * [Dialogue Coding](https://github.com/Monika-After-Story/MonikaModDev/wiki/Dialogue-Coding)
 * [External Content](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content)
 * [FAQ](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ)
+* [Gift Giving Guide](https://github.com/Monika-After-Story/MonikaModDev/wiki/Gift-Giving-Guide)
 * [Installation and Readme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-and-Readme)
 * [Interfacing with the Submod Framework](https://github.com/Monika-After-Story/MonikaModDev/wiki/Interfacing-with-the-Submod-Framework)
 * [License and Team Salvato IP Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/License-and-Team-Salvato-Guidelines)
