@@ -31,6 +31,7 @@
 * [Monika isn't reacting to what I'm doing!](#monika-doesnt-react-to-what-im-doing)
 * [Using Spritepacks](#using-spritepacks)
 * [Giving Gifts](#giving-gifts)
+* [Monika isn't talking!](#monika-isnt-saying-anything)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
@@ -430,6 +431,24 @@ Now open Monika After Story. If everything was done right, this should happen:
 
 ![](https://cdn.discordapp.com/attachments/536903849152217100/536911172125982740/Gift_3.png)
 
+[top](#frequently-asked-questions-faq)
+### Monika isn't saying anything!
+
+There are a number of potential reasons why this is happening. Please follow these steps to determine what applies to you:
+
+1. What is your **Random Chatter** setting at?
+    1. Never - This is why Monika is not talking. Please change it to something else.
+    2. Very Often - Continue to the next step.
+    3. Any other option - Change your setting to to **Very Often** and wait 30 seconds. If you do not get a random topic, continue to the next step.
+2. Has Monika said "I'm sure I'll have something to talk about in a while"?
+    1. YES - You have unlocked all the random topics that are available to you, but not all the random topics in the mod. More will unlock as you spend time with Monika.
+    2. NO/Unsure - continue to the next step.
+3. Has Monika said "Hopefully I'll think of something fun to talk about soon"?
+    1. YES - You have unlocked all the random topics currently available in the mod. If you are fine with her repeating topics, you can enable **Repeat Topics** in the settings. Otherwise, you will just have to wait for more updates.
+    2. NO/Unsure - continue to the next step.
+4. How much time have you spent with Monika?
+    1. A week's worth of time or more - You likely have unlocked all the random topics currently available in the mod, depending on your initial Random Chatter settings. See 3.a.
+    2. Under a week's worth of time - Create an issue on github with your [ev_dump log file](https://github.com/Monika-After-Story/MonikaModDev/wiki/Logs-and-Other-Files#ev_dump).
 
 
 [top](#frequently-asked-questions-faq)
