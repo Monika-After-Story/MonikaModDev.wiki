@@ -387,15 +387,18 @@ There are a number of potential reasons why this is happening. Please follow the
     1. Never - This is why Monika is not talking. Please change it to something else.
     2. Very Often - Continue to the next step.
     3. Any other option - Change your setting to to **Very Often** and wait 30 seconds. If you do not get a random topic, continue to the next step.
+2. Do you have **Repeat Topics** enabled in your settings?
+    1. YES - Create an issue on our github.
+    2. NO - continue to the next step.
 2. Has Monika said "I'm sure I'll have something to talk about in a while"?
-    1. YES - You have unlocked all the random topics that are available to you, but not all the random topics in the mod. More will unlock as you spend time with Monika.
+    1. YES - You have unlocked all the random topics that are available to you, but not all the random topics in the mod. More will unlock as you spend time with Monika. If you are fine with her repeating topics, you can enable **Repeat Topics** in the settings. 
     2. NO/Unsure - continue to the next step.
 3. Has Monika said "Hopefully I'll think of something fun to talk about soon"?
     1. YES - You have unlocked all the random topics currently available in the mod. If you are fine with her repeating topics, you can enable **Repeat Topics** in the settings. Otherwise, you will just have to wait for more updates.
     2. NO/Unsure - continue to the next step.
 4. How much time have you spent with Monika?
     1. A week's worth of time or more - You likely have unlocked all the random topics currently available in the mod, depending on your initial Random Chatter settings. See 3.a.
-    2. Under a week's worth of time - Create an issue on github with your [ev_dump log file](https://github.com/Monika-After-Story/MonikaModDev/wiki/Logs-and-Other-Files#ev_dump).
+    2. Under a week's worth of time/Unsure - Create an issue on github with your [ev_dump log file](https://github.com/Monika-After-Story/MonikaModDev/wiki/Logs-and-Other-Files#ev_dump).
 
 
 [top](#frequently-asked-questions-faq)
