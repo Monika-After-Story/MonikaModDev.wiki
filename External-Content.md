@@ -2,7 +2,7 @@ All submods, external development, translations, spritepacks, and pianonote pack
 
 If you want to be listed here, please add yourself. I recommend having a [discussion thread](https://github.com/Monika-After-Story/MonikaModDev/discussions) open for your contribution for easy linking.
 
-# TOC
+# TOC + links
 1. [Submods](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submods)
    * [Booplicate](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#booplicate)
    * [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
