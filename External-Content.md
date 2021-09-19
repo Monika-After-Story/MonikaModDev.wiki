@@ -3,14 +3,13 @@ All submods, external development, translations, spritepacks, and pianonote pack
 If you want to be listed here, please add yourself. I recommend having a [discussion thread](https://github.com/Monika-After-Story/MonikaModDev/discussions) open for your contribution for easy linking.
 
 # TOC + links
-1. [Submods](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submods)
+1. [Submods](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submods) - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-submod-external-content?discussions_q=category%3A"general+-+submod+%2F+external+content"+label%3Asubmod)
    * [Booplicate](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#booplicate)
    * [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
    * [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
    * [tw4449](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#tw4449)
    * [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
    * [DarkDawnZenith](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#darkdawnzenith)
-   * [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others)
 2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external)
    * [cafuneandchill](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#cafuneandchill)
 3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations)
@@ -21,7 +20,7 @@ If you want to be listed here, please add yourself. I recommend having a [discus
 4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#sprite-packs)
 5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-piano-notes?discussions_q=category%3A"general+-+piano+notes"+label%3Apianonotes) - this is a link to the piano note discussions page
 
-# Submods
+# Submods - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-submod-external-content?discussions_q=category%3A"general+-+submod+%2F+external+content"+label%3Asubmod)
 
 ## @Booplicate
 * [YouTube Music](https://github.com/Booplicate/MAS-Submods-YouTubeMusic#installation) - Allows you to listen to YouTube music in the game.
@@ -51,9 +50,6 @@ If you want to be listed here, please add yourself. I recommend having a [discus
 ## @DarkDawnZenith
 * [Just Yuri Detection](https://github.com/DarkDawnzenith/jy-detection/releases/latest) - **THIS SUBMOD MAY BREAK YOUR INSTALL SINCE IT'S INCOMPATIBLE WITH MANY OTHER SUBMODS** A submod that detects the persistent file of Just Yuri in %appdata%/renpy like Just Yuri does with Monika After Story.
 * [Dark Room Topic](https://github.com/DarkDawnzenith/dark-room/releases/latest) - **THIS SUBMOD MAY BREAK YOUR INSTALL SINCE IT'S INCOMPATIBLE WITH MANY OTHER SUBMODS** New topic that "darkens" the room entirely and a creepy sound plays. Currently incompatible with [tw4449's Room Selection Pack](https://github.com/tw4449/tw4449-Custom-Room-Selection-Pack-Main-Repository/tree/master)
-
-## Others
-* [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/submod)
 
 # External
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/external)
