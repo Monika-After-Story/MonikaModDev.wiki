@@ -17,7 +17,7 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
    * [Portuguese (Brazil)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#portuguese-brazil)
    * [Russian](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#russian)
    * [Spanish](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#spanish)
-4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#sprite-packs)
+4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-spritepacks?discussions_q=label%3Aexternal+category%3A"general+-+spritepacks"+label%3Aspritepack) - this is a link to the spritepack discussions page
 5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-piano-notes?discussions_q=category%3A"general+-+piano+notes"+label%3Apianonotes) - this is a link to the piano note discussions page
 
 # Submods 
@@ -76,6 +76,3 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 * [#3826 ](https://github.com/Monika-After-Story/MonikaModDev/issues/3826) - by @Neko-Monika
 ### Spanish:
 * [#6673](https://github.com/Monika-After-Story/MonikaModDev/issues/6673) - by various people
-
-# Sprite Packs
-* [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/spritepack)
