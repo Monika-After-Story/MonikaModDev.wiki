@@ -10,7 +10,7 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
    * [tw4449](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#tw4449)
    * [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
    * [DarkDawnZenith](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#darkdawnzenith)
-2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external)
+2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external) - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-submod-external-content?discussions_q=category%3A"general+-+submod+%2F+external+content"+label%3Aexternal)
    * [cafuneandchill](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#cafuneandchill)
 3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations) - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-translations?discussions_q=category%3A"general+-+translations"+label%3Atranslation)
    * [Chinese (Simplified)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#chinese-simplified)
