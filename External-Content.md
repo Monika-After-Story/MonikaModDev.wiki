@@ -19,18 +19,7 @@ If you want to be listed here, please add yourself. I recommend having a [discus
    * [Russian](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#russian)
    * [Spanish](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#spanish)
 4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#sprite-packs)
-5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#piano-notes)
-   * [Abc2557](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#abc2557)
-   * [AlmaHue](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#almahue)
-   * [Finnthefox24](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#finnthefox24)
-   * [FluffyMuffinMeyer](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#fluffymuffinmeyer)
-   * [ForceDog](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#forcedog)
-   * [JmDemisana](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#jmdemisana)
-   * [KarmaCreations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#karmacreations)
-   * [kkrosie123](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#kkrosie123)
-   * [lucasedition](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#lucasedition)
-   * [SamanthaLind](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#samanthalind)
-   * [Others](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#others-1)
+5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-piano-notes?discussions_q=category%3A"general+-+piano+notes"+label%3Apianonotes) - this is a link to the piano note discussions page
 
 # Submods
 
@@ -92,45 +81,3 @@ If you want to be listed here, please add yourself. I recommend having a [discus
 
 # Sprite Packs
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/spritepack)
-
-# Piano Notes
-
-**NOTE:** I am no longer updating these manually. If you want to be listed here, please add it yourself. Otherwise, use the [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/pianonotes) to find all the available piano notes.
-
-## @Abc2557
-* [#5707](https://github.com/Monika-After-Story/MonikaModDev/issues/5707) - Bonetrousle (no JSON)
-* [#5182](https://github.com/Monika-After-Story/MonikaModDev/issues/5182) - Deck the Halls
-* [#5705](https://github.com/Monika-After-Story/MonikaModDev/issues/5705) - His Theme (Undertale)
-
-## @AlmaHue
-* [#6875](https://github.com/Monika-After-Story/MonikaModDev/issues/6875) - Sayonara
-
-## @Finnthefox24
-* [#6848](https://github.com/Monika-After-Story/MonikaModDev/issues/6848) - Mexico - Alestorm
-
-## @FluffyMuffinMeyer
-* [#2936](https://github.com/Monika-After-Story/MonikaModDev/issues/2936) - Tetris
-* [#3365](https://github.com/Monika-After-Story/MonikaModDev/issues/3365) - Megalovania
-
-## @ForceDog
-* [#5712](https://github.com/Monika-After-Story/MonikaModDev/issues/5712) - Home (Undertale) (using [source](https://github.com/Monika-After-Story/MonikaModDev/issues/5706) from @Abc2557)
-
-## @JmDemisana
-* [#6512](https://github.com/Monika-After-Story/MonikaModDev/issues/6512) - Song List (Contains links to others)
-
-## @KarmaCreations
-* [#5047](https://github.com/Monika-After-Story/MonikaModDev/issues/5047) - Doki Doki Forever
-* [#5103](https://github.com/Monika-After-Story/MonikaModDev/issues/5103) - Jingle Bells (NOTE: slightly broken because of a MAS Piano bug)
-* [#5120](https://github.com/Monika-After-Story/MonikaModDev/issues/5120) - Winter Wonderland
-
-## @kkrosie123
-* [#4483](https://github.com/Monika-After-Story/MonikaModDev/issues/4483) - Music Checklist (Contains links to others)
-
-## @lucasedition
-* [#6537](https://github.com/Monika-After-Story/MonikaModDev/issues/6537) - Jotaro Theme (no JSON)
-
-## @SamanthaLind
-* [#5639](https://github.com/Monika-After-Story/MonikaModDev/issues/5639) - Everything's Alright
-
-## Others
-* [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/pianonotes)
