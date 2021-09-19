@@ -20,7 +20,8 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#sprite-packs)
 5. [Piano Notes](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-piano-notes?discussions_q=category%3A"general+-+piano+notes"+label%3Apianonotes) - this is a link to the piano note discussions page
 
-# Submods - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-submod-external-content?discussions_q=category%3A"general+-+submod+%2F+external+content"+label%3Asubmod)
+# Submods 
+* [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-submod-external-content?discussions_q=category%3A"general+-+submod+%2F+external+content"+label%3Asubmod)
 
 ## @Booplicate
 * [YouTube Music](https://github.com/Booplicate/MAS-Submods-YouTubeMusic#installation) - Allows you to listen to YouTube music in the game.
@@ -51,12 +52,14 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 * [Just Yuri Detection](https://github.com/DarkDawnzenith/jy-detection/releases/latest) - **THIS SUBMOD MAY BREAK YOUR INSTALL SINCE IT'S INCOMPATIBLE WITH MANY OTHER SUBMODS** A submod that detects the persistent file of Just Yuri in %appdata%/renpy like Just Yuri does with Monika After Story.
 * [Dark Room Topic](https://github.com/DarkDawnzenith/dark-room/releases/latest) - **THIS SUBMOD MAY BREAK YOUR INSTALL SINCE IT'S INCOMPATIBLE WITH MANY OTHER SUBMODS** New topic that "darkens" the room entirely and a creepy sound plays. Currently incompatible with [tw4449's Room Selection Pack](https://github.com/tw4449/tw4449-Custom-Room-Selection-Pack-Main-Repository/tree/master)
 
-# External - [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/external)
+# External
+* [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/external)
 
 ## @cafuneandchill
 * [Spritepack installer](https://github.com/Monika-After-Story/MonikaModDev/issues/6701)
 
-# Translations - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-translations?discussions_q=category%3A"general+-+translations"+label%3Atranslation)
+# Translations 
+* [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-translations?discussions_q=category%3A"general+-+translations"+label%3Atranslation)
 ### Regarding translations
 * all translations are **unofficial**
 * install instructions may or may not be different than ours. Contact the issue creator for help within installing translations.
