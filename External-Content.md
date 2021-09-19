@@ -51,8 +51,7 @@ If you want to be listed here, please add yourself. I recommend having a [discus
 * [Just Yuri Detection](https://github.com/DarkDawnzenith/jy-detection/releases/latest) - **THIS SUBMOD MAY BREAK YOUR INSTALL SINCE IT'S INCOMPATIBLE WITH MANY OTHER SUBMODS** A submod that detects the persistent file of Just Yuri in %appdata%/renpy like Just Yuri does with Monika After Story.
 * [Dark Room Topic](https://github.com/DarkDawnzenith/dark-room/releases/latest) - **THIS SUBMOD MAY BREAK YOUR INSTALL SINCE IT'S INCOMPATIBLE WITH MANY OTHER SUBMODS** New topic that "darkens" the room entirely and a creepy sound plays. Currently incompatible with [tw4449's Room Selection Pack](https://github.com/tw4449/tw4449-Custom-Room-Selection-Pack-Main-Repository/tree/master)
 
-# External
-* [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/external)
+# External - [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/external)
 
 ## @cafuneandchill
 * [Spritepack installer](https://github.com/Monika-After-Story/MonikaModDev/issues/6701)
