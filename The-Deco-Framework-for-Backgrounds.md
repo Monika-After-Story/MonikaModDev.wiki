@@ -23,6 +23,7 @@ See [Usage](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Fra
     * [`MASImageTagDecoDefinition.register_img_same`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#masimagetagdecodefinitionregister_img_same)
     * [`mas_showDecoTag`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#mas_showdecotag)
     * [`mas_hideDecoTag`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#mas_hidedecotag)
+    * [`mas_isDecoTagEnabled`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#mas_isdecotagenabled)
     * [`mas_isDecoTagVisible`](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#mas_isdecotagvisible)
 
 # Components
