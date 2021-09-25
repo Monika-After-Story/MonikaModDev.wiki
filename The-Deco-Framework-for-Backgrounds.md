@@ -77,7 +77,7 @@ Params:
 * `tag` - (**REQUIRED**) image tag of the decoration object to register with
 * `bg_id` - (**REQUIRED**) ID of the background object to register (this should be **your** background's ID)
 * `adv_deco_frame` - (**REQUIRED**) `MASAdvancedDecoFrame` object to use when showing this decoration on your background
-* `replace_tag` - (*optional*) image tag to use instead of the standard decoration image 
+* `replace_tag` - (*optional*) - **NEW in 0.12.3+** - image tag to use instead of the standard decoration image
 
 Use this function when the decoration object can be shown on your background but in a location other than the default.
 
@@ -157,7 +157,8 @@ Params:
 This is the primary way to hide a decoration. `hide_now` is only recommended in testing, as it will not dissolve images from the picture.
 
 ### `mas_isDecoTagEnabled`
-Params:
+(**NEW in 0.12.3+**)
+Params: 
 * `tag` - (**REQUIRED**) image tag of the decoration to check is enabled
 
 `RETURNS` True if the deco is enabled, False if not
