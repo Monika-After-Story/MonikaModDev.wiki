@@ -1,5 +1,7 @@
 Version 0.11.7 introduced the image tag-based decoration framework, which allows for an image tag to automatically be hidden/shown in different locations depending on the current background.
 
+Version 0.12.3 introduced image tag replacement, which allows a different image tag entirely to be used in different backgrounds.
+
 This guide is written for **custom background creators**, and does not do a deep dive into the technical aspects of the framework.
 See [Usage](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#usage) to skip over background explanations.
 
@@ -12,7 +14,6 @@ See [Usage](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Fra
 * [Usage](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#usage)
     * [Step 1 - determine decoration objects to use](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#step-1---determine-which-decoration-objects-work-for-your-background)
     * [Step 2 - register decoration objects](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#step-2---register-those-decoration-objects-for-your-background)
-* [Future Development](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#future-development)
 * [Standard Decoration Objects](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#standard-decoration-objects)
     * [player-bday](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#player-bday)
     * [o31](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#o31)
@@ -58,9 +59,11 @@ The system handles both hiding and showing decorations automatically based on th
 
 ### Step 1 - determine which decoration objects work for your background
 
-You will need to look at each decoration image and determine if the image can be shown at all for their background. If it can, they will need to specify a `MASAdvancedDecoFrame` object (or use the existing one) to determine the best position for the background. **Future development will expand on this, see below**
+You will need to look at each decoration image and determine if the image can be shown at all for their background. If it can, they will need to specify a `MASAdvancedDecoFrame` object (or use the existing one) to determine the best position for the background. 
 
-For a list of current decoration objects, see (link)
+If a different image should be shown, then you can associate a different image tag (and optionally, frame) with the decoration for your background.
+
+For a list of current decoration objects, see [here (link)](https://github.com/Monika-After-Story/MonikaModDev/wiki/The-Deco-Framework-for-Backgrounds#standard-decoration-objects)
 
 ### Step 2 - register those decoration objects for your background
 
@@ -73,6 +76,7 @@ Params:
 * `tag` - (**REQUIRED**) image tag of the decoration object to register with
 * `bg_id` - (**REQUIRED**) ID of the background object to register (this should be **your** background's ID)
 * `adv_deco_frame` - (**REQUIRED**) `MASAdvancedDecoFrame` object to use when showing this decoration on your background
+* `replace_tag` - (*optional*) image tag to use instead of the standard decoration image 
 
 Use this function when the decoration object can be shown on your background but in a location other than the default.
 
@@ -82,6 +86,16 @@ MASImageTagDecoDefinition.register_img(
     "mas_d25_tree",
     "your_custom_background_id",
     MASAdvancedDecoFrame(zorder=7)
+)
+```
+
+Here is an example that registers a custom tree to your background.
+```python
+MASImageTagDecoDefinition.register_img(
+    "mas_d25_tree",
+    "your_custom_background_id",
+    MASAdvancedDecoFrame(),
+    replace_tag="your_custom_d25_tree"
 )
 ```
 
@@ -106,10 +120,6 @@ MASImageTagDecoDefinition.register_img_same(
 
 And that's it! Once you've registered the images, the Deco framework should take care of the rest.
 
-
-# Future Development
-
-Future development will allow for showing a specific image tag instead of the decoration's image tag when on a certain background. This is so you can use a completely different decoration image if it works for your background. Until then, you can create new decoration objects using the register APIs and instead use background prog points to hide/show your decoration objects on exit/entry.
 
 # Standard Decoration objects
 
@@ -145,10 +155,19 @@ Params:
 
 This is the primary way to hide a decoration. `hide_now` is only recommended in testing, as it will not dissolve images from the picture.
 
+### `mas_isDecoTagEnabled`
+Params:
+* `tag` - (**REQUIRED**) image tag of the decoration to check is enabled
+
+`RETURNS` True if the deco is enabled, False if not
+
+**This does not mean that the decoration is actually visible in the picture.** This checks if the decoration is set to be shown, but given the system behavior, the actual decoration may not be visible to the user.
+
 ### `mas_isDecoTagVisible`
 Params:
 * `tag` - (**REQUIRED**) image tag of the decoration to check is visible
 
 `RETURNS` True if the deco is visible, False if not
 
-**This does not mean that the decoration is actually visible in the picture.** This checks if the decoration is set to be shown, but given the system behavior, the actual decoration may not be visible to the user.
+**This actually checks if the decoration is visible in the picture.**
+
