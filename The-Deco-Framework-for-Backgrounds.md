@@ -158,6 +158,7 @@ This is the primary way to hide a decoration. `hide_now` is only recommended in 
 
 ### `mas_isDecoTagEnabled`
 (**NEW in 0.12.3+**)
+
 Params: 
 * `tag` - (**REQUIRED**) image tag of the decoration to check is enabled
 
