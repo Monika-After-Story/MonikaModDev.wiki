@@ -63,7 +63,7 @@ There’s quite a lot of code there, but we’re going to break it up into under
 The first step is simple. On the spaceroom background we can see:
 
 ```renpy
-    init -1 python: 
+init -1 python: 
     #Default spaceroom
     mas_background_def = MASFilterableBackground(
         # ID
@@ -81,7 +81,7 @@ The second line is how the room will show up in the background selector dialogue
 For the sake of our example with MC’s room, we’ll be calling it “Bedroom” so in our .rpy we should currently have something like this:
 
 ```renpy
-    init -1 python: 
+init -1 python: 
     mas_background_def = MASFilterableBackground(
         "submodbedroom",
         "Bedroom",
@@ -140,11 +140,10 @@ If you would like to use the same image for multiple weathers _other than defaul
 At this point, our file will look like this.
 
 ```renpy
-    init -1 python: 
+init -1 python: 
     mas_background_def = MASFilterableBackground(
         "submodbedroom",
         "Bedroom",
-
         MASFilterWeatherMap(
             day=MASWeatherMap({
                 store.mas_weather.PRECIP_TYPE_DEF: "submod_day_mcbedroom",
@@ -244,11 +243,10 @@ The FilterManager will appropriately size the FilterSlices until they span the F
 If you're copying the vanilla spaceroom filters, your .rpy will currently look a bit like this.
 
 ```renpy
-    init -1 python: 
+init -1 python: 
     mas_background_def = MASFilterableBackground(
         "submodbedroom",
         "Bedroom",
-
         MASFilterWeatherMap(
             day=MASWeatherMap({
                 store.mas_weather.PRECIP_TYPE_DEF: "submod_day_mcbedroom",
@@ -260,7 +258,6 @@ If you're copying the vanilla spaceroom filters, your .rpy will currently look a
                 store.mas_weather.PRECIP_TYPE_DEF: "submod_ss_mcbedroom",
             }),
         ),
-
         MASBackgroundFilterManager(
             MASBackgroundFilterChunk(
                 False,
@@ -356,7 +353,6 @@ init -1 python:
     mas_background_def = MASFilterableBackground(
         "submodbedroom",
         "Bedroom",
-
         MASFilterWeatherMap(
             day=MASWeatherMap({
                 store.mas_weather.PRECIP_TYPE_DEF: "submod_day_mcbedroom",
@@ -368,7 +364,6 @@ init -1 python:
                 store.mas_weather.PRECIP_TYPE_DEF: "submod_ss_mcbedroom",
             }),
         ),
-
         MASBackgroundFilterManager(
             MASBackgroundFilterChunk(
                 False,
@@ -407,8 +402,6 @@ init -1 python:
                 )
             )
         ),
-
-
         unlocked=True,
         entry_pp=store.mas_background._def_background_entry,
         exit_pp=store.mas_background._def_background_exit,
@@ -428,7 +421,8 @@ image submod_day_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom.png"
 image submod_night_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom-n.png"
 image submod_ss_mcbedroom = MASFilteredSprite(
     store.mas_sprites.FLT_SUNSET,
-    "mod_assets/location/mcbedroom/mcbedroom.png")
+    "mod_assets/location/mcbedroom/mcbedroom.png"
+)
 ```
 
 
