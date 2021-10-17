@@ -10,6 +10,7 @@ Here is the official PSDs and guidelines for creating Monika art **for MAS**.
 * leaningexp.psd
 * justtwilight.psd
 * ribbons.xcf
+* new_hair_layer.xcf
 
 The following credits are for contributions to the base psds. 
 Outfits are/will be credited on the [Credits wiki page](https://github.com/Monika-After-Story/MonikaModDev/wiki/Credits)
@@ -392,6 +393,17 @@ Contains:
 
 Usage Notes:
 * Leaning expressions are just upright expressions rotated 18 degrees. It is recommended to make upright expressions and rotate them rather than make leaning-specific expressions.
+
+## Hair Color Adjustment Layer
+
+Ideal for:
+* Converting existing hair sprites to the new hair color (0.12.4+)
+
+Contains:
+* Single overlay layer in HSV Saturation mode + layer mask
+
+Usage Notes:
+* Use the layer as a layer mask over your hair sprites to get the updated hair color
 
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # PSD Revision History:
