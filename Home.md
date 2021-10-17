@@ -17,6 +17,7 @@ The wiki contains the following:
 * [Installation and Readme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-and-Readme)
 * [Interfacing with the Submod Framework](https://github.com/Monika-After-Story/MonikaModDev/wiki/Interfacing-with-the-Submod-Framework)
 * [License and Team Salvato IP Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/License-and-Team-Salvato-Guidelines)
+* [Official PSDs and Art Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines)
 * [Rules System](https://github.com/Monika-After-Story/MonikaModDev/wiki/Rules-System)
 * [Testing Flow/Bug Testing](https://github.com/Monika-After-Story/MonikaModDev/wiki/Testing-Flow-and-Bug-Testing)
 * [Troubleshooting](https://github.com/Monika-After-Story/MonikaModDev/wiki/Troubleshooting)
