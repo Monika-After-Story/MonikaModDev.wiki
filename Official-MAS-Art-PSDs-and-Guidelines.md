@@ -25,16 +25,16 @@ Special thanks to:
 * @Velius94 - redoing eyes/mouth/nose/desk
 
 # TOC:
-1. TODOs
-2. Official Spritepack Submissions
-3. Render Order
-4. Overall Guidelines
-5. Hair Sprite Guidelines
-6. Clothes Sprite Guidelines
-7. ACS Sprite Guidelines
-8. PSDs
-9. Revision History
-10.. Extra
+1. [TODOs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#todos)
+2. [Official Spritepack Submissions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#official-spritepack-submissions)
+3. [Render Order](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#render-order)
+4. [Overall Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#overall-guidelines)
+5. [Hair Sprite Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#hair-sprite-guidelines)
+6. [Clothes Sprite Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#clothes-sprite-guidelines)
+7. [ACS Sprite Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#acs-sprite-guidelines)
+8. [PSDs/XCFs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#psdxxcfs)
+9. [Revision History](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#psd-revision-history)
+10. [Extra](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#extra)
 
 # TODOs
 
