@@ -45,6 +45,7 @@ Status: **ongoing**
 * user requests [Search link](https://github.com/Monika-After-Story/MonikaModDev/labels/art%20request) - pick a request, one issue per request.
 Status: **ongoing**
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # Official Spritepack Submissions
 
 If you want to submit your spritepack to the official spritepacks (aka, the bundle of spritepacks we list on the website), then you will need to **request** that your spritepack be included by creating an issue or letting us know in your issue. Otherwise, we will assume that you do not want it to be included in the official spritepacks.
@@ -58,6 +59,7 @@ Spritepacks included in the official spritepacks zip are subject to a higher sta
 
 If you want to remove your spritepack from the official spritepacks, make a new issue requesting so. They will be removed from the official spritepack zips in a timely manner.
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # Render Order
 
 When we render in-game sprites, we do in a very specific order. We also allow for several spots for accessories (ACS) to be rendered as well. These are marked below with "ACS".
@@ -117,6 +119,7 @@ When we render in-game sprites, we do in a very specific order. We also allow fo
 * MID - 1- ACS layer for accessories that should be rendered between arms/face expressions
 * PST - 2 - ACS layer for accessories that should be rendered after everything
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # Overall Guidelines
 
 Generally, all submissions must have the following requirements:
@@ -127,6 +130,7 @@ Generally, all submissions must have the following requirements:
    * An exception to this is if the original images were available in XCF, in which case an XCF is okay, too
    * **IMPORTANT: PSD must be compatible with CS6**  
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # Hair Sprite Guidelines
 
 ## Split Hair
@@ -154,6 +158,7 @@ Ensure the following:
 2. Link your issue to this one by typing #3174  in the body of the issue somewhere.
 3. upload or link your PSD/images to the issue.
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # Clothes Sprite Guidelines
 
 All outfits consist of two sets of sprites: body and arms.
@@ -211,6 +216,7 @@ Ensure the following:
 2. Link your issue to this one by typing #3174  in the body of the issue somewhere.
 3. upload or link your PSD/images to the issue.
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # ACS Sprite Guidelines
 
 ## Render Layers
@@ -251,6 +257,7 @@ Ensure the following:
 2. Link your issue to this one by typing #3174  in the body of the issue somewhere.
 3. upload or link your PSD/images to the issue.
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # PSDx/XCFs
 
 All PSDS/XCFS are located here:
@@ -386,6 +393,7 @@ Contains:
 Usage Notes:
 * Leaning expressions are just upright expressions rotated 18 degrees. It is recommended to make upright expressions and rotate them rather than make leaning-specific expressions.
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # PSD Revision History:
 
 * 2021-10-02 - Updated front down hair in upright base with minor fix
@@ -431,6 +439,7 @@ Usage Notes:
 * 2019-01-16: Fixed a fringe coming off table sprite, fixed arms down not reaching table
 * 2019-01-16: Initial Release
 
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # Extra:
 
 ## downscaling steps
