@@ -354,7 +354,7 @@ Usage Notes:
 * When submitting a new ribbon color, submit the colorization settings and html color code used to generate the new color. (If using gimp, export the settings in the colorize tool)
 
 ### Colored Ribbons (color settings)
-File `acs/ribbons/color settings/*`
+* File `acs/ribbons/color settings/*`
 
 Ideal for:
 * Trying out existing colorization settings on other things.
@@ -381,8 +381,8 @@ Usage Notes:
 * The original `Twilight` filter is unused now but kept around for archival reasons.
 
 ## Expressions
-File `uprightexp.psd`
-File `leaningexp.psd`
+* File `uprightexp.psd`
+* File `leaningexp.psd`
 
 Ideal for:
 * New facial expressions
@@ -395,6 +395,7 @@ Usage Notes:
 * Leaning expressions are just upright expressions rotated 18 degrees. It is recommended to make upright expressions and rotate them rather than make leaning-specific expressions.
 
 ## Hair Color Adjustment Layer
+* File `utility/new_hair_layer.xcf`
 
 Ideal for:
 * Converting existing hair sprites to the new hair color (0.12.4+)
