@@ -402,6 +402,12 @@ Ideal for:
 
 Contains:
 * Single overlay layer in HSV Saturation mode + layer mask
+    * H - 14.4
+    * S - 43.2
+    * V - 94.5
+    * `#f1a289`
+    * 36% opacity
+    * should already be set as a layer mask (aka clipping mask)
 
 Usage Notes:
 * Use the layer as a layer mask over your hair sprites to get the updated hair color
@@ -409,6 +415,7 @@ Usage Notes:
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # PSD Revision History:
 
+* 2021-10-17 - Updated leaning/upright base with recolored hair sprites. Added new XCF for the new hair layer.
 * 2021-10-02 - Updated front down hair in upright base with minor fix
 * 2021-06-26 - Updated leaning/upright base with the new head layer
 * 2020-05-01 - Updated leaning/upright base to only include the layers that matter
@@ -464,3 +471,13 @@ In-game sprites are 1280x850, which is half of the size we use to when creating 
 
 ### GIMP
 * use the `linear` or `lohalo` when interpolating to 1280x850
+
+## Converting existing hair sprites to the new color scheme
+
+**You must use GIMP to convert sprites.**
+
+1. Export your hair sprites into individual PNGs (if not done so already).
+2. Open the `new_hair_layer.xcf` in GIMP.
+3. Open each PNG into GIMP as a layer (File > Open as Layers)
+4. Rearrange the layers so that the `USE AS MASK` layer is on top.
+5. Export each hair sprite, using the `USE AS MASK` layer as a layer/clipping mask. (File > Export As (Shift+Ctrl+E))
