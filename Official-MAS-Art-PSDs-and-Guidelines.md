@@ -34,9 +34,9 @@ Special thanks to:
 6. [Clothes Sprite Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#clothes-sprite-guidelines)
 7. [ACS Sprite Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#acs-sprite-guidelines)
 8. [PSDs/XCFs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#psdxxcfs)
-9. [Revision History](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#psd-revision-history)
-10. [Extra](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#extra)
+9. [Extra](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#extra)
     1. [Converting hair sprites to the new color scheme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#converting-existing-hair-sprites-to-the-new-color-scheme)
+10. [Revision History](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#psd-revision-history)
 
 # TODOs
 
@@ -414,6 +414,29 @@ Usage Notes:
 * Use the layer as a layer mask over your hair sprites to get the updated hair color
 
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
+# Extra:
+
+## downscaling steps
+
+In-game sprites are 1280x850, which is half of the size we use to when creating them. For maximum visual fidelity, we use the following options when downscaling.
+
+### Photoshop 2021
+* use the `preserve details` option when exporting 1280x850 PNGs.
+
+### GIMP
+* use the `linear` or `lohalo` when interpolating to 1280x850
+
+## Converting existing hair sprites to the new color scheme
+
+**You must use GIMP to convert sprites.**
+
+1. Export your hair sprites into individual PNGs (if not done so already).
+2. Open the `new_hair_layer.xcf` in GIMP.
+3. Open each PNG into GIMP as a layer (File > Open as Layers)
+4. Rearrange the layers so that the `USE AS MASK` layer is on top.
+5. Export each hair sprite individually, using the `USE AS MASK` layer as a layer/clipping mask. (File > Export As (Shift+Ctrl+E))
+
+[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # PSD Revision History:
 
 * 2021-10-17 - Updated leaning/upright base with recolored hair sprites. Added new XCF for the new hair layer.
@@ -459,26 +482,3 @@ Usage Notes:
 * 2019-01-26: Removed extra artifacts in the split hair sprites, added grey BG layer for helping with detecting extra artifacts (taken from @EntonyEscX 's psd)
 * 2019-01-16: Fixed a fringe coming off table sprite, fixed arms down not reaching table
 * 2019-01-16: Initial Release
-
-[top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
-# Extra:
-
-## downscaling steps
-
-In-game sprites are 1280x850, which is half of the size we use to when creating them. For maximum visual fidelity, we use the following options when downscaling.
-
-### Photoshop 2021
-* use the `preserve details` option when exporting 1280x850 PNGs.
-
-### GIMP
-* use the `linear` or `lohalo` when interpolating to 1280x850
-
-## Converting existing hair sprites to the new color scheme
-
-**You must use GIMP to convert sprites.**
-
-1. Export your hair sprites into individual PNGs (if not done so already).
-2. Open the `new_hair_layer.xcf` in GIMP.
-3. Open each PNG into GIMP as a layer (File > Open as Layers)
-4. Rearrange the layers so that the `USE AS MASK` layer is on top.
-5. Export each hair sprite individually, using the `USE AS MASK` layer as a layer/clipping mask. (File > Export As (Shift+Ctrl+E))
