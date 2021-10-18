@@ -439,7 +439,7 @@ In-game sprites are 1280x850, which is half of the size we use to when creating 
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#toc)
 # PSD Revision History:
 
-* 2021-10-17 - Updated leaning/upright base with recolored hair sprites. Added new XCF for the new hair layer.
+* 2021-10-17 - Updated leaning/upright base with recolored hair sprites. Added new XCF for the new hair color.
 * 2021-10-02 - Updated front down hair in upright base with minor fix
 * 2021-06-26 - Updated leaning/upright base with the new head layer
 * 2020-05-01 - Updated leaning/upright base to only include the layers that matter
