@@ -36,6 +36,7 @@ Special thanks to:
 8. [PSDs/XCFs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#psdxxcfs)
 9. [Revision History](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#psd-revision-history)
 10. [Extra](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#extra)
+    1. [Converting hair sprites to the new color scheme](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#converting-existing-hair-sprites-to-the-new-color-scheme)
 
 # TODOs
 
@@ -480,4 +481,4 @@ In-game sprites are 1280x850, which is half of the size we use to when creating 
 2. Open the `new_hair_layer.xcf` in GIMP.
 3. Open each PNG into GIMP as a layer (File > Open as Layers)
 4. Rearrange the layers so that the `USE AS MASK` layer is on top.
-5. Export each hair sprite, using the `USE AS MASK` layer as a layer/clipping mask. (File > Export As (Shift+Ctrl+E))
+5. Export each hair sprite individually, using the `USE AS MASK` layer as a layer/clipping mask. (File > Export As (Shift+Ctrl+E))
