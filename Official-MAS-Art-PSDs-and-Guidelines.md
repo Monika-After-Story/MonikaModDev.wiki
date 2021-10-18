@@ -431,7 +431,7 @@ In-game sprites are 1280x850, which is half of the size we use to when creating 
 **You must use GIMP to convert sprites.**
 
 1. Export your hair sprites into individual PNGs (if not done so already).
-2. Open the `new_hair_layer.xcf` in GIMP.
+2. Open the `new_hair_color.xcf` in GIMP.
 3. Open each PNG into GIMP as a layer (File > Open as Layers)
 4. Rearrange the layers so that the `USE AS MASK` layer is on top.
 5. Export each hair sprite individually, using the `USE AS MASK` layer as a layer/clipping mask. (File > Export As (Shift+Ctrl+E))
