@@ -131,7 +131,17 @@ To test how these look/default positioning, use the show deco API with `show_now
 * **coming soon**
 
 ### o31
-* `mas_o31_deco` - baked composite image consisting of pumpkins/cobwebs/candle. 
+* `mas_o31_wall_candle` - candle in a cage held by a demonik(a) hand
+* `mas_o31_cat_frame` - a cat picture on the wall behind Monika which is a little more than it seems
+* `mas_o31_wall_bats` - bat decals for the wall below calendar
+* `mas_o31_window_ghost` - paper ghost that hangs in the window
+* `mas_o31_cobwebs` - cobwebs + spider that hang around corners in the room
+* `mas_o31_candles` - a table holding a 2 prong candelabra 
+* `mas_o31_jack_o_lantern` - a jack 'o lantern which sits in the back left of the room
+* `mas_o31_garlands` - a string of o31 banners which I guess we're calling garlands
+* `mas_o31_ceiling_lights` - light bulbs that hang from the ceiling
+* `mas_o31_ceiling_deco` - deco that hangs from the ceiling
+* `mas_o31_vignette` - special o31 specific vignette
 
 ### d25
 * `mas_d25_banners` - wreath and stocking composite.
