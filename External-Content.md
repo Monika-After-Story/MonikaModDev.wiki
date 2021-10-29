@@ -68,7 +68,7 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 ### Chinese (Simplified):
 * [#5691](https://github.com/Monika-After-Story/MonikaModDev/issues/5691) - by various people
 * [#6872](https://github.com/Monika-After-Story/MonikaModDev/issues/6872) - by various people - latest
-* [#7021](https://github.com/Monika-After-Story/MonikaModDev/issues/7021) - by various people - for the Android app made by **someone else**.
+* [#7021](https://github.com/Monika-After-Story/MonikaModDev/issues/7021) - by various people - a **unoffical** Android port
 ### Portuguese (Brazil):
 * [external link](https://doki-doki-transtale-company.vercel.app/Mods/Monika%20After%20Story.html)
 ### Russian:
