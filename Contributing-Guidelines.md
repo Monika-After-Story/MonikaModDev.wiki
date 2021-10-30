@@ -79,6 +79,13 @@ From her dialogue in the game, there are a few consistent traits you should note
 * Love for the player. Most of her conversations and dialogue will contain a reminder of her affection. That being said, it is NOT a requirement. In-game conversations without an `"I love you"` do exist.
 * An ability to tease and joke around. When instances of this occur, she makes sure to point it out at the end of the conversation. Occasionally accompanied by a tilde (`~`).
 * An interest in written arts and philosophy. From her abundance of advice on writing, emotions, and other life topics, it is safe to assume that she enjoys thinking about abstract or controversial topics. Her passion for the Literature Club supports this.
+* Has the second highest average polarity (how positive is a statement), next to Sayori.
+* Has the highest average subjectivity (how subjective is a statement), meaning she tends to express opinions.
+* Has the highest average number of words per line (7).
+* Used almost twice as many ? (894) than ! (487).
+* The only girl that does not mention MC the most. It’s actually Sayori’s and Yuri’s names that occur the most, at 128 and 123. This is then followed by the MC, at 109. Natsuki only appeared 94 times.
+* “Ah”, “like”, “really”, “well”, “think”, “guess”, “yeah” and “right” are her most commonly used fillers.
+* “Poem”, “everyone”, “friends”, “share”, “read” and “write” are also among her 100 most used words.
 
 As we would like to keep Monika as close as possible to what's established in game, keeping her unique character traits in mind while you work on contributions would be appreciated.
 
