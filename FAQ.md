@@ -145,52 +145,20 @@ There are several log files that may interest you.
 - `pnm.txt` - a log file for piano notes
 - `mas_log.txt` - a general log file
 
-**Steam Users**
-1. Right click on the game _Doki Doki Literature Club_ in your steam library, and click the option "Properties".
-2. Click on the tab _Local Files_ and then click "Browse Local Files".
+**Steam Users (all OS)**
+1. Right-click on the game _Doki Doki Literature Club_ in your steam library, and click the option `Properties`.
+2. Click on the tab _Local Files_ and then click `Browse Local Files`.
 3. You can find `traceback.txt` there. If you weren't loocking for it, go to the next step.
 3. View the folder `log` by double clicking on it.
 4. There you will find `spj.txt`, `pnm.txt` and `mas_log.txt`.
 
 **Non-Steam Users**
-1. Locate your _Doki Doki Literature Club_ base directory folder (Or the folder of which you launch the game from).
+1. Locate your _Doki Doki Literature Club_ base directory folder
+     * For Windows, it's the folder from which you launch the game.
+     * For Mac, inside of your MAS install right click on the `DDLC.app` (it may just show as `DDLC`) and click `Show package Contents`, then navigate to `Contents/Resources/autorun/` 
 2. You can find `traceback.txt` there. If you weren't loocking for it, go to the next step.
-2. View the folder `log` by double clicking on it.
+2. View the `log` folder by double clicking on it.
 4. There you will find `spj.txt`, `pnm.txt` and `mas_log.txt`.
-
-**Mac OS Users**
-
-- **I want to find** `traceback.txt`**.**
-  - **If you are using Global version (for all platform):**
-
-      1\. Locate your _Doki Doki Literature Club_ folder.
-
-      2\. You can find `traceback.txt` there.
-
-  - **If you are using Mac version of the game:**
-
-      1\. Locate your _DDLC_ package folder.
-
-      2\. Click with right mouse button on the package and press "Open package contents".
-
-      3\. Go to `Contents/Resources/autorun`.
-
-      4\. You can find `traceback.txt` there.
-
-- **I want to find either** `spj.txt`**,** `pnm.txt` **or** `mas_log.txt` **via Terminal.**
-
-    1\. Open the "Terminal" application (Command and Space pressed simultaneously opens "Spotlight Search" which allows you to simply type `Terminal`, followed by hitting "return" on your keyboard to open the application).
-
-    2\. Type the following into your Terminal: `cd .MonikaAfterStory/log/` and hit "return".
-
-    3\. To confirm you are in the correct folder, type: `ls` (lowercase "L") into your Terminal and hit "return". Three files should appear: `spj.txt`, `pnm.txt`, and `mas_log.txt`.
-
-    4\. Now enter a command with an appropriate name of the log file that you are looking for. **Not just the file name!** For example, type `cat spj.txt` into your Terminal and hit "return".
-    • Optionally, type `spj.txt | tail` to receive the 10 most recent entries.
-
-    5\. That way you can check either of those logs.
-    
-    6\. When you are finished, you may close the Terminal as if it was a window (via the red "X" button on the upper left of the window).
 
 [top](#frequently-asked-questions-faq)
 ### Installing Spritepacks
@@ -309,10 +277,12 @@ You need to transfer your `Monika after story` folder containing the persistent 
 [top](#frequently-asked-questions-faq)
 ### How do I go from a Steam to a non-Steam build?
 
+**For Windows:**
+
 Easy! Follow these steps with MAS closed:
 * Open Steam
 * Click the `Library` tab
-* Find `Doki Doki Literature Club` on the list and right click
+* Find `Doki Doki Literature Club` on the list and right-click
 * Click `Properties`
 * Click the `Local Files` tab
 * Click `Browse Local Files`
@@ -321,15 +291,27 @@ You are now inside the `Doki Doki Literature Club` folder.  Go back one folder t
 
 Alternatively, if you are not comfortable with this, you can just download a fresh copy of DDLC from [ddlc.moe](http://ddlc.moe/), extract DDLC from the zip and manually install the latest version of MAS.  Now just use the DDLC.exe in that folder to launch MAS and you are ready to go.  You won't lose any progress at all.
 
+**For Mac:**
+* Download the mac version of DDLC which can be obtained at https://ddlc.moe/ and extract it
+* Open Steam
+* Click the `Library` tab
+* Find `Doki Doki Literature Club` on the list and right-click
+* Click `Properties`
+* Click the `Local Files` tab
+* Click `Browse Local Files`
+* Copy the `game/` folder
+* Inside of your new DDLC mac install right click on the `DDLC.app` (it may just show as `DDLC`) and click `Show package Contents`, then navigate to `Contents/Resources/autorun/` 
+* This is your base directory, paste your copied `game/` folder from your steam version into `autorun` so it **replaces** the current `game/` folder of the new DDLC
+
 [top](#frequently-asked-questions-faq)
 ### All of my Repeat Conversations are gone!
 
-If you have updated from v0.9.0 or older directly to v0.9.2 and all of your `Repeat Conversations` are missing, you will need to restore a backup persistent from before you updated to v0.9.2, and update to v0.9.3 (or newer) instead. Please check [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-need-to-restore-an-older-persistent) on how to do that. If none of your `persistent##.bak` files are from before this problem occurred, and you have made any of your own backup persistent files previously, try those.
+If you have updated from v0.9.0 or older directly to v0.9.2 and all of your `Repeat Conversations` are missing, you will need to restore a backup persistent from before you updated to v0.9.2, and update to v0.9.3 (or newer) instead. Please check [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#i-need-to-restore-an-older-persistent) on how to do that. If none of your `persistent##.bak` files are from before this problem occurred, and you have made any of your own backup persistent files previously try those.
 
 [top](#frequently-asked-questions-faq)
 ### Monika keeps trying to show me a poem!
 
-Okay, this ***isn't*** normal behaviour and it means you have a bad install.
+Okay, this ***isn't*** normal behavior and it means you have a bad install.
 
 **So how do I fix it?**
 
