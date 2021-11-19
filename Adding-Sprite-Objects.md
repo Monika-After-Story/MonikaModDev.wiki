@@ -16,9 +16,12 @@ Version 0.9.4 introduced adding sprites via JSON files.
 
 Installing these sprite packs into your mod will be done the same way you installed the mod/manually install updates. 
 1. Download the sprite pack zip file from our [releases page](http://www.monikaafterstory.com/releases.html). 
-2. The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install **while MAS is closed** and paste it into the `game` folder that is located in the `ddlc` directory of your MAS install.
+2. The zip file will contain folders with the sprite pack names, and inside each of those will be a folder named `mod_assets`. Simply copy the `mod_assets` folder for the sprite pack you wish to install **while MAS is closed** and paste it into the `game` folder that is located in the base directory of your MAS install.
+     * For a steam install on any OS, reach the base directory by right-clicking on the game Doki Doki Literature Club in your steam library, click the option `Properties`, then click on the tab `Local Files` and then click `Browse Local Files`.
+     * For non-steam Windows, it's the folder from which you launch the game.
+     * For non-steam Mac, inside of your MAS install right click on `DDLC.app` (it may just show as `DDLC`) and click `Show package Contents`, then navigate to `Contents/Resources/autorun/`
 
-Video example [here](https://www.youtube.com/watch?v=bjJ0U8l1m8c)
+Video example of installation [here](https://www.youtube.com/watch?v=bjJ0U8l1m8c)
 
 ## Troubleshooting Installation
  
