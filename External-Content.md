@@ -49,8 +49,9 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 * [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta. (Author no longer supports; Last updated March 15, 2020)
 
 ## @DarkDawnZenith
-* [Just Yuri Detection](https://github.com/DarkDawnzenith/jy-detection/releases/latest) - **THIS SUBMOD MAY BREAK YOUR INSTALL SINCE IT'S INCOMPATIBLE WITH MANY OTHER SUBMODS** A submod that detects the persistent file of Just Yuri in %appdata%/renpy like Just Yuri does with Monika After Story.
-* [Dark Room Topic](https://github.com/DarkDawnzenith/dark-room/releases/latest) - **THIS SUBMOD MAY BREAK YOUR INSTALL SINCE IT'S INCOMPATIBLE WITH MANY OTHER SUBMODS** New topic that "darkens" the room entirely and a creepy sound plays. Currently incompatible with [tw4449's Room Selection Pack](https://github.com/tw4449/tw4449-Custom-Room-Selection-Pack-Main-Repository/tree/master)
+* [Just Yuri Detection](https://github.com/DarkDawnzenith/jy-detection/releases/latest) - A submod that detects the persistent file of Just Yuri in %appdata%/renpy like Just Yuri does with Monika After Story.
+* [Dark Room Topic](https://github.com/DarkDawnzenith/dark-room/releases/latest) - New topic that "darkens" the room entirely and a creepy sound plays. Currently compatible with [tw4449's Room Selection Pack](https://github.com/tw4449/tw4449-Custom-Room-Selection-Pack-Main-Repository/tree/master) except Garden View.
+* [Better Expression](https://github.com/DarkDawnzenith/mas-better-exp/releases/latest) - A SubMod that changes the default idle expressions for more 'feely' expressions.
 
 # External
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/external)
