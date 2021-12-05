@@ -28,10 +28,10 @@ Video example of installation [here](https://www.youtube.com/watch?v=bjJ0U8l1m8c
 1. Did you copy the `mod_assets` folder of the spritepack you wanted to install into `game/`? Aka, there should **not** be a folder like `author-spritepackname` in `game/` nor `mod_assets/`.
     1. **YES** - delete the `author-spritepackname` folder in your `game/` or `mod_assets/` and copy the `mod_assets` folder from the spritepack into your `game/`, try to gift again.
     2. **NO** - continue to step 2.
-2. Does `log/spj.txt` list the sprites you wanted to gift? (See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) if you don't know how to check your logs)
+2. Does `log/spj.log` list the sprites you wanted to gift? (See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) if you don't know how to check your logs)
     1. **YES** - continue to step 3.
     2. **NO** - verify that you have installed the contents of a spritepack into `game/` correctly and if you installed a spritepack while MAS was running, say goodbye and reload.
-3. Does `log/spj.txt` contain any lines with `ERROR`? If you have already done this and the sprites still don't appear in the log, go to step 6.
+3. Does `log/spj.log` contain any lines with `ERROR`? If you have already done this and the sprites still don't appear in the log, go to step 6.
     1. **YES** - verify that you have installed the contents of a spritepack into `game/` correctly and try again. If you have already done this and errors continue to show, go to step 6.
     2. **NO** - continue to step 4.
 4. Are you adding a hairstyle spritepack?
@@ -43,7 +43,7 @@ Video example of installation [here](https://www.youtube.com/watch?v=bjJ0U8l1m8c
 6. Make an issue and include the following:
     * name of the spritepack you are trying to install
     * name of the gift you are trying to gift
-    * `log/spj.txt` 
+    * `log/spj.log` 
 
 # Using Sprite Packs In Game
 
