@@ -18,7 +18,7 @@ This file contains an audit log of when affection is gained or loss. It also dou
 
 This file will be located in the `log` folder of your MAS Install.
 
-Example file path: `<MAS Install>/log/aff_log.txt`
+Example file path: `<MAS Install>/log/aff_log.log`
 
 See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
 
@@ -45,7 +45,7 @@ This file contains general messages logged by various MAS-specific code.
 
 This file will be located in the `log` folder of your MAS Install.
 
-Example file path: `<MAS Install>/log/mas_log.txt`
+Example file path: `<MAS Install>/log/mas_log.log`
 
 See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
 
@@ -57,7 +57,7 @@ It will also report all submods that are installed (which are registered by the 
 
 This file will be located in the `log` folder of your MAS Install.
 
-Example file path: `<MAS Install>/log/submod_log.txt`
+Example file path: `<MAS Install>/log/submod_log.log`
 
 See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
 
