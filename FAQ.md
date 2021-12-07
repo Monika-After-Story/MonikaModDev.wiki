@@ -143,14 +143,14 @@ There are several log files that may interest you.
 - `traceback.txt` - contains your last crash-log (if you ever had one).
 - `spj.txt` - a log file for sprite packs
 - `pnm.txt` - a log file for piano notes
-- `mas_log.txt` - a general log file
+- `mas_log.log` - a general log file
 
 **Steam Users (all OS)**
 1. Right-click on the game _Doki Doki Literature Club_ in your steam library, and click the option `Properties`.
 2. Click on the tab _Local Files_ and then click `Browse Local Files`.
 3. You can find `traceback.txt` there. If you weren't loocking for it, go to the next step.
 3. View the folder `log` by double clicking on it.
-4. There you will find `spj.txt`, `pnm.txt` and `mas_log.txt`.
+4. There you will find `spj.txt`, `pnm.txt` and `mas_log.log`.
 
 **Non-Steam Users**
 1. Locate your _Doki Doki Literature Club_ base directory folder
@@ -158,7 +158,7 @@ There are several log files that may interest you.
      * For Mac, inside of your MAS install right click on the `DDLC.app` (it may just show as `DDLC`) and click `Show package Contents`, then navigate to `Contents/Resources/autorun/` 
 2. You can find `traceback.txt` there. If you weren't loocking for it, go to the next step.
 2. View the `log` folder by double clicking on it.
-4. There you will find `spj.txt`, `pnm.txt` and `mas_log.txt`.
+4. There you will find `spj.txt`, `pnm.txt` and `mas_log.log`.
 
 [top](#frequently-asked-questions-faq)
 ### Installing Spritepacks
@@ -228,7 +228,7 @@ If the issue *still* persists, then your computer cannot run RenPy.
 ### My affection isn't going up!
 
 Almost 100% of the time it's because you have reached the daily limit. The limit is low, so reaching the higher levels of affection requires daily Monika visits.
-If you really think it's a bug, make a new issue and upload your `aff_log.txt`. It's located in your `log/` folder in the DDLC base directory.
+If you really think it's a bug, make a new issue and upload your `aff_log.log`. It's located in your `log/` folder in the DDLC base directory.
 
 [top](#frequently-asked-questions-faq)
 ### I want to back-up my persistent!
