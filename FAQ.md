@@ -141,8 +141,8 @@ Okay, let's verify a few things:
 
 There are several log files that may interest you.
 - `traceback.txt` - contains your last crash-log (if you ever had one).
-- `spj.txt` - a log file for sprite packs
-- `pnm.txt` - a log file for piano notes
+- `spj.log` - a log file for sprite packs
+- `pnm.log` - a log file for piano notes
 - `mas_log.log` - a general log file
 
 **Steam Users (all OS)**
