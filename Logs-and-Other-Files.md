@@ -75,7 +75,7 @@ This file contains messages logged when piano songs are loaded.
 
 This file will be located in the `log` folder of your MAS Install.
 
-Example file path: `<MAS Install>/log/pnm.txt`
+Example file path: `<MAS Install>/log/pnm.log`
 
 See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
 
@@ -86,7 +86,7 @@ This file contains messages logged when spritepacks are loaded.
 
 This file will be located in the `log` folder of your MAS Install.
 
-Example file path: `<MAS Install>/log/spj.txt`
+Example file path: `<MAS Install>/log/spj.log`
 
 See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
 
