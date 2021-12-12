@@ -57,7 +57,7 @@ Art should be in the appropriate 1280x850 size (except the thumbnail). See [File
 
 JSONs should follow the format below. Again, see [File Locations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations) for where to put the JSON.
 
-And don't forget, `log/spj.txt` is your friend.
+And don't forget, `log/spj.log` is your friend.
 
 ## Submitting a sprite pack:
 Requirements for submissions:
@@ -698,7 +698,7 @@ Filter objects map specific filters to highlight codes, which determine which hi
 
 # File locations
 
-All sprite JSONs should be added to `game/mod_assets/monika/j/`. When MAS is launched, the `log/spj.txt` file will contain messages regarding the sprites, including warnings and errors encountered during parsing. Errors mean the sprite was **not** loaded. Warnings mean the sprite was loaded, but may have issues later on.
+All sprite JSONs should be added to `game/mod_assets/monika/j/`. When MAS is launched, the `log/spj.log` file will contain messages regarding the sprites, including warnings and errors encountered during parsing. Errors mean the sprite was **not** loaded. Warnings mean the sprite was loaded, but may have issues later on.
 
 Art files should go in the respective folders:
 * `game/mod_assets/monika/a/*` - ACS
@@ -706,7 +706,7 @@ Art files should go in the respective folders:
 * `game/mod_assets/monika/h/*` - hair
 * `game/mod_assets/thumbs/*` - thumbnails for selectors
 
-The `spj.txt` log file will contain warnings if the appropriate sprites are not found or not loadable.
+The `spj.log` log file will contain warnings if the appropriate sprites are not found or not loadable.
 
 # Prog points
 
@@ -723,7 +723,7 @@ JSON sprites can still be given prog points, however these are determined progra
 
 `Name` in the above formats are replaced with the `name` property from the JSON.
 
-Prog points are checked for existence and callability on startup, and logged in `log/spj.txt` regardless of `dryrun` status. Prog points can also be checked using a dev topic located in `dev/dev_sprites`. This tool is recommended for testing prog points as it catches exceptions and prevents crashes.
+Prog points are checked for existence and callability on startup, and logged in `log/spj.log` regardless of `dryrun` status. Prog points can also be checked using a dev topic located in `dev/dev_sprites`. This tool is recommended for testing prog points as it catches exceptions and prevents crashes.
 
 # Gift reactions
 
