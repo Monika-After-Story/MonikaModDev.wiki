@@ -292,7 +292,7 @@ It will automatically handle all functions plugged into your function.
 
 ### Things to note:
 - Function plugins can be registered at any time _after_ init -980
-- Function plugins by default (without `auto_error_handling` set to `False`) will automatically handle any errors in your function and log it in `mas_log.txt` to avoid crashing MAS
+- Function plugins by default (without `auto_error_handling` set to `False`) will automatically handle any errors in your function and log it in `mas_log.log` to avoid crashing MAS
 - Function plugins are run from the **global store**
 - Function plugins will run at the **start** of the label it is registered in
 - Function plugins will run if the label it is bound to is either `call`ed, `jump`ed to, or fallen through to
