@@ -147,7 +147,7 @@ Notes are just strings. Here are the available notes: (They correspond to actual
 Custom piano songs should be stored in `piano_songs/` with a filename of `songname.json`
 
 # Checking for Correctness
-Warnings and errors in piano JSONs are logged to the file `pnm.txt`. The logging is fairly descriptive and should be enough to troubleshoot issues. The log is **not** guaranteed to be written during gameplay. The best way to check your files is to launch then quit. 
+Warnings and errors in piano JSONs are logged to the file `pnm.log`. The logging is fairly descriptive and should be enough to troubleshoot issues. The log is **not** guaranteed to be written during gameplay. The best way to check your files is to launch then quit. 
 
 **MAS (and the piano minigame) will still run even if your piano JSON is invalid.** 
 Songs that failed to load properly are ignored.
