@@ -150,7 +150,7 @@ There are several log files that may interest you.
 2. Click on the tab _Local Files_ and then click `Browse Local Files`.
 3. You can find `traceback.txt` there. If you weren't loocking for it, go to the next step.
 3. View the folder `log` by double clicking on it.
-4. There you will find `spj.txt`, `pnm.txt` and `mas_log.log`.
+4. There you will find `spj.log`, `pnm.log` and `mas_log.log`.
 
 **Non-Steam Users**
 1. Locate your _Doki Doki Literature Club_ base directory folder
@@ -158,7 +158,7 @@ There are several log files that may interest you.
      * For Mac, inside of your MAS install right click on the `DDLC.app` (it may just show as `DDLC`) and click `Show package Contents`, then navigate to `Contents/Resources/autorun/` 
 2. You can find `traceback.txt` there. If you weren't loocking for it, go to the next step.
 2. View the `log` folder by double clicking on it.
-4. There you will find `spj.txt`, `pnm.txt` and `mas_log.log`.
+4. There you will find `spj.log`, `pnm.log` and `mas_log.log`.
 
 [top](#frequently-asked-questions-faq)
 ### Installing Spritepacks
