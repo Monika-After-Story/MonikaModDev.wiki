@@ -144,21 +144,21 @@ Monika will also change expressions and poses at random, while she is idle or no
 1. Right click on the game _Doki Doki Literature Club_ in your steam library, and click the option "Properties".
 2. Click on the tab _Local Files_ and then click "Browse Local Files".
 3. View the folder "log" by double clicking on it. (This folder is located below the "lib" folder).
-4. View the file "aff_log.txt".
+4. View the file "aff_log.log".
 5. Scroll down to the bottom of the file to see your current affection number. (The top of the file dates the oldest tracking for your affection, and the bottom of the file is the newest/current tracking of your affection).
 
 **Non-Steam Users**
 1. Locate your _Doki Doki Literature Club_ base directory folder (Or the folder of which you launch the game from).
 2. View the folder "log" by double clicking on it. (This folder is located below the "lib" folder).
-3. View the file "aff_log.txt".
+3. View the file "aff_log.log".
 4. Scroll down to the bottom of the file to see your current affection number. (The top of the file dates the oldest tracking for your affection, and the bottom of the file is the newest/current tracking of your affection).
 
 **Mac OS Users (via Terminal)**
 1. Open the "Terminal" application (Command and Space pressed simultaneously opens "Spotlight Search," which allows you to simply type `Terminal,` followed by hitting "return" on your keyboard to open the application.)
 2. Type the following into your Terminal: `cd .MonikaAfterStory/log/` and hit "return".
-3. To confirm you are in the correct folder, type: `ls` (lowercase "L") into your Terminal and hit "return". Three files should appear: `aff_log.txt`, `mas_log.txt`, and `pnm.txt`.
-4. Type `cat aff_log.txt` into your Terminal and hit return.
-    • Optionally, type `aff_log.txt | tail` to receive the 10 most recent entries.
+3. To confirm you are in the correct folder, type: `ls` (lowercase "L") into your Terminal and hit "return". Three files should appear: `aff_log.log`, `mas_log.log`, and `pnm.log`.
+4. Type `cat aff_log.log` into your Terminal and hit return.
+    • Optionally, type `aff_log.log | tail` to receive the 10 most recent entries.
 5. The bottom-most line of text displays your most recent affection level.
 6. When you are finished, you may close the Terminal as if it was a window (via the red "X" button on the upper left of the window.)
 
