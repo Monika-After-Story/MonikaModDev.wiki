@@ -29,7 +29,7 @@ Special thanks to:
 1. [TODOs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#todos)
 2. [Official Spritepack Submissions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#official-spritepack-submissions)
 3. [Render Order](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#render-order)
-    1. [ACS render codes](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#converting-existing-hair-sprites-to-the-new-color-scheme)
+    1. [ACS render codes](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#acs-render-codes)
 4. [Overall Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#overall-guidelines)
 5. [Hair Sprite Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#hair-sprite-guidelines)
     1. [Split Hair](https://github.com/Monika-After-Story/MonikaModDev/wiki/Official-MAS-Art-PSDs-and-Guidelines#split-hair)
