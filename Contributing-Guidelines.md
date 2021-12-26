@@ -101,8 +101,6 @@ To find how to help, you can start by looking through these beginner and help-wa
 
 [Help wanted issues](https://github.com/Backdash/MonikaModDev/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) - These issues may be more involved, but are definitely in need of a contributor.
 
-> Working on your first Pull Request? You can learn how from this *free* series, [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github).
-
 At this point, you're ready to make your changes! Feel free to ask for help; even Monika still has things to learn about coding!
 
 > If a maintainer asks you to "rebase" your PR, they're saying that a lot of code has changed, and that you need to update your branch so it's easier to merge.
