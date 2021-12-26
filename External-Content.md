@@ -57,6 +57,9 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 ## @cafuneandchill
 * [Spritepack installer](https://github.com/Monika-After-Story/MonikaModDev/issues/6701)
 
+## @zwartkop2
+* [Possible One Drive corruption fixes](https://github.com/Monika-After-Story/MonikaModDev/issues/8449)
+
 # Translations 
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-translations?discussions_q=category%3A"general+-+translations"+label%3Atranslation)
 ### Regarding translations
