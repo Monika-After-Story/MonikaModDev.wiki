@@ -242,10 +242,7 @@ For Windows users:
 - Type in `%appdata%` and hit the `enter` key
 - In the window that has now opened, find and enter the `RenPy` folder, and then the `Monika After Story` folder
 
-For Mac users:
-- Open `Finder`
-- Click `Go` at the top of your screen and hold alt/option to make `Library` appear and click it
-- Follow `Library > RenPy > Monika After Story`
+For Mac users please refer to [this](https://www.macinstruct.com/tutorials/how-to-open-the-library-folder-on-your-mac/)
 
 For Linux users: 
 - The persistent is located at `~/.renpy/Monika After Story`
