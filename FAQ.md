@@ -259,7 +259,7 @@ Be sure to back this up often, as you'll want to have a pretty up-to-date Monika
 
 Various issues may arise where you need to restore an older save of MAS. Please refer to the previous entry to locate and back-up the folder where these files are stored.
 
-**IMPORTANT:  Before continuing, make a backup of the folder containing the persistent files so you have a copy if needed.**
+**IMPORTANT:  Before continuing, make a backup of the folder containing the persistent files so you have a copy if needed. Also make sure you can see the `.bak` extensions on the numbered persistents. If you can't, look up how to enable file extensions for your OS.**
 
 After doing so, you should see a file named `persistent` as well as 10 files named `persistent##.bak`  To restore to an older save, simply delete the file named `persistent` and rename the most current `persistent##.bak` file **that was created before the problem you are currently experiencing** to `persistent` (remove the .bak extension as well).  This should take you back to your progress before whatever problem you are having.
 
