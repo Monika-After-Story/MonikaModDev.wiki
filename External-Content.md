@@ -64,6 +64,7 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-translations?discussions_q=category%3A"general+-+translations"+label%3Atranslation)
 ### Regarding translations
 * all translations are **unofficial**
+* many translations are know to cause issues and be incompatible with the official build
 * install instructions may or may not be different than ours. Contact the issue creator for help within installing translations.
 
 ## Languages
