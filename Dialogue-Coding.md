@@ -90,6 +90,9 @@ init 5 python:
   - Marks the `date`/`datetime` that you can no longer see the event.
   - As a `datetime.date`, it is exclusive, meaning that the last day the `action` can be executed is the day before the `end_date`.
   - As a `datetime`, as long as the current time is before the time of the `end_date`, then the `action` can be executed.
+* `years`:
+  - Marks what years this topic's `start_date`, `end_date`, and `conditional` properties will be maintained through (the topic's action will retrigger on those years if all conditions are met and the properties will **not** be wiped after performing the `action`
+  - If an empty list (`[]`) is provided, the topic will always repeat annually
 * `rules`:
   - A dictionary of rules for the event
   - Available rules:
