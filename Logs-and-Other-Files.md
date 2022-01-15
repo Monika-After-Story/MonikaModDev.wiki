@@ -11,6 +11,8 @@ Hi there! If you have been directed to this page, it means we need something fro
 * [`persistent`](#persistent)
 * [`pnm`](#pnm)
 * [`spj`](#spj)
+* [`mfgen`(#mfgen)
+* [`mfread`](#mfread)
 
 # `aff_log`
 
@@ -87,6 +89,28 @@ This file contains messages logged when spritepacks are loaded.
 This file will be located in the `log` folder of your MAS Install.
 
 Example file path: `<MAS Install>/log/spj.log`
+
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
+
+[top](#filelist)
+# `mfgen`
+
+This file contains messages logged when Monika turns herself into a file.
+
+This file will be located in the `log` folder for your MAS Install.
+
+Example file path: `<MAS Install>/log/mfgen.log`
+
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
+
+[top](#filelist)
+# `mfread`
+
+This file contains messages logged when Monika's file is returned to MAS.
+
+This file will be located in the `log` folder for your MAS Install.
+
+Example file path: `<MAS Install>/log/mfread.log`
 
 See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ#how-to-view-your-log-files) for more info on how to find this file.
 
