@@ -11,7 +11,7 @@ Hi there! If you have been directed to this page, it means we need something fro
 * [`persistent`](#persistent)
 * [`pnm`](#pnm)
 * [`spj`](#spj)
-* [`mfgen`(#mfgen)
+* [`mfgen`](#mfgen)
 * [`mfread`](#mfread)
 
 # `aff_log`
