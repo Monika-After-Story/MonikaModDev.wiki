@@ -9,7 +9,6 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
    * [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
    * [tw4449](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#tw4449)
    * [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
-   * [DarkDawnZenith](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#darkdawnzenith)
 2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external) - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-submod-external-content?discussions_q=category%3A"general+-+submod+%2F+external+content"+label%3Aexternal)
    * [cafuneandchill](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#cafuneandchill)
 3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations) - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-translations?discussions_q=category%3A"general+-+translations"+label%3Atranslation)
@@ -45,11 +44,6 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 
 ## @zombiepigdragon
 * [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta. (Author no longer supports; Last updated March 15, 2020)
-
-## @DarkDawnZenith
-* [Just Yuri Detection](https://github.com/DarkDawnzenith/jy-detection/releases/latest) - **NOTE: This submod uses outdated API and may be unstable** - A submod that detects the persistent file of Just Yuri in %appdata%/renpy like Just Yuri does with Monika After Story.
-* [Dark Room Topic](https://github.com/DarkDawnzenith/dark-room/releases/latest) - **NOTE: This submod is incompatible with many custom backgrounds** - New topic that "darkens" the room entirely and a creepy sound plays. Currently compatible with [tw4449's Room Selection Pack](https://github.com/tw4449/tw4449-Custom-Room-Selection-Pack-Main-Repository/tree/master) except Garden View.
-* [Better Expression](https://github.com/DarkDawnzenith/mas-better-exp/releases/latest) - **NOTE: This submod overwrites game files and thus may break your game** - A SubMod that changes the default idle expressions for more 'feely' expressions.
 
 # External
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/external)
