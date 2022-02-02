@@ -185,4 +185,4 @@ Add an appropriate title and a description of the changes you made, before you c
 
 # Join us!
 
-You can chat with the core team on [our community Discord server](https://discord.gg/K2KuJeX). We're always friendly to new contributors, and it's not just a great place to get help, but also just a fun place to hang out with like-minded DDLC fans.
+You can chat with the core team on [our community Discord server](http://discord.monikaafterstory.com/). We're always friendly to new contributors, and it's not just a great place to get help, but also just a fun place to hang out with like-minded DDLC fans.
