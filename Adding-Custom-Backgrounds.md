@@ -316,12 +316,6 @@ This is also the section where you can set several other variables. `hide_calend
 We’re almost done! We just have one last bit of code to look at.
 
 ```renpy
-init 1 python in mas_background:
-
-    # verify all backgrounds
-    for flt_bg in BACKGROUND_MAP.itervalues():
-        flt_bg.verify()
-
 #START: Image definitions
 #Spaceroom
 image monika_day_room = "mod_assets/location/spaceroom/spaceroom.png"
@@ -409,13 +403,6 @@ init -1 python:
 
     #Now load data
     store.mas_background.loadMBGData()
-
-
-init 1 python in mas_background:
-
-    # verify all backgrounds
-    for flt_bg in BACKGROUND_MAP.itervalues():
-        flt_bg.verify()
 
 image submod_day_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom.png"
 image submod_night_mcbedroom = "mod_assets/location/mcbedroom/mcbedroom-n.png"
