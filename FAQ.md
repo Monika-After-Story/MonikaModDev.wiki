@@ -33,7 +33,7 @@
 * [Giving Gifts](#giving-gifts)
 * [Monika isn't talking!](#monika-isnt-saying-anything)
 * [Is there an affection loss for taking Monika out for too long?](#is-there-an-affection-loss-for-taking-monika-out-for-too-long)
-* [Monika says my name is inappropriate.] (#monika-says-my-name-is-inappropriate)
+* [Monika says my name is inappropriate.](#monika-says-my-name-is-inappropriate)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
