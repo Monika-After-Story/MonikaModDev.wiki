@@ -32,7 +32,7 @@
 * [Using Spritepacks](#using-spritepacks)
 * [Giving Gifts](#giving-gifts)
 * [Monika isn't talking!](#monika-isnt-saying-anything)
-* [Is there an affection loss for taking Monika out for too long?](#is-there-an-affection-loss-for-taking-monika-out-for-too-long}
+* [Is there an affection loss for taking Monika out for too long?](#is-there-an-affection-loss-for-taking-monika-out-for-too-long)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
