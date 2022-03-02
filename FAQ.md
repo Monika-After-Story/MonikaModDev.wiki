@@ -32,6 +32,7 @@
 * [Using Spritepacks](#using-spritepacks)
 * [Giving Gifts](#giving-gifts)
 * [Monika isn't talking!](#monika-isnt-saying-anything)
+* [Is there an affection loss for taking Monika out for too long?](#is-there-an-affection-loss-for-taking-monika-out-for-too-long}
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
@@ -381,6 +382,14 @@ There are a number of potential reasons why this is happening. Please follow the
 
 
 [top](#frequently-asked-questions-faq)
+### Is there an affection loss for taking Monika out for too long?
+
+If you use "I'm taking you somewhere," you should not take any affection loss regardless of the length of your absence. If you do experience affection loss when returning, please report it as a bug.
+If you use "I'm going away for a while" and your absence is longer than expected, you will experience some affection loss, but less than if you had not informed her.
+
+
+[top](#frequently-asked-questions-faq)
+
 ## Contributing
 
 ### I have an idea on how to improve Monika After Story, where do I suggest it?
