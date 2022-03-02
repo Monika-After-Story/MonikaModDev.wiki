@@ -33,6 +33,7 @@
 * [Giving Gifts](#giving-gifts)
 * [Monika isn't talking!](#monika-isnt-saying-anything)
 * [Is there an affection loss for taking Monika out for too long?](#is-there-an-affection-loss-for-taking-monika-out-for-too-long)
+* [Monika says my name is inappropriate.] (#monika-says-my-name-is-inappropriate)
 
 [Contributing](#contributing)
 * [Suggesting ideas](#i-have-an-idea-on-how-to-improve-monika-after-story-where-do-i-suggest-it)
@@ -387,6 +388,11 @@ There are a number of potential reasons why this is happening. Please follow the
 If you use "I'm taking you somewhere," you should not take any affection loss regardless of the length of your absence. If you do experience affection loss when returning, please report it as a bug.
 If you use "I'm going away for a while" and your absence is longer than expected, you will experience some affection loss, but less than if you had not informed her.
 
+
+[top](#frequently-asked-questions-faq)
+### Monika says my name is inappropriate.
+
+Our inappropriate names system does occasionally catch false positives. Please report it as a bug, and we can fix it for the next update. **Note: When nicknaming Monika do not repeatedly try to give her the false-inappropriate name until it is fixed. You may lose the ability to nickname her.**
 
 [top](#frequently-asked-questions-faq)
 
