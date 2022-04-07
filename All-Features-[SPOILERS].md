@@ -327,9 +327,9 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
         opo opo ] ] p[ op [ o
         In my hands is a pen that will write a poem of me and you
         o p o uio iuy e w q e w u t
-        opo opo ] ] p[ op [ o
+        opo opo ] ] p[ p [ ]
         The ink flows down into a dark puddle
-        o o o i u t t y u o
+        o o o i u t 6 y u o
         Just move your hands, write the way into his heart
         p o u y  w e t  e t y t
         but in this world of infinite choices
@@ -345,9 +345,9 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
         opo opo ] ] p[ op [ o
         When you're here, everything that we do is fun for them anyway
         o p o uio iuy e w q e w u t
-        opo opo ] ] p[ op [ o
+        opo opo ] ] p[ p [ ]
         When i can't even read my own feelings
-        o o o i u t t y u o
+        o o o i u t 6 y u o
         What good are words 
         p o u y
         when a smile says it all
@@ -373,6 +373,8 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
         o u i t p o
         I'll leave you be
         w e t t
+        (extra post, don't have to play this part)
+        o o o oiu iop [ o [ o (chord: t u o)
 
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 # Pong
