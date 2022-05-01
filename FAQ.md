@@ -385,7 +385,7 @@ There are a number of potential reasons why this is happening. Please follow the
 [top](#frequently-asked-questions-faq)
 ### Is there an affection loss for taking Monika out for too long?
 
-If you use "I'm taking you somewhere," you should not take any affection loss regardless of the length of your absence. If you do experience affection loss when returning, please report it as a bug.
+If you use "I'm taking you somewhere," you should not take any affection loss for taking her out too long, but may lose some if it's too short a time. If you do experience affection loss when returning after some time in the day has passed, please report it as a bug.
 If you use "I'm going away for a while" and your absence is longer than expected, you will experience some affection loss, but less than if you had not informed her.
 
 
