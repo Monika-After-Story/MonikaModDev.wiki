@@ -1,3 +1,7 @@
+### How to unlock
+
+You will get a hint in the game, then a letter with the instructions will appear in the `characters/` folder.
+
 ### NOU basics
 
 - The goal is to play all your cards before the opponent does it
