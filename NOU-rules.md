@@ -13,11 +13,13 @@
 - By default you can only play Draw 4 when you have no cards of the current colour of the discard pile
 
 #### Cards cost table
+
 | Number Cards | Action Cards | Wild cards |
 | :----------: | :----------: | :--------: |
 | 0-9          | 20           | 40         |
 
 #### Cards reflect table
+
 | ↓ can be reflected by → | Reverse | Skip        | Draw 2      | Draw 4 |
 | :---------------------: | :-----: | :---------: | :---------: | :----: |
 | Reverse                 | any     |             |             |        |
@@ -38,15 +40,15 @@ It is possible to adjust some elements of the game
 * You can play with "unrestricted" Draw 4's which allows to play Draw 4 at any time even if you have current colour
 * * Default `False`
 
-### API
+### NOU House Rules API
 
-Currently used keys:
+#### Currently used keys:
 * `points_to_win`
 * `starting_cards`
 * `stackable_d2`
 * `unrestricted_wd4`
 
-Functions:
+#### Functions:
 * `mas_nou.get_house_rule` - returns a house rule value
 * `mas_nou.set_house_rule` - sets a new value for a house rule
 * `mas_nou.reverse_house_rule` - (ONLY FOR BOOLEANS) reverses a house rule
