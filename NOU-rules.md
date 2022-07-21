@@ -39,7 +39,7 @@ It is possible to adjust some elements of the game
 * * Default 200
 * You can change number of starting cards
 * * Default 7 card
-* You can play with stackable Draw 2's (each reflect of Draw 2 (or Draw 4) sums with the previous cards), the last player has to draw too the cards
+* You can play with stackable Draw 2's (each reflect of Draw 2 (or Draw 4) sums with the previous cards), the last player has to draw all the cards
 * * Default `False`
 * You can play with "unrestricted" Draw 4's which allows to play Draw 4 at any time even if you have current colour
 * * Default `False`
@@ -56,6 +56,5 @@ It is possible to adjust some elements of the game
 * `mas_nou.get_house_rule` - returns a house rule value
 * `mas_nou.set_house_rule` - sets a new value for a house rule
 * `mas_nou.reverse_house_rule` - (ONLY FOR BOOLEANS) reverses a house rule
-* `mas_nou.get_house_rule` - returns a house rule value
 * `mas_nou.get_default_house_rules` - returns a `dict` with the default house rules and their values
 * `mas_nou.update_house_rules` - (ONLY FOR UPDATES, DONT CALL IT CONSTANTLY, ESPECIALLY WITH `force=True`) can be used to update persistent in case a new house rule was added
