@@ -1,7 +1,7 @@
 ### NOU basics
 
 - The goal is to play all your cards before the opponent does it
-- Each round rewards you with some amount of points depending on the remaining cards in the opponent's hand
+- Each round rewards you with some amount of [points](https://github.com/Monika-After-Story/MonikaModDev/wiki/NOU-rules#cards-cost-table) depending on the remaining cards in the opponent's hand
 - - It is possible to win a round, but not gain any points and vice versa - lose and not grant any points
 - - First who reaches the points goal (200 by default) wins the game
 - **Before** playing your second last card (that's it, moving it onto the discard pile), the player should say "NOU"
@@ -9,7 +9,7 @@
 - - You can catch only **before** playing your card
 - If you can't (or don't want) play a card in your turn, you must draw one from the draw pile
 - - You're not obligated to play the drawn card and can just skip your turn afterwards
-- By default players can reflect (note, **not** stack) some action cards if they have appropriate cards
+- By default players can [reflect](https://github.com/Monika-After-Story/MonikaModDev/wiki/NOU-rules#cards-reflect-table) (note, **not** stack) some action cards if they have appropriate cards
 - By default you can only play Draw 4 when you have no cards of the current colour of the discard pile
 
 #### Cards cost table
@@ -18,12 +18,12 @@
 | 0-9          | 20           | 40         |
 
 #### Cards reflect table
-|         | Reverse | Skip        | Draw 2      | Draw 4 |
-| :-----: | :-----: | :---------: | :---------: | :----: |
-| Reverse | any     |             |             |        |
-| Skip    |         | same colour |             |        |
-| Draw 2  |         |             | any         |        |
-| Draw 4  |         |             | same colour |        |
+| ↓ can be reflected by → | Reverse | Skip        | Draw 2      | Draw 4 |
+| :---------------------: | :-----: | :---------: | :---------: | :----: |
+| Reverse                 | any     |             |             |        |
+| Skip                    |         | same colour |             |        |
+| Draw 2                  |         |             | any         |        |
+| Draw 4                  |         |             | same colour |        |
 
 ### NOU House Rules
 
