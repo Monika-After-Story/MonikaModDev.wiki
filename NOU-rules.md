@@ -20,7 +20,7 @@ You will get a hint in the game, then a letter with the instructions will appear
 
 | Number Cards | Action Cards | Wild cards |
 | :----------: | :----------: | :--------: |
-| 0-9          | 20           | 40         |
+| 0-9          | 20           | 50         |
 
 #### Cards reflect table
 
