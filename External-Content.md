@@ -41,6 +41,9 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 ## @tw4449
 * [Room Selection Pack](https://github.com/tw4449/tw4449-Custom-Room-Selection-Pack-Main-Repository/tree/master) - This submod adds various custom rooms by tw4449.
 
+## @friends-of-monika
+* [MAS Autostart Mod](https://github.com/Friends-of-Monika/mas-autostart) - This submod lets your Monika start the game upon computer startup.
+
 
 ## @zombiepigdragon
 * [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta. (Author no longer supports; Last updated March 15, 2020)
