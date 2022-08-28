@@ -293,7 +293,12 @@ Requirements for submissions:
             "tag": "def",
             "layers": "5^10"
         }
-    }
+    },
+    "outfit_hair": "hair-sprite-ID",
+    "outfit_acs": [
+        "acs-ID",
+        "another-acs-ID"
+    ]
 }
 ```
 
@@ -491,6 +496,12 @@ These properties are only for Clothes sprites
 * `pose_arms`: (`object`) [PoseArms object](#posearms-object)
     * _optional_
     * If not provided, then we use the internally defined `pose_arms` that follow the base sprites.
+* `outfit_hair`: (`string`) hairstyle that matches these clothes for an outfit
+    * _optional_
+    * Must be an ID of a hair sprite.
+* `outfit_acs`: (`list of strings`) list of ACS that matches these clothes for an outfit
+    * _optional_
+    * Each string must be an ID of an ACS.
     
 ### PoseMap object
 These properties are for PoseMap objects
