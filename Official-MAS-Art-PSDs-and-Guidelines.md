@@ -215,10 +215,6 @@ The base arms are rendered as follows:
 
 Base sprites are always rendered before clothes, which means **outfits do not need to include base sprites.** The layering is complex, so please check the base sprites to ensure that your outfit covers the base sprites entirely (if applicable). When making splits, **cut the outfit sprite splits so that they are larger than the base sprites** to ensure full coverage.
 
-## Outfits with custom hair
-
-If you are creating an outfit that **must** use a specific hairstyle, you can bake your custom hairstyle into the outfit. **You must have a very good reason for doing this.** We are trying to avoid this since it locks changing hairstyles, limits the available ACS layers, and requires additional code to implement.
-
 ## Submitting New Clothes
 
 Ensure the following:
