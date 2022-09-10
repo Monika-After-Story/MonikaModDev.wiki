@@ -656,7 +656,49 @@ Represntation of a single arm.
     * highlights to use for this arm
 
 ### HighlightSplit object
-Highlight split objects are only for `Split ACS`. Keys should be the same as the values used in the `pose_map`. Values should be [Highlight object](#highlight-object)s.
+Highlight split objects are only for `Split ACS`. Keys should be the same as the values used in the `pose_map`. Values should be [Highlight object](#highlight-object)s, where the keys are the ones listed below for `HighlightSplit`. These should also be the same as the values used for `arm_split`.
+
+Here is an abriged example:
+```json
+{
+    "pose_map": {
+        "p1": "1",
+        "p2": "2",
+        "p7": "7"
+    },
+    "arm_split": {
+        "p1": "10",
+        "p2": "5^10",
+        "p7", "0"
+    },
+    "highlight": {
+        "1": {
+            "mapping": {
+                "10": {
+                    "night": "0"
+                }
+            }
+        },
+        "2": {
+            "mapping": {
+                "5": {
+                    "night": "1"
+                },
+                "10": {
+                    "night": "2"
+                }
+            }
+        },
+        "7": {
+            "mapping": {
+                "0": {
+                    "night": "3"
+                }
+            }
+        }
+    }
+}
+```
 
 ### Highlight object
 
