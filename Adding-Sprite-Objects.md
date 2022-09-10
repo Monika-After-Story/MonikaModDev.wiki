@@ -669,7 +669,7 @@ Here is an abriged example:
     "arm_split": {
         "p1": "10",
         "p2": "5^10",
-        "p7", "0"
+        "p7": "0"
     },
     "highlight": {
         "1": {
