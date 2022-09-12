@@ -272,7 +272,7 @@ This goodbye negates affection loss over not spending time with Monika for more 
 Monika wishes you good shopping and waits for your players to come back. In the future, there may be a branch that lets Monika shop with the player.
 
 ### _"I'm going to class."_
-Monika tells you to study hard, and encourages you by saying that "nothing is more attractive than a guy/girl/person with good grades".
+Monika tells you to study hard, and encourages you by saying that "nothing is more attractive than a guy/girl/person with good grades". If you have had the app open for an extended period of time (around 19-20 hours), she will ask if you are well rested enough to go, and say that "_one day_ off couldn't hurt."
 
 ### _"I'm going to do some housework."_
 In Normal state and above, Monika says she wants to help you, but she can't. In a negative affection, Monika is more sad, and even wondered if you had just found an excuse to get rid of her.
