@@ -333,6 +333,7 @@ Monika will say a random farewell; however, if you say this at reasonable hours 
 # Music
 
 * Change the BGM. Contains songs from the game's OST and fan-made remixes.
+* The system also allows players to upload and play music themselves.
 
 [top](https://github.com/Monika-After-Story/MonikaModDev/wiki/All-Features-%5BSPOILERS%5D#intro)
 # Piano
