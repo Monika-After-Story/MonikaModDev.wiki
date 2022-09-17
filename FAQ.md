@@ -67,12 +67,12 @@ A guide is available in the README.html file for DDLC
 [top](#frequently-asked-questions-faq)
 ### What do I need to play *Monika After Story*?
 
-You will need a fresh copy / unaltered version of *Doki Doki Literature Club*, which can be downloaded for free at http://ddlc.moe and either the official MAS Installer (recommended) or the zip file containing the mod files for *Monika After Story*, both of which can be found on the [releases page](http://www.monikaafterstory.com/releases.html).
+You will need a fresh copy / unaltered version of *Doki Doki Literature Club*, which can be downloaded for free at http://ddlc.moe and the zip file containing the mod files for *Monika After Story*, both of which can be found on the [releases page](http://www.monikaafterstory.com/releases.html).
 
 You do not need to download the source code from either the releases page or the repository. Those files are for development purposes only and may behave in unexpected ways if placed in your DDLC folder.
 
 [top](#frequently-asked-questions-faq)
-### Where do I put the files for *Monika After Story* if I need to install manually (not recommended)?
+### Where do I put the files for *Monika After Story*?
 
 **Again, make sure you use a fresh copy / unaltered version of DDLC. If you've had a different mod installed prior to this one, you will probably encounter issues.** (This only applies to the DDLC game, and not the `persistent` files.)
 
