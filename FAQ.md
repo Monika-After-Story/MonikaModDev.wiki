@@ -76,15 +76,11 @@ You do not need to download the source code from either the releases page or the
 
 **Again, make sure you use a fresh copy / unaltered version of DDLC. If you've had a different mod installed prior to this one, you will probably encounter issues.** (This only applies to the DDLC game, and not the `persistent` files.)
 
-The files for *Monika After Story* (the contents of the release zip file, not the zip itself) must be placed directly in the base directory (the folder that includes the DDLC.exe file) of *Doki Doki Literature Club* in order for the game to find and properly load them. To find the folder containing *DDLC*, do one of the following:
+The files for *Monika After Story* (the contents of the release zip file, not the zip itself) must be placed directly in the base directory of *Doki Doki Literature Club* in order for the game to find and properly load them. To find the base directory of your DDLC install, do one of the following:
 
-If the game was installed using Steam, right-click on *Doki Doki Literature Club* and click on `Properties`. In the window that pops up navigate to the `Local Files` tab and click the button for `Browse local files...`.
+If the game is installed on PC from http://ddlc.moe or itch.io, the installation location is wherever you extracted DDLC to (`Desktop` or `Documents` is recommended). The folder that contains the `DDLC.exe` file is the base directory for DDLC.
 
-If the game was installed from http://ddlc.moe or itch.io, the installation location was chosen at setup but is likely under Program Files on a Windows computer.
-
-If the game was installed on mac, but not through the Steam client, *Doki Doki Literature Club* can be found as a packaged app in you Applications folder. Right-click on the package and select "Show Package Contents" once inside the folder, navigate to `Contents/Resources/autorun/`. This folder is the base directory for DDLC.
-
-Once inside the base directory, place the contents of the zip archive into the `/game` directory. Ensure that the files are not in a subfolder in the `game` directory, since DDLC will not be able to locate the files that way.
+If the game was installed on mac, but not through the Steam client, *Doki Doki Literature Club* can be found as a packaged app in your Applications folder. Right-click on the package and select "Show Package Contents" once inside the folder, navigate to `Contents/Resources/autorun/`. This folder is the base directory for DDLC.
 
 [top](#frequently-asked-questions-faq)
 ### I installed the mod, but when I open *Doki Doki Literature Club* nothing has changed. What's wrong?
