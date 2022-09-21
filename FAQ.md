@@ -118,8 +118,8 @@ Okay, let's verify a few things:
 1. Did you download and install MAS using the **Mod zip**? 
     * YES: Good, continue to step 2.
     * NO: Download and install MAS using the **Mod zip**. **DO NOT USE THE SOURCE ZIP.** 
-2. Do you have a folder similar to `Monika After Story` in your `game/` folder or base directory?
-    * YES: You extracted/copied the files into the wrong place. Recommend you download a new version of DDLC and refer back to [Is there a guide for installing MAS](#is-there-a-guide-for-installing-mas)
+2. Do you have a folder similar to `Monika After Story` in your `game/` folder?
+    * YES: You extracted/copied the files into a folder into the wrong place. Recommend you download a new version of DDLC and refer back to [Is there a guide for installing MAS](#is-there-a-guide-for-installing-mas)
     * NO: Good, continue to step 3.
 3. Are you updating from an older version of MAS?
     * YES: Did you **overwrite** all the files when you copied them into the base directory?
