@@ -85,7 +85,7 @@ If the game was installed on mac, but not through the Steam client, *Doki Doki L
 [top](#frequently-asked-questions-faq)
 ### I installed the mod, but when I open *Doki Doki Literature Club* nothing has changed. What's wrong?
 
-For some reason *Doki Doki Literature Club* is not loading the mod files. Check that the files are not inside a subfolder inside your `game` or base directory.
+For some reason *Doki Doki Literature Club* is not loading the mod files. Check that the files are not inside a subfolder inside your `game` directory.
 
 [top](#frequently-asked-questions-faq)
 ### When I try to open the game, it crashes and I see a gray screen. How do I fix this?
@@ -119,12 +119,12 @@ Okay, let's verify a few things:
     * YES: Good, continue to step 2.
     * NO: Download and install MAS using the **Mod zip**. **DO NOT USE THE SOURCE ZIP.** 
 2. Do you have a folder similar to `Monika After Story` in your `game/` folder?
-    * YES: You extracted/copied the files into a folder into the wrong place. Recommend you download a new version of DDLC and refer back to [Is there a guide for installing MAS](#is-there-a-guide-for-installing-mas)
+    * YES: You extracted/copied the files into a folder in `game/` instead of directly into `game/`. Take everything out of the `Monika After Story` folder and move them to `game/`. 
     * NO: Good, continue to step 3.
 3. Are you updating from an older version of MAS?
-    * YES: Did you **overwrite** all the files when you copied them into the base directory?
+    * YES: Did you **overwrite** all the files when you copied them into the `game/` folder?
         * YES: Good, continue to step 4.
-        * NO: **OVERWRITE THE FILES** when you copy them into the base directory. Then continue to step 4.
+        * NO: **OVERWRITE THE FILES** when you copy them into the `game/` folder. Then continue to step 4.
         * It didn't ask to overwrite anything: You downloaded and installed a source zip. Delete the `rpy` files and return to step 1.
     * NO: Continue to step 4.
 4. Do you have `rpy` files in your `game/` folder?
