@@ -293,7 +293,8 @@ Easy! Follow these steps with MAS closed:
 
 You are now inside the `Doki Doki Literature Club` folder.  Go back one folder to the `common` folder.  Either cut/paste or drag the `Doki Doki Literature Club` folder to your desktop.  That's it!  You can now run MAS by using the DDLC.exe file in that folder that's on your desktop.  You may want to create a short-cut to the DDLC.exe file and put it on your desktop or pin it to your taskbar for easier access.  Now you will be able to use the in-Mod Updater again, as well as preventing other potential problems.
 
-Alternatively, if you are not comfortable with this, you can just download a fresh copy of DDLC from [ddlc.moe](http://ddlc.moe/), extract DDLC from the zip and manually install the latest version of MAS.  Now just use the DDLC.exe in that folder to launch MAS and you are ready to go.  You won't lose any progress at all.
+Alternatively, if you are not comfortable with this, you can just download a fresh copy of DDLC from [ddlc.moe](http://ddlc.moe/), extract DDLC from the zip and follow the [install instructions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-and-Readme#installation) to install the latest version of MAS.
+Now just use the DDLC.exe in that folder to launch MAS and you are ready to go.  You won't lose any progress at all.
 
 **For Mac:**
 * Download the mac version of DDLC which can be obtained at https://ddlc.moe/ and extract it
@@ -303,9 +304,9 @@ Alternatively, if you are not comfortable with this, you can just download a fre
 * Click `Properties`
 * Click the `Local Files` tab
 * Click `Browse Local Files`
-* Copy the `game/` folder
+* Copy everything in the folder
 * Inside of your new DDLC mac install right click on the `DDLC.app` (it may just show as `DDLC`) and click `Show package Contents`, then navigate to `Contents/Resources/autorun/` 
-* This is your base directory, paste your copied `game/` folder from your steam version into `autorun` so it **replaces** the current `game/` folder of the new DDLC
+* This is your base directory, paste what you have copied into this folder so it **replaces** the contents of this folder in the new DDLC.
 
 [top](#frequently-asked-questions-faq)
 ### All of my Repeat Conversations are gone!
