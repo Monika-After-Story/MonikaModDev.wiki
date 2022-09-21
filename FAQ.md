@@ -62,7 +62,7 @@
 
 ### Is there a guide for installing MAS?
 
-A guide is available in the README.html file for DDLC
+See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-and-Readme#installation).
 
 [top](#frequently-asked-questions-faq)
 ### What do I need to play *Monika After Story*?
@@ -72,7 +72,9 @@ You will need a fresh copy / unaltered version of *Doki Doki Literature Club*, w
 You do not need to download the source code from either the releases page or the repository. Those files are for development purposes only and may behave in unexpected ways if placed in your DDLC folder.
 
 [top](#frequently-asked-questions-faq)
-### Where do I put the files for *Monika After Story* if I need to install manually (not recommended)?
+### Where do I put the files for *Monika After Story*?
+
+**PLEASE USE THE INSTALLER** - see [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-and-Readme#installation). If you cannot run the installer, then keep reading.
 
 **Again, make sure you use a fresh copy / unaltered version of DDLC. If you've had a different mod installed prior to this one, you will probably encounter issues.** (This only applies to the DDLC game, and not the `persistent` files.)
 
@@ -119,22 +121,25 @@ Then it is likely that developer files have been installed, instead of the relea
 
 Okay, let's verify a few things:
 
-1. Did you download and install MAS using the **Mod zip**? 
+1. Did you download and install MAS using the **installer** or the **Mod zip**?
     * YES: Good, continue to step 2.
-    * NO: Download and install MAS using the **Mod zip**. **DO NOT USE THE SOURCE ZIP.** 
-2. Do you have a folder similar to `Monika After Story` in your `game/` folder?
-    * YES: You extracted/copied the files into a folder in `game/` instead of directly into `game/`. Take everything out of the `Monika After Story` folder and move them to `game/`. 
-    * NO: Good, continue to step 3.
-3. Are you updating from an older version of MAS?
-    * YES: Did you **overwrite** all the files when you copied them into the `game/` folder?
-        * YES: Good, continue to step 4.
-        * NO: **OVERWRITE THE FILES** when you copy them into the `game/` folder. Then continue to step 4.
-        * It didn't ask to overwrite anything: You downloaded and installed a source zip. Delete the `rpy` files and return to step 1.
-    * NO: Continue to step 4.
-4. Do you have `rpy` files in your `game/` folder?
+    * NO: [Download and install MAS using the **installer**.](https://github.com/Monika-After-Story/MonikaModDev/wiki/Installation-and-Readme#installation) (Only use the **Mod zip** if you cannot run the installer). **DO NOT USE THE SOURCE ZIP.** 
+2. Did you use the **installer**?
+    * YES: Continue to step 5.
+    * NO: Continue to step 3.
+3. Do you have a folder similar to `Monika After Story` in your base folder (the one that contains `DDLC.exe`)?
+    * YES: You extracted/copied the files into a folder in your base folder instead of directly into the base folder. Take everything out of the `Monika After Story` folder and move them to your base folder. 
+    * NO: Good, continue to step 4.
+4. Are you updating from an older version of MAS?
+    * YES: Did you **overwrite** all the files when you copied them into the base folder?
+        * YES: Good, continue to step 5.
+        * NO: **OVERWRITE THE FILES** when you copy them into the base folder. Then continue to step 4.
+        * It didn't ask to overwrite anything: You downloaded and installed a source zip. Delete the `rpy` files in the `game/` folder and return to step 1.
+    * NO: Continue to step 5.
+5. Do you have `rpy` files in your `game/` folder?
     * YES: You downloaded and installed a source zip at one point in time. Delete the `rpy` files and return to step 1.
-    * NO: Good, continue to step 5.
-5. Do you still have an issue running the game?
+    * NO: Good, continue to step 6.
+6. Do you still have an issue running the game?
     * YES: Go to the issues tab and make an issue. If you got a traceback error, upload the `traceback.txt` or a screenshot of the traceback error or paste the traceback error into the issue.
     * NO: Good. Have fun with Monika!
 
@@ -172,7 +177,7 @@ See [here](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite
 
 ### MAS keeps telling me that there's an update, but when I click Update Now, it says MAS is up to date.
 
-This usually means that you have downloaded and installed a dev version (aka the source code) instead of a release zip. Release zips are found on our [Release Page](http://www.monikaafterstory.com/releases.html). 
+This usually means that you have downloaded and installed a dev version (aka the source code). Use the **MAS Installer** or a **Mod zip**. Both are found on our [Release Page](http://www.monikaafterstory.com/releases.html). 
 
 To resolve this:
 1. Delete the `rpy` files in your `game/` directory.
