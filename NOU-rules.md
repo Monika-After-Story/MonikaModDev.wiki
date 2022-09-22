@@ -43,7 +43,7 @@ It is possible to adjust some elements of the game
 * * Default `False`
 * You can play with *Unrestricted Draw 4's* which allows to play *Draw 4* at any time even if you have current colour
 * * Default `False`
-* *Reflect Chaos* makes the game more chaotic by making reflects easier ([check here](https://github.com/Monika-After-Story/MonikaModDev/wiki/NOU-rules/_edit#cards-reflect-table-only-with-reflect-chaos-on))
+* *Reflect Chaos* makes the game more chaotic by making reflects easier ([check here](https://github.com/Monika-After-Story/MonikaModDev/wiki/NOU-rules#cards-reflect-table-only-with-reflect-chaos-on))
 * - Can reflect any *Skip* with a *Skip* of any colour
 * - Can reflect a *Draw 2* with a *Draw Four*
 * - Can reflect a *Draw Four* with a *Draw Four*
