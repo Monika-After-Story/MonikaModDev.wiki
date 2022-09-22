@@ -65,10 +65,12 @@ It is possible to adjust some elements of the game
 * `starting_cards`
 * `stackable_d2`
 * `unrestricted_wd4`
+* `reflect_chaos`
 
 #### Functions:
 * `mas_nou.get_house_rule` - returns a house rule value
 * `mas_nou.set_house_rule` - sets a new value for a house rule
 * `mas_nou.reverse_house_rule` - (ONLY FOR BOOLEANS) reverses a house rule
 * `mas_nou.get_default_house_rules` - returns a `dict` with the default house rules and their values
+* `mas_nou.are_default_house_rules` - checks if the current rules are the default rules
 * `mas_nou.update_house_rules` - (ONLY FOR UPDATES, DONT CALL IT CONSTANTLY, ESPECIALLY WITH `force=True`) can be used to update persistent in case a new house rule was added
