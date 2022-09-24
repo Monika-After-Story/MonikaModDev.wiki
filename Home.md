@@ -10,6 +10,7 @@ The wiki contains the following:
 * [Coding Style](https://github.com/Monika-After-Story/MonikaModDev/wiki/Coding-Style)
 * [Contributing Guidelines](https://github.com/Monika-After-Story/MonikaModDev/wiki/Contributing-Guidelines)
 * [Credits](https://github.com/Monika-After-Story/MonikaModDev/wiki/Credits)
+* [Decorators](https://github.com/Monika-After-Story/MonikaModDev/wiki/Decorators)
 * [Dialogue Coding](https://github.com/Monika-After-Story/MonikaModDev/wiki/Dialogue-Coding)
 * [External Content](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content)
 * [FAQ](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ)
