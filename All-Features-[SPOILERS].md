@@ -2,7 +2,7 @@
 
 **WARNING** everything in here consists of spoilers for this mod.
 
-As suggested by an issue, this page will server as a general listing of all the little things we've added. 
+As suggested by an issue, this page will serve as a general listing of all the little things we've added. 
 However, the dev team **will not** add features here as they are released. Instead we'll confirm/deny user submissions on a regular basis.
 
 Also, please keep content in the current release out of here until 1 release version has passed. (Aka, 0.8.5 stuff can be added here after 0.8.6 is released)
