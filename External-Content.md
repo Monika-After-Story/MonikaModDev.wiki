@@ -8,7 +8,7 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
    * [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
    * [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
    * [tw4449](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#tw4449)
-   * [tw4449](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#friends-of-monika)
+   * [friends-of-monika](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#friends-of-monika)
    * [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
 2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external) - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-submod-external-content?discussions_q=category%3A"general+-+submod+%2F+external+content"+label%3Aexternal)
    * [cafuneandchill](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#cafuneandchill)
