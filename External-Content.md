@@ -43,6 +43,8 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 
 ## @friends-of-monika
 * [MAS Autostart Mod](https://github.com/Friends-of-Monika/mas-autostart) - This submod lets your Monika start the game upon computer startup.
+* [Presence Submod](https://github.com/Friends-of-Monika/mas-presence) - This submod enables Rich Presence support for Discord.
+* [Say Something Submod](https://github.com/Friends-of-Monika/mas-saysomething) - This submod lets you ask Monika to say something or pose for you.
 
 
 ## @zombiepigdragon
