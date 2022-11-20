@@ -1,82 +1,148 @@
-With 0.11.0 came a submod framework. This allows you to register submods with dependencies and have update scripts for different versions to help keep your submods compatible with the current version of MAS.
+# The Submod Framework is currently under a big overhaul due to MAS Python 3 migration. This page will be updated as news come.
+# Old-style submods will become incompatible, avoid creating new submods for now.
+# We will provide a tool for conversion from old-style submods to new-style submods.
 
-Additionally a utility to plug functions into either labels or other functions was also implemented.
+Submod Framework allows you to register submods (custom mini-modifications for MAS) with dependencies and have update scripts for different versions to help keep your submods compatible with the current version of MAS.
 
-This page contains instructions on how to use both of these frameworks.
+Additionally Submod Framework provides multiple utilities for you as a developer:
+- utility to plug functions into labels or other functions
+- utility to import Python packages from a path
+- utility to dynamically load renpy modules
 
-# Initializing the Submod Object:
-- The `Submod` object is essentially initialized as a header for your submod and **must** be initialized in an `init -990 python in mas_submod_utils` block. If at any other init level, dependency checks will not run for your submod.
+This page contains instructions on how to use the framework.
 
-An example initialization is as follows:
-```renpy
-init -990 python in mas_submod_utils:
-    Submod(
-        author="Monika After Story",
-        name="Example Submod",
-        description="This is an example submod.",
-        version="0.0.1",
-        dependencies={},
-        settings_pane=None,
-        version_updates={}
-    )
+# Defining a submod
+## File structure
+- You have to explicitly define your submod so MAS can detect and load it appropriately.
+- All submods must be placed within the `game/Submods/` directory. Sub-folders are allowed. Valid examples:
+- - `game/Submods/My Submod - more outfits/`
+- - `game/Submods/My Submod Pack/My Submod - more dialogues/`
+- - `game/Submods/My Submod Pack/My Submod - more backgrounds/`
+- All submods must include a header file with the submod definition
+- All submods must have their renpy-script in `rpym` and/or `rpymc`. **Remember: `rpy`/`rpyc` are not supported and will be ignored by the submod framework**
+- - Submods may include assets with other file types - `png`, `jpeg`, `py`, `txt`, etc - anything you need
+
+## Header file
+In the root directory of your submod, you need to place a header file - `header.json`, the name and extension matter!
+We use JSON format for submod header, you can find more info about it online, as well as JSON validators. Here we will just cover MAS-specific information.
+
+Example header file:
+```json
+{
+    "header_version": 1,
+    "author": "Monika After Story",
+    "name": "Example Submod",
+    "version": "0.0.3",
+    "description": "This is an example.",
+    "modules": [
+        "main"
+    ],
+    "dependencies": {
+        "Some Other Submod": ["0.0.8", "0.1.5"]
+    },
+    "settings_pane": "example_submod_screen",
+    "version_updates": {
+        "monika_after_story_example_submod_v0_0_1": "monika_after_story_example_submod_v0_0_2"
+    },
+    "coauthors": ["Example Submod co-author"],
+    "priority": 0
+}
 ```
 
-The above code will initialize a `Submod` object with the following information:
+The above header will initialize a submod with the following information:
+- Header version: 1
+- - **This field is required!**
+- - This is the version of MAS submod schema, in case we dramatically change the framework in the future (unlikely), we will change this number too, to avoid load submods that not yet support the new changes
+- - For now keep it 1
 - Author: `Monika After Story`
+- - **This field is required!**
+- - **Make this unique!**
+- - Submod author, change it to your name
 - Name: `Example Submod`
-- Description: `This is an example submod.`
-- Version: `0.0.1`
-- Dependencies: None
-- Settings: No settings
-- Version Updates: No update scripts
+- - **This field is required!**
+- - **Make this unique!**
+- - Your submod name, change it to how you want to name your submod
+- Version: `0.0.3`
+- - **This field is required!**
+- - Version of your submods, must be a string of 3 integers separated by a `.`
+- - Change it to whatever version of your submod is, after you update your submod, raise the version as you think is appropriate
+- - Read more about [semantic versions](https://semver.org)
+- Modules: `main`
+- - **This field is required!**
+- - The modules of your submod
+- - Modules are `rpym`/rpymc` files with your code, they must be within your submod directory
+- - Name of a module is being defined by its relative path and its filename without extension
+- - For example: `main` means a `main.rpym` in the root directory of your submod
+- - Another example: `utils/logging` means a `logging.rpym` inside a `utils/` folder which is inside the root directory of your submod
+- Description: `This is an example.`
+- - Describe your submod using this field
+- Dependencies: `Some Other Submod` with version from `0.0.8` to `0.1.5`
+- - **This is an advanced feature**
+- - If your submod requires another submod to be installed, you can specify that using this field
+- - Format: `dependency_name: [min_version, max_version]`
+- Settings Pane: `example_submod_screen`
+- - **This is an advanced feature**
+- - A screen to show in the submods menu (`Esc` -> `Submods`) under your submod name
+- - This can be useful if you want to add some settings for your submod, or show extra information that doesn't fit into the description
+- Version Updates: `monika_after_story_example_submod_v0_0_1` to `monika_after_story_example_submod_v0_0_2`
+- - **This is an advanced feature**
+- - You can specify labels to use as "update script" to run when user updates your submod
+- - The labels must follow the format `author_submodname_vversion` (notice extra `v`)
+- - In this example MAS will run the `monika_after_story_example_submod_v0_0_1` and then `monika_after_story_example_submod_v0_0_2` when the user updates
+- Co-authors: list of other people who worked on this submod
+- - In this example it will be `Example Submod co-author`
+- - This field is completely optional, you don't have to include anyone or add this field at all
+- Priority: 0
+- - **This is an advanced feature**
+- - Your submod loading priority, if you are not sure, don't specify this
+- - By default all submods have 0 priority, allowed values are integers in range from -999 to 999, lower - load sooner, higher - load later
+- - If your submod is some kind of a framework, you may want to load it before other submods
 
-**NOTE:** The version number **must** be recorded using semantic versioning and be passed in as a string.
 
 ## Adding Dependencies
-- Adding dependencies is a simple process.
-
 Hypothetically, let's say our `Example Submod` submod required code from another submod (named `Required Submod`) to work properly.
 
-To add this submod as a dependency for yours, we want to add a key and a value to the `dependencies` `dictionary`.
+To add this submod as a dependency for yours, we want to add a key and a value to the `dependencies` field. The format for this is as follows: `"dependency submod name": ("minimum_version", "maximum_version")`
 
-The format for this is as follows: `"dependency submod name": ("minimum_version", "maximum_version")`
-
-So for our scenario here, we end up with the `Submod` header:
-```renpy
-init -990 python in mas_submod_utils:
-    Submod(
-        author="Monika After Story",
-        name="Example Submod",
-        description="This is an example submod.",
-        version="0.0.1",
-        dependencies={
-            "Required Submod": (None, None)
-        },
-        settings_pane=None,
-        version_updates={}
-    )
+So for our scenario here, we end up with the header:
+```json
+{
+    "header_version": 1,
+    "author": "Monika After Story",
+    "name": "Example Submod",
+    "version": "0.0.3",
+    "description": "This is an example.",
+    "modules": [
+        "main"
+    ],
+    "dependencies": {
+        "Some Other Submod": ["0.0.8", "0.1.5"],
+        "Required Submod": [null, null]
+    },
+    "settings_pane": "example_submod_screen",
+    "version_updates": {
+        "monika_after_story_example_submod_v0_0_1": "monika_after_story_example_submod_v0_0_2"
+    },
+    "coauthors": ["Example Submod co-author"],
+    "priority": 0
+}
 ```
-
-Which marks our `Example Submod` as requiring a submod named `Required Submod` with no specific version range to be initialized, otherwise we cannot load MAS with this code in.
+Which marks our `Example Submod` as requiring a submod named `Required Submod` with no specific version range to be initialized, otherwise MAS will not load our submod at all until the dependency is met.
 
 ### Things to note:
-- If there is no applicable minimum version and/or maximum version, they can be passed in as `None`.
+- If there is no applicable minimum version and/or maximum version, they can be passed in as `null`.
 - Both the minimum version and maximum versions will be passed in like you passed in the version for your submod, semantic versioning as string.
-- If a dependency fails, MAS will throw an exception and **exit with a traceback**, indicating that there is a submod which is failing the dependency.
+- If a dependency fails, MAS will skip your submod during the loading process and log that there is a submod which is failing the dependency.
 
 ## Adding a Settings Pane:
 With submods like these, it wouldn't be ideal to clutter the main menus with submod settings or ways to get to the settings for your submod. This is where the `settings_pane` field comes into play.
 
-To create a settings pane, simply create a screen containing the settings for your submod.
-
-This can be done as you would for any other screen initialization in Ren'Py.
-
-To bind this to your submod, pass in the name of the screen as a string to the `settings_pane` field.
+To create a settings pane, simply create a screen containing the settings for your submod. This can be done as you would for any other screen initialization in Ren'Py. To bind this to your submod, pass in the name of the screen as a string to the `settings_pane` field.
 
 For example, let's say we made the following screen our settings screen:
 ```renpy
 #Don't actually name your screen like this. Use something unique
-screen submod_screen():
+screen example_submod_screen():
     vbox:
         box_wrap False
         xfill True
@@ -91,26 +157,12 @@ screen submod_screen():
             textbutton _("Switch setting #3") action NullAction()
 ```
 
-Our `Submod` header would now look like:
-```renpy
-init -990 python in mas_submod_utils:
-    Submod(
-        author="Monika After Story",
-        name="Example Submod",
-        description="This is an example submod.",
-        version="0.0.1",
-        dependencies={},
-        settings_pane="submod_screen",
-        version_updates={}
-    )
-```
-
 You can use tooltips for buttons on your setting pane, and they will be shown on the main submod screen.
 The submod screen already has a tooltip defined, all we need to do is get the screen, get the tooltip and adjust its value.
 
 This is how we do it in our example:
 ```renpy
-screen submod_screen():
+screen example_submod_screen():
     python:
         submods_screen = store.renpy.get_screen("submods", "screens")
 
@@ -174,22 +226,6 @@ monika_after_story_example_submod_v0_0_1(version="v0_0_1"):
 monika_after_story_example_submod_v0_0_2(version="v0_0_2"):
     #Make your changes here
     return
-```
-
-Coupled with the start of this chain in the `version_updates` dictionary, we have a `Submod` init of:
-```renpy
-init -990 python in mas_submod_utils:
-    Submod(
-        author="Monika After Story",
-        name="Example Submod",
-        description="This is an example submod.",
-        version="0.0.1",
-        dependencies={},
-        settings_pane=None,
-        version_updates={
-            "monika_after_story_example_submod_v0_0_1": "monika_after_story_example_submod_v0_0_2"
-        }
-    )
 ```
 
 Keeping in mind the `"from_version": "to_version"` approach to these updates, to continue the chain if we were to move from 0.0.2 to 0.0.3 (or any other arbitrary version), we would simply add:
