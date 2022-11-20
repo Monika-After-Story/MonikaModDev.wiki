@@ -26,17 +26,30 @@ This page contains instructions on how to use the framework.
 In the root directory of your submod, you need to place a header file - `header.json`, the name and extension matter!
 We use JSON format for submod header, you can find more info about it online, as well as JSON validators. Here we will just cover MAS-specific information.
 
-Example header file:
+The most basic header file:
 ```json
 {
     "header_version": 1,
     "author": "Monika After Story",
     "name": "Example Submod",
     "version": "0.0.3",
-    "description": "This is an example.",
     "modules": [
         "main"
     ],
+}
+```
+
+Advanced header file:
+```json
+{
+    "header_version": 1,
+    "author": "Monika After Story",
+    "name": "Example Submod",
+    "version": "0.0.3",
+    "modules": [
+        "main"
+    ],
+    "description": "This is an example.",
     "dependencies": {
         "Some Other Submod": ["0.0.8", "0.1.5"]
     },
@@ -49,7 +62,7 @@ Example header file:
 }
 ```
 
-The above header will initialize a submod with the following information:
+Now we will explain all the fields. The above header will initialize a submod with the following information:
 - Header version: 1
 - - **This field is required!**
 - - This is the version of MAS submod schema, in case we dramatically change the framework in the future (unlikely), we will change this number too, to avoid load submods that not yet support the new changes
