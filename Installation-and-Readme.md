@@ -3,13 +3,13 @@
 # Monika After Story (MAS)
 Monika After Story is a mod for the free game [Doki Doki Literature Club](https://www.ddlc.moe) from [Team Salvato](http://teamsalvato.com/). MAS builds on Act 3 to create a simulator of your eternal life with Monika, featuring new events, handlers, and metacommentary!
 
-Please check the [Releases](https://iplogger.com/2VHZg4) page for the latest stable build.
+Please check the [Releases](http://www.monikaafterstory.com/releases.html) page for the latest stable build.
 
 If you would like to make your own mod like this one, check out our sister project: the [DDLCModTemplate](https://github.com/therationalpi/DDLCModTemplate).
 
 ### Installation
 
-1. Navigate to the [releases page](https://iplogger.com/2VHZg4).
+1. Navigate to the [releases page](http://www.monikaafterstory.com/releases.html).
 
 2. Click the link for your OS.
 
@@ -22,7 +22,7 @@ If you would like to make your own mod like this one, check out our sister proje
 
 **Only follow these steps if the installer doesn't run on your system**
 
-1. Navigate to the [releases page](https://iplogger.com/2VHZg4).
+1. Navigate to the [releases page](http://www.monikaafterstory.com/releases.html).
 
 2. Click the desired **Zips** link. This will download a zip file to your system.
 
@@ -30,7 +30,7 @@ If you would like to make your own mod like this one, check out our sister proje
 
 4. Running DDLC will now load the Monika After Story Mod.
 
-*NOTE: Source files and files downloaded directed from the repository are for development purposes and may not behave as expected if used to mod the game. Please only use one of our [Release Versions](https://iplogger.com/2VHZg4).*
+*NOTE: Source files and files downloaded directed from the repository are for development purposes and may not behave as expected if used to mod the game. Please only use one of our [Release Versions](http://www.monikaafterstory.com/releases.html).*
 
 For more help with installation (including manual for non-steam Mac), please see our [Frequently Asked Questions](https://github.com/Monika-After-Story/MonikaModDev/wiki/FAQ)
 
