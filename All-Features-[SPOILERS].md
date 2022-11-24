@@ -114,7 +114,7 @@ Monika will also change expressions and poses at random, while she is idle or no
   can now be used any number of times
 - Monika can change her clothing, to ones
   that you have previously seen her wearing
-- Monika's "surprise.txt" file is now a full love poem.
+- The "Surprises" topic now gives the "My one and only love.txt" poem.
 - Unlocks the "You're my hero!" compliment
 
 ### _Negative Affection:_
@@ -212,17 +212,17 @@ The current chess difficulty range(version 0.12.9), arguably, is somewhere betwe
 
 | Gift Name | Gift ID | Availability | Bypasses | Labeled Good | Extra Conditions| 
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| Coffee | *coffee* | All Year | First time Given, then Special Days | True |
+| Coffee | *coffee* | All Year | True | True |
 | Quetzal Plushie | *quetzalplushie* | All Year | First Time Only | True |
 | Promise Ring | *promisering* | When given at 400+ Affection | True | Must have 400+ Affection to be Accepted |
 | Candy | *candy* | Halloween Only | First 3 times Given | True | Will **Lose** Affection if given 4+ times. |
 | Candy Corn | *candycorn* | Halloween Only | First time Given | False | Will **Lose** Affection if given more than once. |
 | Hot Chocolate | *hotchocolate* | All Year | True | True |
-| Fudge | *fudge* | All Year | False | True |
+| Fudge | *fudge* | All Year | True | True |
 | Christmas Cookies | *christmascookies* | Christmas Only | First time Given | True |
 | Candy Canes | *candycane* | Christmas Only | False | True |
-| Roses | *roses* | All Year | First time Given, then Special Days | True | 
-| Chocolates | *chocolates* | All Year | Special Days Only | True |
+| Roses | *roses* | All Year | True, worth more on Special Days | True | 
+| Chocolates | *chocolates* | All Year | True, worth more on Special Days | True |
 | Thermos Mug | *justmonikathermos* | All Year | First Time Only | True | Allows Monika to take a drink out of the spaceroom. |
 
 _Ribbons_ - _16 Gifts_
