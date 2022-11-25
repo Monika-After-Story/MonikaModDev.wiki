@@ -86,6 +86,7 @@ As a progression system. It of course would have different levels and milestones
 
 Certain features have globally changes based on your affection, such as the different things Monika says when she greets the player upon opening each of the menus. The same applies for a large variety of topics that change Monika's responses, based on your affection level. Example being the "Mortality" topic, allowing for 2 response menu options at 100 affection, or greater. Or in the "Why do you love me?" topic, Monika has fairly disheartening adjustments in her dialogue, if your affection is low.
 Monika will also change expressions and poses at random, while she is idle or not interacting with the player. These expressions change depending if your affection is positive or negative, and also expands based on your affection level.
+Each phase will bring about many detailed changes. We only list the changes that are more visible here:
 
 ### _Positive Affection:_ 
 
