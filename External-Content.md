@@ -10,6 +10,7 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
    * [tw4449](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#tw4449)
    * [friends-of-monika](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#friends-of-monika)
    * [zombiepigdragon](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#zombiepigdragon)
+   * [Barsonvenus](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#barsonvenus)
 2. [External](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#external) - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-submod-external-content?discussions_q=category%3A"general+-+submod+%2F+external+content"+label%3Aexternal)
    * [cafuneandchill](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#cafuneandchill)
 3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations) - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-translations?discussions_q=category%3A"general+-+translations"+label%3Atranslation)
@@ -50,6 +51,9 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 
 ## @zombiepigdragon
 * [Simple Text-to-Speech](https://gist.github.com/zombiepigdragon/c68f556a5ccc2f99b32a9e8b87913997) - A _very_ simple TTS script, still in early beta. (Author no longer supports; Last updated March 15, 2020)
+
+## @Barsonvenus
+* [Memories of Self-Care & Literature](https://github.com/Barsonvenus/Memories-of-Self-Care-and-Literature) - A 'general content' focussed submod centered around adding more writing to existing features (such as new topics, new questions, songs, and outro/intros)
 
 # External
 * [search link](https://github.com/Monika-After-Story/MonikaModDev/labels/external)
