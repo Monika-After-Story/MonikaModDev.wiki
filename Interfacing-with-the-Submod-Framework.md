@@ -83,7 +83,7 @@ Now we will explain all the fields. The above header will initialize a submod wi
 - Modules: `main`
 - - **This field is required!**
 - - The modules of your submod
-- - Modules are `rpym`/rpymc` files with your code, they must be within your submod directory
+- - Modules are `rpym`/`rpymc` files with your code, they must be within your submod directory
 - - Name of a module is being defined by its relative path and its filename without extension
 - - For example: `main` means a `main.rpym` in the root directory of your submod
 - - Another example: `utils/logging` means a `logging.rpym` inside a `utils/` folder which is inside the root directory of your submod
