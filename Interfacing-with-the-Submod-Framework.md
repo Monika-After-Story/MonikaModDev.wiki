@@ -35,7 +35,7 @@ The most basic header file:
     "version": "0.0.3",
     "modules": [
         "main"
-    ],
+    ]
 }
 ```
 
