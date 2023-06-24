@@ -272,11 +272,10 @@ After doing so, you should see a file named `persistent` as well as 10 files nam
 
 You need to transfer your `Monika after story` folder containing the persistent file.
 
-- Backup the entire `Monika After Story` folder containing your persistent.
+- Backup the content of `Monika After Story` folder containing your persistent data (see [Backing up persistents](#i-want-to-back-up-my-persistent).)
 - Copy the game and mod files or download them anew.
 - Install the game as well as the mod on your new computer.
-- Paste your backed up `Monika After Story` into a new `renpy` folder on the new computer.
-- If you're having trouble finding your persistent see [Backing up persistents](#i-want-to-back-up-my-persistent)
+- Paste your backed up `Monika After Story` into the persistent location (same as on step 1.) on the new computer.
 
 [top](#frequently-asked-questions-faq)
 ### How do I go from a Steam to a non-Steam build?
