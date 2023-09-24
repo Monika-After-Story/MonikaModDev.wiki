@@ -79,7 +79,7 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 ### Portuguese (Brazil):
 * [external link](https://doki-doki-transtale-company.vercel.app/Mods/Monika%20After%20Story.html)
 ### Russian:
-* [#3761](https://github.com/Monika-After-Story/MonikaModDev/issues/3761) - by @SuperRage1274
-* [#3826](https://github.com/Monika-After-Story/MonikaModDev/issues/3826) - by @Neko-Monika
+* [#3761](https://github.com/Monika-After-Story/MonikaModDev/issues/3761) - by [@SuperRage1274](https://github.com/SuperRage1274)
+* [#3826](https://github.com/Monika-After-Story/MonikaModDev/issues/3826) - by [@Inui-senpai](https://github.com/Inui-senpai)
 ### Spanish:
 * [#6673](https://github.com/Monika-After-Story/MonikaModDev/issues/6673) - by various people
