@@ -440,7 +440,7 @@ Because of the large increase in Monika expressions after the 0.8.0 update, a sp
 
 ~~If the Sprite Code is in red, then the sprite isn't defined yet despite us having the assets to make it. You can still use this sprite in topics, but your pull request will fail travis checks. This is understandable and a dev will add the sprite code to your pull request in this case.~~ Sprites are generated dynamically. Every code exists even if it appears red here.
 
-To add the Sprite Previewer to your MAS, copy [this file](https://github.com/Monika-After-Story/MonikaModDev/blob/master/Monika%20After%20Story/game/dev/dev_exp_previewer.rpy) to your `game/` directory.
+To add the Sprite Previewer to your MAS, copy [this file](https://github.com/Monika-After-Story/MonikaModDev/blob/master/Monika%20After%20Story/game/dev/dev_exp_previewer.rpy) to your `game/Submods/dev/` directory.
 
 The sprite previewer topic is in `Hey [Monika]... > Dev > EXP PREVIEW`.
 
