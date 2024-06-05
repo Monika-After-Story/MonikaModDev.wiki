@@ -104,3 +104,4 @@ Unless stated otherwise, these are marked as True if so, False if not. They will
 | persistent._mas_pm_social_personality | Not true/false. Player's social personality. mas_SP_EXTROVERT/mas_SP_INTROVERT/mas_SP_AMBIVERT/mas_SP_UNSURE|
 | persistent._mas_pm_likes_nature | Does the player like nature? |
 | persistent._mas_pm_swear_frequency | Not true/false. Frequency of player's swearing: SF_OFTEN/SF_SOMETIMES/SF_NEVER |
+|persistent.gender == " " | "M" for male "F" for female and "X" for Gender Neutral|
