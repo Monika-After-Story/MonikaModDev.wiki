@@ -31,28 +31,18 @@ Also, please keep content in the current release out of here until 1 release ver
 # Affection
 
 ### _Introduction_
-Affection is a progression system for your relationship with Monika. This progress defines how she feels towards the player, by the particular ways you interact with her, along with how often you do these interactions. Your affection can change positively or negatively, depending on the type of action you relay towards Monika.
+Affection is a progression system for your relationship with Monika, but is not intended to be a visual representation of your progress, and not all progress is made through it. It defines how she feels towards the player, by the particular ways you interact with her, along with how often you do these interactions. Your affection can change positively or negatively, depending on the type of action you relay towards Monika.
 Monika will act differently towards the player based on your affection level, as well as allow for special interactions if your affection with her is high enough.
 
 ### _Progression_
-Your affection starts at 0, and there are certain interactions that will change your affection, which can be positive or negative. A positive interaction, for example saying "I love you" to Monika, will result in a positive change to your affection. Where as leaving without saying "goodbye" will result in a negative change.
-
-The amount of affection you gain or lose, will not only depend on what type of interaction occurred, but also depends on your current affection state. With holding 4 different affection groups that change the value gain and loss, for standard/normal events. These levels being:
-* **Good** 30+ Affection -> Gain +3, Loss -1
-* **Start** -29 to 29 Affection -> Gain +1, Loss -1
-* **Bad** -30 to -74 Affection -> Gain +0.5, Loss -3
-* **Shattered** -75 Affection -> Gain +0.5, Loss -5
-
-_Note:_ Once you change from **Start** to **Good** or **Bad**, you _cannot_ return to **Start**, you will only change between **Good**, **Bad** and **Shattered**.
+Your affection starts at 0, and there are certain interactions that will change your affection, which can be positive or negative. A positive interaction, for example saying "I love you" to Monika, will result in a positive change to your affection. Where as leaving without saying "goodbye" will result in a negative change. The amount of affection you gain or lose, will not only depend on what type of interaction occurred, but also depends on your current affection state.
 
 ### _Daily Cap and Bypasses_
-Affection has a cap as to how much you can gain per day, with the cap being **7**. Note that you will only stop _gaining_ affection, once you are at, or have gone past 7.
-So for example: if you've gained 6 affection in one day, and had an interaction that caused a standard affection gain of 3, to have gained a total of 9 in the one day. You will not be dropped back to 7 on your total, and will have reached the cap of 7 or more.
-Once you have reached the daily cap, you will no longer be able to gain any affection under normal events until the next day, such as playing games with Monika, or saying "I love you".
+Affection has a variable cap as to how much you can gain per day. Note that you will only stop _gaining_ affection once you are at, or have gone past this cap, but there is also a hard limit of 9. So for example: if the cap is 7 and you've gained 6.5 affection that day, and had an interaction that would normally cause an affection gain of 3. You will not be dropped back to 7 on your total, but will not get more than 2.5 since this would put your total at 9. Once you have reached the daily cap, you will no longer be able to gain any affection under normal events until the next day, such as playing games with Monika, or saying "I love you".
 
 However, there are special affection gain events and interactions, that **bypass** the daily affection cap, which are primarily a one-time occurrence. Such as the first use of each _compliment_ to Monika, and gifting her certain items. The amount of affection gained and the amount of times these can occur, vary quite majorly.
 
-_Note:_ Bypass interactions do not contribute towards the 7 affection daily cap.
+_Note:_ Bypass interactions do not contribute towards the affection daily cap, but there is a limit as to how much can be gained immediately. This does not mean that bypassed affection past this limit won't be gained, but rather that it may be gained over time.
 
 ### _Affection Levels_
 As a progression system. It of course would have different levels and milestones at which you can reach, that will change how Monika acts, behaves and feels towards the player. These levels are:
@@ -66,10 +56,10 @@ As a progression system. It of course would have different levels and milestones
 **Affectionate** 100 to 399 Affection 
 - Monika is happy in her relationship and is glad to have been brought back to life
 
-**Happy** 30 to 99 Affection
+**Happy** 50 to 99 Affection
 - Monika is happy and holds no feeling of sadness. Though she could be happier.
 
-**Normal** -29 to 29 Affection
+**Normal** -29 to 49 Affection
 - Monika is doubtful about the worth of her return to the game, 
   but isn't swayed to be happy or sad
 
@@ -141,6 +131,8 @@ Monika will also change expressions and poses at random, while she is idle or no
   **Never to be seen again.**
 
 ### _How to view your Affection_
+
+_Note:_ Logs are intended for debugging information rather than for you to track your progress.
 
 **Steam Users**
 1. Right click on the game _Doki Doki Literature Club_ in your steam library, and click the option "Properties".
@@ -221,8 +213,8 @@ The current chess difficulty range(version 0.12.9), arguably, is somewhere betwe
 | Candy Corn | *candycorn* | Halloween Only | First time Given | False | Will **Lose** Affection if given more than once. |
 | Hot Chocolate | *hotchocolate* | All Year | True | True |
 | Fudge | *fudge* | All Year | True | True |
-| Christmas Cookies | *christmascookies* | Christmas Only | First time Given | True |
-| Candy Canes | *candycane* | Christmas Only | False | True |
+| Christmas Cookies | *christmascookies* | Christmas Only | True | True |
+| Candy Canes | *candycane* | Christmas Only | True | True |
 | Roses | *roses* | All Year | True, worth more on Special Days | True | 
 | Chocolates | *chocolates* | All Year | True, worth more on Special Days | True |
 | Thermos Mug | *justmonikathermos* | All Year | First Time Only | True | Allows Monika to take a drink out of the spaceroom. |
