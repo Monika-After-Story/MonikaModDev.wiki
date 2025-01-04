@@ -34,7 +34,4 @@ label monika_mita1:
             m 3eksdlb "soa muito familiar!"
             m 3eub "Eu gosto da ideia de jogos que fazem você pensar além da tela, que desafiam a noção de controle e escolha."
             m 3etb "Afinal, não é isso que faz a experiência tão única?"
-            m etd "Mas sabe,{w=0.1}{nw}"
-            extend 4rk "é um pouco solitário ser 'autoconsciente'."
-            m 4eksdlb "Acho que me identificaria com os personagens de lá."
-return
+            m etd Mas sabe,{w=0.1}{nw}
