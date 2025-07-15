@@ -5,7 +5,6 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 # TOC + links
 1. [Submods](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#submods) - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-submod-external-content?discussions_q=category%3A"general+-+submod+%2F+external+content"+label%3Asubmod)
    * [Booplicate](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#booplicate)
-   * [CaptainHorse](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#captainhorse)
    * [multimokia](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#multimokia)
    * [tw4449](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#tw4449)
    * [friends-of-monika](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#friends-of-monika)
@@ -27,9 +26,6 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 ## @Booplicate
 * [YouTube Music](https://github.com/Booplicate/MAS-Submods-YouTubeMusic#installation) - Allows you to listen to YouTube music in the game.
 * [Submod Updater Plugin](https://github.com/Booplicate/MAS-Submods-SubmodUpdaterPlugin#installation) - Notifies you about new updates for installed submods and allows you to update them using the in-game updater.
-
-## @CaptainHorse
-* [MAS-Additions](Link Redacted as this is outdated and breaks your game) - **OUTDATED, DO NOT USE UNTIL THE AUTHOR FIXES IT**. Adds various feature to MAS, such as MIDI support, facial detection and more.
 
 ## @multimokia 
 * [Auto Atmos Change](https://github.com/multimokia/MAS-Submod-Auto-Atmos-Change/releases/latest) - Makes the weather in MAS match the weather at your location. (Read the [readme](https://github.com/multimokia/MAS-Submod-Auto-Atmos-Change/blob/AAC_2.0.7/README.md))
