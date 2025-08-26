@@ -77,3 +77,5 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 * [#3826](https://github.com/Monika-After-Story/MonikaModDev/issues/3826) - by [@Inui-senpai](https://github.com/Inui-senpai)
 ### Spanish:
 * [#6673](https://github.com/Monika-After-Story/MonikaModDev/issues/6673) - by various people
+### Brazilian Portuguese:
+* [#10432](https://github.com/Monika-After-Story/MonikaModDev/issues/10432) - by [@bachMP4](https://github.com/bachMP4)/[@MASBrasil](https://github.com/MASBrasil)
