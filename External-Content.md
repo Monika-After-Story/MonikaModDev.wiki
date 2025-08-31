@@ -69,13 +69,14 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 
 ## Languages
 ### Chinese (Simplified):
-* [#5691](https://github.com/Monika-After-Story/MonikaModDev/issues/5691) - by various people
-* [#6872](https://github.com/Monika-After-Story/MonikaModDev/issues/6872) - by various people - latest
-* [#7021](https://github.com/Monika-After-Story/MonikaModDev/issues/7021) - by various people - a **unofficial** Android port
+* [#7826](https://github.com/Monika-After-Story/MonikaModDev/discussions/7826) - by various people
+* [#7828](https://github.com/Monika-After-Story/MonikaModDev/discussions/7828) - by various people - latest
+* [#7829](https://github.com/Monika-After-Story/MonikaModDev/discussions/7829) - by various people - a **unofficial** Android port
 ### Russian:
-* [#3761](https://github.com/Monika-After-Story/MonikaModDev/issues/3761) - by [@SuperRage1274](https://github.com/SuperRage1274)
-* [#3826](https://github.com/Monika-After-Story/MonikaModDev/issues/3826) - by [@Inui-senpai](https://github.com/Inui-senpai)
+* [#7824](https://github.com/Monika-After-Story/MonikaModDev/discussions/7824) - by [@SuperRage1274](https://github.com/SuperRage1274)
+* [#7825](https://github.com/Monika-After-Story/MonikaModDev/discussions/7825) - by [@Inui-senpai](https://github.com/Inui-senpai)
 ### Spanish:
-* [#6673](https://github.com/Monika-After-Story/MonikaModDev/issues/6673) - by various people
+* [#7827](https://github.com/Monika-After-Story/MonikaModDev/discussions/7827) - by various people
 ### Brazilian Portuguese:
-* [#10432](https://github.com/Monika-After-Story/MonikaModDev/issues/10432) - by [@bachMP4](https://github.com/bachMP4)/[@MASBrasil](https://github.com/MASBrasil)
+* [#7830](https://github.com/Monika-After-Story/MonikaModDev/discussions/7830) - by [@RaitoninguHikari](https://github.com/RaitoninguHikari)
+* [#10433](https://github.com/Monika-After-Story/MonikaModDev/discussions/10433) - by [@bachMP4](https://github.com/bachMP4)/[@MASBrasil](https://github.com/MASBrasil)
