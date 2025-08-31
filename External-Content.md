@@ -14,7 +14,7 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
    * [cafuneandchill](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#cafuneandchill)
 3. [Translations](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#translations) - [search link](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-translations?discussions_q=category%3A"general+-+translations"+label%3Atranslation)
    * [Chinese (Simplified)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#chinese-simplified)
-   * [Portuguese (Brazil)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#portuguese-brazil)
+   * [Portuguese (Brazil)](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#brazilian-portuguese)
    * [Russian](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#russian)
    * [Spanish](https://github.com/Monika-After-Story/MonikaModDev/wiki/External-Content#spanish)
 4. [Sprite Packs](https://github.com/Monika-After-Story/MonikaModDev/discussions/categories/general-spritepacks?discussions_q=label%3Aexternal+category%3A"general+-+spritepacks"+label%3Aspritepack) - this is a link to the spritepack discussions page
