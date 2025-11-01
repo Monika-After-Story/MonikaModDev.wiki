@@ -76,7 +76,7 @@ If you want to be explicitly listed here, please add yourself. I recommend havin
 * [#7824](https://github.com/Monika-After-Story/MonikaModDev/discussions/7824) - by [@SuperRage1274](https://github.com/SuperRage1274)
 * [#7825](https://github.com/Monika-After-Story/MonikaModDev/discussions/7825) - by [@Inui-senpai](https://github.com/Inui-senpai)
 ### Spanish:
-* [#10467](https://github.com/Monika-After-Story/MonikaModDev/discussions/10467) - by The-Encoders-Club
+* [#10467](https://github.com/Monika-After-Story/MonikaModDev/discussions/10467) - by [The-Encoders-Club](https://github.com/The-Encoders-Club)
 * [#7827](https://github.com/Monika-After-Story/MonikaModDev/discussions/7827) - by various people (abandoned)
 ### Brazilian Portuguese:
 * [#7830](https://github.com/Monika-After-Story/MonikaModDev/discussions/7830) - by [@RaitoninguHikari](https://github.com/RaitoninguHikari)
