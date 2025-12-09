@@ -76,7 +76,7 @@ Requirements for submissions:
 ## ACS (Regular)
 ```json
 {
-    "version": 3,
+    "version": 4,
     "type": 0,
     "name": "id-of-sprite",
     "img_sit": "base_filename_without_extension",
@@ -122,7 +122,7 @@ Requirements for submissions:
 ## ACS (Split)
 ```json
 {
-    "version": 3,
+    "version": 4,
     "type": 0,
     "name": "id-of-sprite",
     "img_sit": "base_filename_without_extension",
@@ -180,7 +180,7 @@ Requirements for submissions:
 ## Hair
 ```json
 {
-    "version": 3,
+    "version": 4,
     "type": 1,
     "name": "id-of-sprite",
     "img_sit": "base_filename_without_extension",
@@ -218,7 +218,7 @@ Requirements for submissions:
 ## Clothes
 ```json
 {
-    "version": 3,
+    "version": 4,
     "type": 2,
     "name": "id-of-sprite",
     "img_sit": "base_filename_without_extension",
@@ -308,7 +308,7 @@ Highlights are a way to add layers to a sprite that will not be affected by the 
 Here is a simplified example to add highlight layers to an ACS at night. (Only relevant properties are shown)
 ```json
 {
-    "version": 3,
+    "version": 4,
     "type": 0,
     "name": "glowingacs",
     "img_sit": "glowingacs",
@@ -346,15 +346,15 @@ This assumes the following:
 * The ACS has images using pose codes 0, 1, 2, and 5.
 * The ACS has highlights for those images.
 
-The resulting files to match with this JSON:
-* `acs-glowingacs-0.png`
-* `acs-glowingacs-0-h0.png` - highlight layer to apply for any pose using pose code `0`
-* `acs-glowingacs-1.png`
-* `acs-glowingacs-1-h1.png` - highlight layer to apply for any pose using pose code `1`
-* `acs-glowingacs-2.png`
-* `acs-glowingacs-2-h2.png` - highlight layer to apply for any pose using pose code `2`
-* `acs-glowingacs-5.png`
-* `acs-glowingacs-5-h5.png` - highlight layer to apply for any pose using pose code `5`
+The resulting files and filepaths to match with this JSON:
+* `glowingacs/0.png`
+* `glowingacs/0-h0.png` - highlight layer to apply for any pose using pose code `0`
+* `glowingacs/1.png`
+* `glowingacs/1-h1.png` - highlight layer to apply for any pose using pose code `1`
+* `glowingacs/2.png`
+* `glowingacs/2-h2.png` - highlight layer to apply for any pose using pose code `2`
+* `glowingacs/5.png`
+* `glowingacs/5-h5.png` - highlight layer to apply for any pose using pose code `5`
 
 **The highlight code does NOT need to match the pose code.** The example uses the same value for ease of organization. In general, highlight layers just need to have an `-h#` suffix where `#` is any arbitrary string.
 
@@ -369,6 +369,7 @@ These properties are for all sprite objects
 
 * `version`: (`int`) version of this sprite
     * **required**
+    * for folder-based format 
     * as of 0.11.0, this should be set to 3
 * `type`: (`int`) type of this sprite
     * **required**
@@ -428,8 +429,10 @@ These properites are for only ACS sprites
         * 7 - between middle arms and boobs (`MAB_ACS`)
         * 8 - between base body and clothes (`BSE_ACS`)
         * 9 - between base arms and clothes (`ASE_ACS`)
-        * 10 - between base arms and table (`BAT_ACS`)
+        * 10 - between mid hair and table (`BAT_ACS`)
         * 11 - between middle arms and table (`MAT_ACS`)
+        * 12 - between back arms and mid hair (`BMH_ACS`)
+        * 13 - between mid hair and head (`MMH_ACS`)
     * This will force the ACS to only be rendered in this layer.
     * Default: `2` (`PST_ACS`)
 * `priority`: (`int`) render priority
@@ -753,13 +756,63 @@ Filter objects map specific filters to highlight codes, which determine which hi
 
 All sprite JSONs should be added to `game/mod_assets/monika/j/`. When MAS is launched, the `log/spj.log` file will contain messages regarding the sprites, including warnings and errors encountered during parsing. Errors mean the sprite was **not** loaded. Warnings mean the sprite was loaded, but may have issues later on.
 
-Art files should go in the respective folders:
-* `game/mod_assets/monika/a/*` - ACS
+Art files should go in the respective folders, but the exact structure depends on the `version`.
+
+Regardless of version, the `spj.log` log file will contain warnings if the appropriate sprites are not found or not loadable.
+
+For all clothing and thumbnails:
 * `game/mod_assets/monika/c/clothing_name/*` - clothes
-* `game/mod_assets/monika/h/*` - hair
 * `game/mod_assets/thumbs/*` - thumbnails for selectors
 
-The `spj.log` log file will contain warnings if the appropriate sprites are not found or not loadable.
+### Version 4 File Locations (v0.12.16+)
+
+ACS and hair should be have their own subfolder within `a/` and `h/` corresponding to their `img_sit` field:
+* `game/mod_assets/monika/a/acs_name/*` - ACS
+* `game/mod_assets/monika/h/hair_name/* ` hair
+
+Filenames should **not** have the string in the `img_sit` field. For example, with a JSON like this:
+```json
+{
+    "version": 4,
+    "type": 0,
+    "img_sit": "filenameacs",
+    "pose_map": {
+        "p1": "0",
+        "p2": "1",
+        "p5": "5"
+    }
+}
+```
+
+The files and file paths should look like:
+* `filenameacs/0.png`
+* `filenameacs/1.png`
+* `filenameacs/5.png`
+
+### Version 3 File Locations (v0.11.0 - v0.12.15)
+
+ACS and hair should be dropped into the `a/` and `h/` folders directly:
+* `game/mod_assets/monika/a/*` - ACS
+* `game/mod_assets/monika/h/*` - hair
+
+Filenames should include the string in the `img_sit` field. For example, with a JSON like this:
+```json
+{
+    "version": 3,
+    "type": 0,
+    "img_sit": "filenameacs",
+    "pose_map": {
+        "p1": "0",
+        "p2": "1",
+        "p5": "5"
+    }
+}
+```
+
+The files should look like:
+* `acs-filenameacs-0.png`
+* `acs-filenameacs-1.png`
+* `acs-filenameacs-5.png`
 
 # Prog points
 
@@ -857,6 +910,7 @@ Items in all CAPS are described in the 2nd table.
 
 # Version History
 
+* 0.12.16 - updated versions and added info regarding new file structure
 * 0.11.0 - added `keep_on_desk` property to `ACSTemplates`. Removed `hover_dlg` from JSONs. Added `highlight` to JSONs. Updated `pose_arms` for JSONs. Added exprops `bare-right-shoulder`, `drink`, `excluded-clothes-props`, `food`, `left-desk-acs`, `lingerie`, `no-tails`, `required-clothes-prop`, `tiedstrand`
 * 0.10.4 - updated `ACSTemplates` `left-hair-flower` and `bow`, added `bunny-scrunchie`. `excluded-hair-props` exprops added.
 * 0.10.3 - updated `ACSTemplates` `left-hair-flower` and added `left-hair-flower-ear`
