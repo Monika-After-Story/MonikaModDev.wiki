@@ -770,7 +770,7 @@ For all clothing and thumbnails:
 
 ACS and hair should be have their own subfolder within `a/` and `h/` corresponding to their `img_sit` field:
 * `game/mod_assets/monika/a/acs_name/*` - ACS
-* `game/mod_assets/monika/h/hair_name/* ` hair
+* `game/mod_assets/monika/h/hair_name/*` - hair
 
 Filenames should **not** have the string in the `img_sit` field. For example, with a JSON like this:
 ```json
@@ -787,9 +787,9 @@ Filenames should **not** have the string in the `img_sit` field. For example, wi
 ```
 
 The files and file paths should look like:
-* `filenameacs/0.png`
-* `filenameacs/1.png`
-* `filenameacs/5.png`
+* `a/filenameacs/0.png`
+* `a/filenameacs/1.png`
+* `a/filenameacs/5.png`
 
 ### Version 3 File Locations (v0.11.0 - v0.12.15)
 
@@ -811,10 +811,10 @@ Filenames should include the string in the `img_sit` field. For example, with a 
 }
 ```
 
-The files should look like:
-* `acs-filenameacs-0.png`
-* `acs-filenameacs-1.png`
-* `acs-filenameacs-5.png`
+The files and file paths should look like:
+* `a/acs-filenameacs-0.png`
+* `a/acs-filenameacs-1.png`
+* `a/acs-filenameacs-5.png`
 
 # Prog points
 
