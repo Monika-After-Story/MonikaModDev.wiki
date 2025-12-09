@@ -493,7 +493,7 @@ These properties are only for Hair sprites
     * Default: `true`
 * `mid_hair_map`: (`object`) [PoseMap object](#posemap-object)
     * _optional_
-    * Allows for hair layers between the body and the head (`mid`) - see #7148
+    * Allows for hair layers between the body and the head (`mid`) - see [#7148](https://github.com/Monika-After-Story/MonikaModDev/pull/7148)
     * Default: `None`
 
 ### Clothes specific
