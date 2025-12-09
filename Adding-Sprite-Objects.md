@@ -369,8 +369,10 @@ These properties are for all sprite objects
 
 * `version`: (`int`) version of this sprite
     * **required**
-    * for folder-based format 
-    * as of 0.11.0, this should be set to 3
+    * use version 4 if images are structured using the folder-based format - see [Version 4 File Locations](#version-4-file-locations-v01216)
+        * **Please use this format going forward (v0.12.16+), it's much better for organization**
+    * use version 3 if images are structured using the filename-based format - see [Version 3 File Locations](#version-3-file-locations-v0110---v01215)
+        * only supported in v0.11.0+
 * `type`: (`int`) type of this sprite
     * **required**
     * Must be one of the following values:
