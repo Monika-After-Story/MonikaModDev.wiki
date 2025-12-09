@@ -5,12 +5,13 @@ Version 0.9.4 introduced adding sprites via JSON files.
 2. [Using Sprite/Art Packs In-Game](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#using-sprite-packs-in-game)
 3. [Creating Sprite/Art Packs](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#creating-sprite-packs)
 4. [JSON Formats](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#JSON-format)
-5. [File Locations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations)
-6. [Prog Points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#prog-points)
-7. [Gift Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#gift-reactions)
-8. [Available Exprops](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#available-exprops)
-9. [ACSTemplates](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#acstemplates)
-10. [Version History](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#version-history)
+5. [JSON Field Explanations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#object-explanation)
+6. [File Locations](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#file-locations)
+7. [Prog Points](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#prog-points)
+8. [Gift Reactions](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#gift-reactions)
+9. [Available Exprops](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#available-exprops)
+10. [ACSTemplates](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#acstemplates)
+11. [Version History](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#version-history)
 
 # Installing Sprite Packs
 
