@@ -198,6 +198,11 @@ Requirements for submissions:
         "p6": false,
         "p7": false
     },
+    "mid_hair_map": {
+        "mpm_type": 0,
+        "default": false,
+        "l_default": false
+    },
     "stay_on_start": true,
     "ex_props": {
         "propname": "propvalue"
@@ -486,6 +491,10 @@ These properties are only for Hair sprites
     * True means the hair sprite is unlocked automatically. False means the hair sprite will not be unlocked automatically.
     * **If False, the sprite can only be unlocked programmatically.**
     * Default: `true`
+* `mid_hair_map`: (`object`) [PoseMap object](#posemap-object)
+    * _optional_
+    * Allows for hair layers between the body and the head (`mid`) - see #7148
+    * Default: `None`
 
 ### Clothes specific
 These properties are only for Clothes sprites
@@ -573,6 +582,7 @@ Many of the values (except for `use_reg_for_l`) are different for each sprite ty
     * `pose_map` - each value should be either a boolean or a string, depending on the `mpm_type`
         * if `mpm_type` is 0, then each value should be a boolean. True denotes that the pose should be enabled, False means the pose should be disabled.
         * if `mpm_type` is 1, then each value should be a pose, as a string (see below). This pose is used instead of the actual pose.
+    * `mid_hair_map` - each value should be a boolean. True denotes that the pose has a `mid` hair layer, False means the pose does not.
 * Clothes:
     * `pose_map` - Same rules as Hair.
 
@@ -724,8 +734,10 @@ All keys are strings.
 * Hair
     * `front` - highlights to apply to the front layer of a hair object
     * `back` - highlights to apply to the back layer of a hair object
+    * `mid` - highlights to apply to the mid layer of a hair object
     * `def|front` - highlights to apply to the front leaning layer of a hair object
     * `def|back` - highlights to apply to the back leaning layer of a hair object
+    * `def|mid` - highlights to apply to the mid leaning layer of a hair object
 * Clothes
     * `0` - highlights to apply to the body-0 layer of a clothes object
     * `1` - highlights to apply to the body-1 layer of a clothes object
