@@ -732,13 +732,12 @@ All keys are strings.
 * ACS
     * keys should be the same as values used in the `pose_map` property.
 * Hair
-    * (use numeric keys for v4 sprites, string keys for v3 - See [version property](https://github.com/Monika-After-Story/MonikaModDev/wiki/Adding-Sprite-Objects#object-explanation))
-    * `10` OR `front` - highlights to apply to the front layer of a hair object
-    * `0` OR `back` - highlights to apply to the back layer of a hair object
-    * `5` OR `mid` - highlights to apply to the mid layer of a hair object
-    * `def|10` OR `def|front` - highlights to apply to the front leaning layer of a hair object
-    * `def|0` OR `def|back` - highlights to apply to the back leaning layer of a hair object
-    * `def|5` OR `def|mid` - highlights to apply to the mid leaning layer of a hair object
+    * `front` - highlights to apply to the front layer of a hair object
+    * `back` - highlights to apply to the back layer of a hair object
+    * `mid` - highlights to apply to the mid layer of a hair object
+    * `def|front` - highlights to apply to the front leaning layer of a hair object
+    * `def|back` - highlights to apply to the back leaning layer of a hair object
+    * `def|mid` - highlights to apply to the mid leaning layer of a hair object
 * Clothes
     * `0` - highlights to apply to the body-0 layer of a clothes object
     * `1` - highlights to apply to the body-1 layer of a clothes object
